@@ -1,0 +1,248 @@
+{
+  "id": 214,
+  "slug": "hm-digital-tds-ez-tds-3-com-100-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "medidores-accesorios-agua",
+  "title": "HM Digital TDS-EZ, TDS-3 y COM-100: Análisis de Precisión",
+  "metaDescription": "Evaluamos los medidores de conductividad y TDS más usados por técnicos de ósmosis inversa: calibración, compensación ATC y durabilidad.",
+  "primaryKeyword": "hm digital tds-ez tds-3 y com-100 analisis precision",
+  "secondaryKeywords": [
+    "hm digital tds-ez tds-3 y com-100 analisis precision amazon",
+    "HM Digital TDS-EZ opiniones",
+    "HM Digital TDS-3 compatibilidad"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y comprar en Amazon: HM Digital TDS-EZ, HM Digital TDS-3, HM Digital COM-100.",
+  "amazonBrandsModels": [
+    "HM Digital TDS-EZ",
+    "HM Digital TDS-3",
+    "HM Digital COM-100",
+    "Xiaomi Mi TDS Tester"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "TDS-EZ / TDS-3 / COM-100",
+    "compatibleSystems": "Ósmosis inversa doméstica, acuarios, hidroponía y calderas",
+    "micronRating": "Escala 0–9,990 ppm (TDS-EZ/3) | 0–8,560 ppm (COM-100)",
+    "certifications": "Calibrados de fábrica con solución NaCl 342 ppm",
+    "serviceLife": "Hasta 1,000 horas de uso con pilas de botón alcalinas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "10 min de lectura",
+  "wordCount": 1990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Entre los medidores HM Digital, el TDS-3 es la mejor compra equilibrada para controlar filtros de ósmosis inversa gracias a su compensación automática de temperatura (ATC), botón Hold y precisión de ±2 %. El TDS-EZ es la opción económica sin termómetro ni calibración manual sencilla, mientras que el COM-100 es un instrumento profesional impermeable ideal para acuarios, hidroponía y técnicos.",
+  "comparisonTable": {
+    "caption": "Comparativa de especificaciones entre HM Digital TDS-EZ, TDS-3 y COM-100",
+    "headers": [
+      "Modelo",
+      "Rango TDS / EC",
+      "Precisión",
+      "ATC (Temp.) y Termómetro",
+      "Protección y Calibración"
+    ],
+    "rows": [
+      [
+        "HM Digital TDS-EZ",
+        "0–9,990 ppm (solo TDS)",
+        "±3 %",
+        "ATC básico, sin pantalla de temperatura",
+        "Resistente a salpicaduras / Calibración con tornillo trasero"
+      ],
+      [
+        "HM Digital TDS-3",
+        "0–9,990 ppm (solo TDS)",
+        "±2 %",
+        "ATC completo + termómetro digital (0–80 °C)",
+        "Resistente a salpicaduras / Calibración con tornillo + funda"
+      ],
+      [
+        "HM Digital COM-100",
+        "0–8,560 ppm / 0–9,990 µS/cm",
+        "±2 % (alta resolución 0.1 ppm)",
+        "ATC avanzado + termómetro (°C / °F)",
+        "Impermeable IP67 / Calibración digital por botones (3 factores)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "HM Digital TDS-3",
+      "badge": "Mejor Calidad-Precio Hogar",
+      "bestFor": "Usuarios de ósmosis inversa doméstica que quieren comprobar con fiabilidad cuándo cambiar la membrana RO",
+      "technology": "Electrodos de acero inoxidable con compensación automática de temperatura (ATC)",
+      "certifications": "Calibrado de fábrica con NaCl a 342 ppm",
+      "capacityOrLife": "Aprox. 1,000 horas de uso continuo (2 pilas LR44)",
+      "priceRange": "20–28 €/$",
+      "keySpecs": [
+        "Rango de medición: 0 a 9,990 ppm (resolución 1 ppm de 0 a 999)",
+        "Termómetro integrado en grados Celsius y Fahrenheit",
+        "Función Hold para congelar la lectura fuera del vaso",
+        "Incluye funda de transporte con clip para bolsillo"
+      ],
+      "pros": [
+        "Compensación térmica real (ATC) que evita falsas lecturas en agua fría de invierno",
+        "Precisión de ±2 % suficiente para calcular el porcentaje de rechazo de una membrana RO",
+        "Botón Hold muy cómodo para leer el valor tras retirar el medidor del grifo"
+      ],
+      "cons": [
+        "No mide conductividad eléctrica directa (µS/cm) ni permite cambiar factor de conversión",
+        "No es completamente sumergible: solo debe mojarse la punta hasta la línea límite"
+      ],
+      "analysis": "El HM Digital TDS-3 es el medidor de bolsillo más utilizado por instaladores de ósmosis inversa residencial. Frente a los lápices genéricos de 6 euros que oscilan sin control, el TDS-3 ofrece una estabilidad de lectura notable gracias a su sensor de temperatura integrado que corrige la conductividad en tiempo real (ATC). Esto es decisivo al medir agua de grifo a 10 °C en invierno frente a agua de depósito a 22 °C, ya que la conductividad varía cerca de un 2 % por cada grado centígrado. Incluye termómetro conmutable, función Hold y apagado automático a los 10 minutos para conservar sus dos pilas de botón LR44. Si necesitas vigilar que tu membrana de ósmosis siga rechazando más del 90 % de las sales disueltas, es la herramienta más sensata.",
+      "queryES": "HM Digital TDS-3 medidor agua osmosis",
+      "queryUS": "HM Digital TDS-3 Handheld TDS Meter"
+    },
+    {
+      "name": "HM Digital TDS-EZ",
+      "badge": "Opción Económica Básica",
+      "bestFor": "Mediciones puntuales en casa o comprobar rápidamente si una jarra filtrante o grifo tiene agua dura",
+      "technology": "Sensor de conductividad dual con conversión fija a ppm (factor 0.5 NaCl)",
+      "certifications": "Calibrado de fábrica con solución 342 ppm",
+      "capacityOrLife": "Hasta 1,000 horas de funcionamiento (2 pilas LR44)",
+      "priceRange": "13–19 €/$",
+      "keySpecs": [
+        "Rango de medición: 0 a 9,990 ppm",
+        "Precisión nominal de ±3 %",
+        "Botón único de encendido/apagado y botón Hold",
+        "Cuerpo azul translúcido ligero sin funda"
+      ],
+      "pros": [
+        "Precio muy accesible manteniendo la fiabilidad de los electrodos HM Digital",
+        "Lectura instantánea en 2 segundos sin menús complejos",
+        "Apagado automático tras 10 minutos de inactividad"
+      ],
+      "cons": [
+        "Carece de lectura de temperatura en pantalla",
+        "No incluye funda protectora y su margen de error (±3 %) es algo más amplio"
+      ],
+      "analysis": "El HM Digital TDS-EZ es la puerta de entrada de la marca para usuarios domésticos que solo quieren una referencia rápida sin gastar más de 20 euros. Comparte el mismo rango de 0 a 9,990 ppm que el TDS-3 y mantiene la función Hold, pero recorta extras como el termómetro digital, la funda de cuero sintético y baja ligeramente la precisión declarada al ±3 %. Para verificar si el agua de tu ciudad supera los 300 ppm o comprobar que la ósmosis inversa entrega por debajo de 30 ppm, cumple perfectamente su cometido. Eso sí, al costar apenas 5 o 7 euros menos que el TDS-3, solo compensa si encuentras una oferta puntual o buscas un medidor secundario de batalla.",
+      "queryES": "HM Digital TDS-EZ medidor ppm",
+      "queryUS": "HM Digital TDS-EZ Water Quality TDS Tester"
+    },
+    {
+      "name": "HM Digital COM-100",
+      "badge": "Precisión Profesional IP67",
+      "bestFor": "Técnicos de filtración, acuariofilia exigente, hidroponía y control de agua ultrapura (<10 ppm)",
+      "technology": "Electrodos de platino desmontables con 3 escalas seleccionables (NaCl, 442, KCl)",
+      "certifications": "Estanqueidad impermeable IP67 + calibración digital con botón",
+      "capacityOrLife": "Hasta 1,000 horas (2 pilas AAA incluidas)",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Mide EC (0–9,990 µS / 0–9.99 mS) y TDS (0–8,560 ppm)",
+        "Resolución decimal de 0.1 ppm / 0.1 µS por debajo de 100",
+        "3 factores de conversión seleccionables: KCl, NaCl y 442",
+        "Cuerpo completamente impermeable que flota en el agua"
+      ],
+      "pros": [
+        "Resolución de décimas (0.1 ppm) clave para medir agua de ósmosis con etapa DI de 0–2 ppm",
+        "Calibración digital mediante botones con solución estándar sin destornilladores",
+        "Sonda reemplazable y carcasa impermeable IP67 resistente a caídas al tanque"
+      ],
+      "cons": [
+        "Cuesta más del doble que el TDS-3 y resulta excesivo para un uso doméstico básico",
+        "Requiere elegir correctamente la escala (NaCl vs 442) para no interpretar mal los ppm"
+      ],
+      "analysis": "El HM Digital COM-100 juega en otra liga técnica respecto a los dos modelos anteriores. Es un medidor combinado de conductividad eléctrica (EC), sólidos disueltos totales (TDS) y temperatura diseñado para laboratorio de campo, hidroponía y acuarios marinos. Su gran ventaja frente al TDS-3 es que muestra decimales por debajo de 100 ppm y permite calibración digital por pulsadores, además de seleccionar el factor de conversión exacto según el tipo de sales presentes en el agua (NaCl, KCl o 442). Al contar con certificación impermeable IP67 y sonda sustituible, soporta inmersiones accidentales en depósitos o sumps sin estropearse. Si trabajas con resinas desionizadoras (DI) para acuarios o café de especialidad y necesitas distinguir entre 0.8 ppm y 2.4 ppm, es la inversión adecuada.",
+      "queryES": "HM Digital COM-100 medidor conductividad tds",
+      "queryUS": "HM Digital COM-100 Waterproof EC TDS Temp Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "precision-atc-electrodo",
+      "heading": "Precisión real, compensación ATC y por qué fallan los medidores baratos",
+      "level": 2,
+      "paragraphs": [
+        "Un medidor TDS no pesa las sales disueltas en el agua: mide la conductividad eléctrica entre dos pines metálicos y la multiplica por un factor matemático (habitualmente 0.5 para simular cloruro sódico, NaCl) para mostrar partes por millón (ppm). El problema de los medidores genéricos sin marca que abundan en internet es que utilizan acero de baja calidad que se oxida con rapidez y carecen de una curva de compensación térmica fiable.",
+        "La temperatura del agua altera de forma directa la movilidad de los iones. Si mides la misma agua a 12 °C y a 25 °C sin compensación automática de temperatura (ATC), la lectura puede variar más de un 25 %. Tanto el HM Digital TDS-3 como el COM-100 integran un sensor térmico junto a los electrodos que corrige la lectura al equivalente de 25 °C en apenas 3 segundos, ofreciendo repetibilidad real entre mediciones."
+      ],
+      "bullets": [
+        "Factor NaCl (0.5): utilizado por defecto en TDS-EZ y TDS-3 para aguas domésticas y ósmosis.",
+        "Factor 442 (0.7): disponible en el COM-100 para aguas naturales con bicarbonatos y sulfatos.",
+        "Resolución: los TDS-EZ/3 muestran enteros (1 ppm), mientras que el COM-100 baja a 0.1 ppm."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Para comprobar tu ósmosis inversa con cualquier medidor TDS, mide primero el agua del grifo sin filtrar y luego el agua osmotizada tras dejar correr el grifo 30 segundos. Si la membrana está sana, el valor debe reducirse entre un 90 % y un 96 %."
+      }
+    },
+    {
+      "id": "calibracion-mantenimiento-electrodos",
+      "heading": "Cómo calibrar y mantener los pines para que duren años",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los tres modelos llegan calibrados de fábrica con solución estándar de 342 ppm de NaCl, cualquier electrodo sufre ligeras derivas tras meses de inmersiones en aguas duras o cloradas. En el TDS-EZ y el TDS-3, la recalibración se realiza manualmente mediante un pequeño potenciómetro (tornillo) ubicado en la parte trasera, sumergiendo la punta en un sobre de solución de 342 ppm y girando hasta clavar el número en pantalla.",
+        "En el COM-100, el proceso es completamente digital mediante los botones frontales, lo que elimina el riesgo de holguras mecánicas y permite ajustar tanto el modo EC como el TDS. Para alargar la vida útil de cualquiera de los tres dispositivos, basta con enjuagar la punta con agua destilada o de ósmosis después de medir aguas muy salinas y sacudir las gotas antes de colocar el capuchón."
+      ],
+      "bullets": [
+        "No toques jamás los electrodos metálicos con los dedos: la grasa cutánea altera la conductividad.",
+        "Evita sumergir el TDS-EZ o el TDS-3 por encima de la línea de inmersión máxima indicada en el plástico.",
+        "Sustituye las pilas cuando la pantalla pierda contraste, ya que un voltaje bajo puede falsear la lectura."
+      ]
+    },
+    {
+      "id": "xiaomi-tds-vs-hm-digital",
+      "heading": "Comparativa rápida frente al Xiaomi Mi TDS Tester",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores dudan entre el popular Xiaomi Mi TDS Tester (alrededor de 10–14 €) y el HM Digital TDS-3. El modelo de Xiaomi destaca por un diseño minimalista blanco muy atractivo y un funcionamiento extremadamente simple con un solo botón, pero no permite recalibración manual ni dispone de botón Hold ni lectura de temperatura en pantalla.",
+        "Si el Xiaomi sufre una desviación tras un año de uso, no puedes ajustarlo. En cambio, el HM Digital TDS-3 permite recalibrarse fácilmente con solución 342 ppm, ofrece mayor robustez frente a golpes y te muestra la temperatura exacta del agua, convirtiéndose en una herramienta de diagnóstico mucho más completa por apenas unos euros adicionales."
+      ],
+      "bullets": [
+        "Xiaomi Mi TDS Tester: diseño minimalista, sin calibración, sin botón Hold, escala hasta 9,990 ppm.",
+        "HM Digital TDS-3: recalibrable, botón Hold, termómetro integrado y funda protectora."
+      ]
+    },
+    {
+      "id": "aplicaciones-practicas-hogar",
+      "heading": "Para qué sirve (y para qué no) un medidor TDS en casa",
+      "level": 2,
+      "paragraphs": [
+        "Conviene aclarar qué mide exactamente un TDS-3 o COM-100: detecta minerales disueltos, sales e iones conductores (calcio, magnesio, sodio, cloruros, nitratos). Por eso es infalible para verificar el estado de una membrana de ósmosis inversa o de una jarra de resina desionizadora tipo ZeroWater.",
+        "Por el contrario, un medidor TDS no sirve para evaluar filtros de carbón activado (como Brita estándar o filtros de grifo y nevera), ya que el carbón elimina cloro, sabor y pesticidas sin retirar las sales minerales. Tampoco detecta bacterias ni virus, por lo que una lectura baja de TDS indica baja mineralización, pero nunca sustituye a un análisis microbiológico en aguas de pozo."
+      ],
+      "bullets": [
+        "Útil para: ósmosis inversa, filtros ZeroWater, café de especialidad, planchas de vapor y acuarios.",
+        "No refleja cambios en: filtros de carbón de coco, jarras estándar o filtros de ducha anticloro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre HM Digital TDS-EZ, TDS-3 y COM-100",
+    "paragraphs": [
+      "Para el 90 % de los hogares que desean vigilar su equipo de ósmosis inversa, comprobar la dureza aproximada del grifo o preparar agua equilibrada para cafeteras espresso, el HM Digital TDS-3 es la compra más equilibrada. Por unos 22–25 euros ofrece termómetro, botón Hold, funda y una precisión de ±2 % recalibrable.",
+      "Elige el TDS-EZ únicamente si buscas el menor gasto posible para una comprobación ocasional y no te importa prescindir del termómetro. Da el salto al HM Digital COM-100 si mantienes acuarios de agua dulce o marina sensibles, practicas hidroponía avanzada o necesitas medir décimas de ppm en sistemas de agua ultrapura con etapa de resinas DI."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia principal entre el HM Digital TDS-EZ y el TDS-3?",
+      "answer": "El HM Digital TDS-3 tiene una precisión superior (±2 % frente a ±3 % del TDS-EZ), incorpora un termómetro digital visible en pantalla en grados °C y °F, e incluye una funda protectora con clip. Ambos comparten el mismo rango de 0 a 9,990 ppm y función Hold."
+    },
+    {
+      "question": "¿Por qué mi medidor TDS marca casi lo mismo antes y después de pasar el agua por una jarra filtrante?",
+      "answer": "La mayoría de jarras y filtros de grifo utilizan carbón activado, que elimina cloro y contaminantes orgánicos pero deja pasar los minerales disueltos (calcio, magnesio). Como el medidor TDS mide la conductividad de esas sales, el número apenas cambia; solo baja drásticamente con ósmosis inversa o resinas desionizadoras."
+    },
+    {
+      "question": "¿Cada cuánto hay que calibrar un medidor HM Digital?",
+      "answer": "Para uso doméstico de comprobación de ósmosis inversa cada pocas semanas, la calibración de fábrica suele mantenerse estable entre 12 y 24 meses. Si lo usas a diario en acuarios o hidroponía con soluciones nutritivas concentradas, conviene verificarlo con solución de 342 ppm cada 3 a 6 meses."
+    },
+    {
+      "question": "¿Qué valor de TDS es ideal para beber agua en casa?",
+      "answer": "Para agua osmotizada en buen estado, lo habitual es obtener entre 10 y 45 ppm partiendo de un agua de red de 250–400 ppm. A nivel organoléptico y de mineralización ligera, muchos expertos en agua y café sitúan un rango muy agradable entre 30 y 150 ppm, siempre que no existan contaminantes microbiológicos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-tds-ec-ph-calidad-agua",
+    "que-es-tds-agua-tabla-valores-ppm-ideales-beber",
+    "como-medir-calidad-agua-grifo-en-casa-paso-a-paso",
+    "como-calibrar-medidor-tds-y-medidor-ph-agua"
+  ]
+}

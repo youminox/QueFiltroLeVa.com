@@ -1,0 +1,208 @@
+{
+  "id": 132,
+  "slug": "los-filtros-de-ducha-quitan-la-cal-o-solo-el-cloro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-ducha-hogar",
+  "title": "¿Quitan la Cal los Filtros de Ducha o Solo el Cloro? Aclaración Técnica",
+  "metaDescription": "Por qué un cartucho pequeño de ducha no puede descalcificar como un descalcificador de sal, pero sí reduce la sensación de tirantez.",
+  "primaryKeyword": "los filtros de ducha quitan la cal o solo eliminan el cloro",
+  "secondaryKeywords": [
+    "los filtros de ducha quitan la cal o solo eliminan el cloro guia",
+    "filtros ducha hogar mantenimiento",
+    "Tapp ShowerPro Diamond solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: los filtros de ducha quitan la cal o solo eliminan el cloro.",
+  "amazonBrandsModels": [
+    "Tapp ShowerPro Diamond",
+    "Philips AWP1775"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "KDF-55 + Sulfito de Calcio",
+    "compatibleSystems": "Rosca universal de ducha 1/2 pulgada",
+    "micronRating": "Filtración química / 20–50 µm",
+    "certifications": "Pruebas de laboratorio en reducción de cloro > 90%",
+    "serviceLife": "6 meses o 15,000–50,000 L"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1459,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los filtros de ducha eliminan eficazmente el cloro libre, metales pesados y óxidos de las tuberías, pero NO descalcifican el agua ni bajan su dureza real (TDS). Un cartucho pequeño acoplado al grifo no tiene espacio para resina regenerable con sal capaz de retener calcio y magnesio a 8 litros por minuto. Sin embargo, medios como el KDF-55 sí modifican temporalmente la cristalización de la cal para reducir la tirantez en piel y cabello.",
+  "comparisonTable": {
+    "caption": "Qué elimina realmente un filtro de ducha frente a un descalcificador central de sal",
+    "headers": [
+      "Contaminante / Parámetro",
+      "Filtro de Ducha (KDF-55 / Sulfito)",
+      "Descalcificador Central de Sal"
+    ],
+    "rows": [
+      [
+        "Cloro libre y vapores clorados",
+        "Elimina > 90–95% al instante",
+        "No elimina el cloro (salvo que lleve carbón)"
+      ],
+      [
+        "Dureza real (Calcio y Magnesio)",
+        "0% de eliminación real (mismos ppm)",
+        "Elimina hasta el 99% (intercambio iónico)"
+      ],
+      [
+        "Incrustación en mampara y grifos",
+        "Reducción leve (efecto anti-adherente)",
+        "Eliminación total de manchas blancas"
+      ],
+      [
+        "Metales pesados (plomo, hierro, cobre)",
+        "Alta reducción mediante reacción redox",
+        "Reducción parcial"
+      ],
+      [
+        "Instalación y precio",
+        "Enroscar en 2 minutos (30–65 €/USD)",
+        "Fontanería general (600–1,500 €/USD)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TappWater ShowerPro Diamond",
+      "badge": "Mejor Tecnología Antical + Anticloro",
+      "bestFor": "Personas con piel atópica o cabello teñido que buscan reducir al máximo el cloro y suavizar el impacto visual de la cal.",
+      "technology": "KDF-55 + Sulfito de Calcio + Inhibidor de cal (cristalización)",
+      "certifications": "Testado en laboratorios europeos independientes",
+      "capacityOrLife": "6 meses (aprox. 15,000–20,000 litros)",
+      "priceRange": "55–69 €/USD",
+      "keySpecs": [
+        "Elimina más del 95% del cloro incluso con agua muy caliente",
+        "Incluye medio acondicionador de cal para reducir manchas en la mampara",
+        "Compatible con cualquier rosca estándar de 1/2 pulgada",
+        "Mantiene la presión del chorro sin estrangular el caudal"
+      ],
+      "pros": [
+        "Uno de los pocos filtros de ducha transparentes con sus limitaciones: no promete milagros en TDS",
+        "Excelente rendimiento en agua caliente gracias a la combinación de KDF-55 y sulfito de calcio",
+        "Reduce notablemente el picor y la sequedad tras duchas diarias"
+      ],
+      "cons": [
+        "Precio inicial y de recambio superior a la media del mercado",
+        "No evita al 100% los cercos de cal si no secas la mampara en zonas de dureza extrema"
+      ],
+      "analysis": "El TappWater ShowerPro Diamond destaca por usar KDF-55 de alta pureza junto a sulfito de calcio y un medio acondicionador cristalino. Aunque físicamente no puede extraer los iones de calcio del agua como una columna de sal, sí altera la forma en que el carbonato cálcico se adhiere a la fibra capilar y al cristal de la mampara, facilitando el aclarado del champú. Es la opción más honesta y eficaz si buscas mejorar tu piel y pelo sin hacer obra en casa.",
+      "queryES": "TappWater ShowerPro Diamond filtro ducha",
+      "queryUS": "TappWater ShowerPro Diamond shower filter"
+    },
+    {
+      "name": "Philips AWP1775 (Filtro de Ducha en Línea)",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Hogares que buscan eliminar el olor a cloro y sedimentos con un cartucho duradero y económico.",
+      "technology": "KDF certificado + malla filtrante de acero inoxidable",
+      "certifications": "Certificación NSF-177 (estándar para filtros de ducha)",
+      "capacityOrLife": "50,000 litros (aprox. 6 a 12 meses)",
+      "priceRange": "28–38 €/USD",
+      "keySpecs": [
+        "Cuerpo cromado resistente al calor (hasta 60 °C)",
+        "Caudal amplio de 8 litros por minuto",
+        "Carcasa antigoteo con instalación manual sin herramientas",
+        "Retiene óxido, arena y partículas de tuberías viejas"
+      ],
+      "pros": [
+        "Certificación NSF 177 específica para reducción de cloro libre en ducha",
+        "Gran capacidad de hasta 50,000 litros antes de saturarse",
+        "Precio muy accesible tanto del cabezal como de sus recambios"
+      ],
+      "cons": [
+        "No incorpora medio acondicionador específico para cal",
+        "Añade unos 10 cm de longitud entre el grifo y el flexo de la ducha"
+      ],
+      "analysis": "El Philips AWP1775 apuesta por la sencillez bien ejecutada: un núcleo denso de KDF sin rellenos decorativos de bolitas cerámicas que no aportan nada. Su gran flujo de 8 L/min evita que pierdas presión en la alcachofa, y al eliminar el cloro libre junto al hierro disuelto, suprime el principal responsable de la irritación ocular y del tono verdoso o pajizo en cabellos decolorados.",
+      "queryES": "Philips AWP1775 filtro ducha KDF",
+      "queryUS": "Philips AWP1775 shower filter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-un-cartucho-pequeno-no-descalcifica",
+      "heading": "La razón física por la que un filtro de ducha no puede quitar la cal",
+      "level": 2,
+      "paragraphs": [
+        "Muchas fichas de producto en internet prometen 'agua blanda libre de cal' con un cartucho del tamaño de un puño, pero la química dice lo contrario. Para eliminar la cal real (iones de calcio y magnesio disueltos), se necesita una resina de intercambio iónico que capture esos minerales y los sustituya por sodio, requiriendo lavados periódicos con salmuera para regenerarse.",
+        "En una ducha estándar circulan entre 8 y 12 litros de agua cada minuto. Con ese caudal, un puñado de resina dentro de un filtro de ducha se saturaría por completo en apenas 2 o 3 duchas (menos de 300 litros). Por eso, si mides el agua antes y después de un filtro de ducha con un medidor de TDS o tiras de dureza, verás exactamente las mismas cifras."
+      ],
+      "bullets": [
+        "Un filtro de ducha NO baja los ppm de TDS ni la dureza en grados franceses (°fH).",
+        "Si el marketing promete 'descalcificación total' sin sal ni ósmosis, es publicidad engañosa.",
+        "Para eliminar la cal real de toda la vivienda necesitas un descalcificador central en la acometida general."
+      ]
+    },
+    {
+      "id": "entonces-por-que-mejora-la-piel-y-el-pelo",
+      "heading": "Si no quita la cal, ¿por qué noto la piel menos tirante y el pelo más suave?",
+      "level": 2,
+      "paragraphs": [
+        "La sensación de sequedad, picor después de ducharse y cabello encrespado suele atribuirse erróneamente solo a la cal, cuando en realidad el culpable principal es la combinación de cloro libre, cloraminas y temperatura elevada. El agua caliente abre los poros de la piel y las cutículas del cabello, permitiendo que el cloro disuelto degrade los aceites naturales (sebo protector) y oxide la queratina.",
+        "Además, medios avanzados como el KDF-55 (una aleación de cobre y cinc de alta pureza) generan una reacción electroquímica redox que transforma el cloro en cloruro inofensivo y altera ligeramente la carga superficial del calcio. Esto evita que los minerales se incrusten con tanta fuerza en el pelo y permite que los champús y geles hagan más espuma con menos producto."
+      ],
+      "callout": {
+        "label": "Dato Técnico Clave",
+        "text": "El carbón activo tradicional pierde mucha eficacia por encima de los 40 °C. Por eso los mejores filtros de ducha usan KDF-55 o sulfito de calcio, diseñados para trabajar a pleno rendimiento con agua caliente."
+      }
+    },
+    {
+      "id": "cuidado-con-las-alcachofas-de-bolitas",
+      "heading": "Cuidado con las alcachofas transparentes rellenas de 'bolitas minerales'",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon abundan alcachofas de ducha económicas con mangos transparentes llenos de esferas naranjas, grises y blancas (turmalina, arcilla, vitamina C). Aunque ofrecen una sensación agradable de chorro fino por sus microagujeros metálicos, su capacidad química real para neutralizar el cloro suele durar apenas dos o tres semanas debido a la escasa cantidad de medio activo que contienen.",
+        "Si buscas un efecto real y sostenido durante 6 meses, elige siempre un filtro de cartucho cilíndrico en línea (como Tapp ShowerPro o Philips AWP1775) que contenga KDF-55 o sulfito de calcio en gramos suficientes para soportar miles de litros."
+      ]
+    },
+    {
+      "id": "soluciones-reales-si-tu-agua-es-extremadamente-dura",
+      "heading": "Alternativas si tu problema principal es la cal extrema en el baño",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en una zona con dureza superior a 350 mg/L y tu prioridad absoluta es que no se formen costras blancas en las mamparas ni se obstruyan los rociadores, un filtro de ducha por sí solo se quedará corto. En viviendas en propiedad, la solución definitiva es instalar un descalcificador volumétrico de resina con sal en la entrada general de agua.",
+        "Si vives de alquiler y no puedes hacer obra, combina un filtro de ducha con KDF-55 (para proteger piel y pelo del cloro) con alcachofas de boquillas de silicona flexible (fáciles de limpiar pasando el dedo) y pasa una rasqueta de goma por la mampara al terminar de ducharte."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu filtro de ducha con expectativas realistas",
+    "paragraphs": [
+      "Compra un filtro de ducha sabiendo exactamente qué vas a obtener: eliminación drástica de cloro, olor a piscina, óxido y metales pesados, lo cual supone un alivio inmediato para pieles sensibles, eccemas y cabellos teñidos o rizados.",
+      "Elige el Philips AWP1775 si quieres un filtro anticloro fiable, certificado NSF-177 y de bajo coste anual. Da el salto al TappWater ShowerPro Diamond si además deseas un efecto acondicionador adicional que reduzca la adherencia de la cal en pelo y grifería."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un filtro de ducha baja la dureza del agua al medirla con tiras reactivas?",
+      "answer": "No. Las tiras de dureza miden la concentración de calcio y magnesio disueltos, y un filtro de ducha estándar no retiene esos minerales de forma significativa. Sí verás caer a cero el parámetro de cloro libre."
+    },
+    {
+      "question": "¿Sirven los filtros de ducha para evitar la caída del cabello?",
+      "answer": "No curan la alopecia genética ni hormonal, pero sí reducen drásticamente la rotura, el encrespamiento y la irritación del cuero cabelludo provocada por el cloro y los metales pesados del agua caliente."
+    },
+    {
+      "question": "¿Reducen la presión del agua al ducharse?",
+      "answer": "Los modelos de calidad como Philips AWP1775 o Tapp ShowerPro están diseñados para caudales de 8 a 12 litros por minuto, por lo que en viviendas con presión normal apenas notarás pérdida de fuerza. Solo se nota caída de caudal cuando el cartucho está obstruido por sedimentos tras muchos meses de uso."
+    },
+    {
+      "question": "¿Cada cuánto se cambia el cartucho de un filtro de ducha?",
+      "answer": "Por norma general cada 6 meses (o cada 4 meses si se duchan 4 o más personas a diario en casa). Superar ese tiempo satura el medio filtrante y puede reducir la presión del agua."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-ducha-anticloro-piel-cabello",
+    "sirven-realmente-filtros-ducha-piel-atopica-caida-cabello",
+    "kdf-55-vs-sulfito-calcio-vs-carbon-filtros-ducha",
+    "agua-dura-cal-ciudades-espana-latinoamerica-efectos"
+  ]
+}

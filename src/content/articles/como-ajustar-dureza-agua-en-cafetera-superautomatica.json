@@ -1,0 +1,235 @@
+{
+  "id": 124,
+  "slug": "como-ajustar-dureza-agua-en-cafetera-superautomatica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-cafeteras-electrodomesticos",
+  "title": "Cómo Medir y Configurar la Dureza del Agua en tu Cafetera",
+  "metaDescription": "Aprende a interpretar grados alemanes (°dH) y franceses (°fH) con tiras reactivas para programar el aviso exacto en tu máquina.",
+  "primaryKeyword": "como medir y configurar dureza del agua en cafetera superautomatica",
+  "secondaryKeywords": [
+    "como medir y configurar dureza del agua en cafetera superautomatica guia",
+    "filtros cafeteras electrodomesticos mantenimiento",
+    "Tiras Reactivas 16-en-1 solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: como medir y configurar dureza del agua en cafetera superautomatica.",
+  "amazonBrandsModels": [
+    "Tiras Reactivas 16-en-1",
+    "Kit Gotas GH/KH"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Escalas °dH / °fH / ppm (CaCO3)",
+    "compatibleSystems": "De'Longhi, Philips/Saeco, Jura, Melitta, Krups, Siemens/Bosch",
+    "micronRating": "Test colorimétrico de dureza total (GH) y carbonatos (KH)",
+    "certifications": "Estándares de calibración fabricantes de espresso doméstico",
+    "serviceLife": "Medición cada 6 meses o tras instalar filtro nuevo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "9 min de lectura",
+  "wordCount": 1706,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para configurar correctamente la dureza en una cafetera superautomática, mide el agua fría del grifo (o el agua ya filtrada si usas jarra/ósmosis) con una tira reactiva o un kit de gotas GH. Convierte el resultado a grados alemanes (°dH) —que es la escala estándar en De'Longhi, Philips, Jura y Siemens— dividiendo las ppm de CaCO3 entre 17.85, y selecciona en el menú de la máquina el nivel (1 a 4 o 1 a 5) correspondiente.",
+  "comparisonTable": {
+    "caption": "Tabla de conversión universal de dureza del agua para programar tu cafetera",
+    "headers": [
+      "Clasificación del agua",
+      "Grados alemanes (°dH)",
+      "Grados franceses (°fH)",
+      "mg/L o ppm (CaCO3)",
+      "Nivel típico en cafetera"
+    ],
+    "rows": [
+      [
+        "Muy blanda / Ósmosis",
+        "0 – 4 °dH",
+        "0 – 7 °fH",
+        "0 – 70 ppm",
+        "Nivel 1 (Mínimo)"
+      ],
+      [
+        "Blanda",
+        "4 – 7 °dH",
+        "7 – 13 °fH",
+        "70 – 125 ppm",
+        "Nivel 1 o 2"
+      ],
+      [
+        "Dureza media",
+        "7 – 14 °dH",
+        "13 – 25 °fH",
+        "125 – 250 ppm",
+        "Nivel 2"
+      ],
+      [
+        "Dura",
+        "14 – 21 °dH",
+        "25 – 37 °fH",
+        "250 – 375 ppm",
+        "Nivel 3"
+      ],
+      [
+        "Muy dura (riesgo cal)",
+        "> 21 °dH",
+        "> 37 °fH",
+        "> 375 ppm",
+        "Nivel 4 (Máximo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tiras Reactivas de Agua Potable 16-en-1 (100 Unidades)",
+      "badge": "Más Rápido y Económico",
+      "bestFor": "Propietarios de cafeteras superautomáticas que perdieron la tira original de la caja y quieren medir dureza, pH y cloro en segundos.",
+      "technology": "Almohadillas reactivas colorimétricas secas de lectura rápida (30 segundos)",
+      "certifications": "Calibración estándar para agua potable doméstica",
+      "capacityOrLife": "100 tiras individuales (varios años de controles)",
+      "priceRange": "12–18 €/$",
+      "keySpecs": [
+        "Mide dureza total (ppm / mg/L), alcalinidad, pH, cloro libre y nitratos",
+        "Incluye tabla cromática comparativa en el bote hermético",
+        "Permite comprobar también si el filtro de tu jarra o cafetera ya está agotado",
+        "Compatible con cualquier marca de cafetera espresso o hervidor"
+      ],
+      "pros": [
+        "Resultado en menos de 60 segundos sin mezclar líquidos",
+        "Cien pruebas por menos de lo que cuesta un solo paquete de café de especialidad",
+        "Útil para revisar el agua de ósmosis, botella o red municipal"
+      ],
+      "cons": [
+        "La lectura es por intervalos aproximados (ej. 50, 120, 250, 425 ppm)",
+        "Si se deja el bote abierto en zona húmeda, las tiras pierden precisión"
+      ],
+      "analysis": "La mayoría de las cafeteras superautomáticas incluyen una sola tira reactiva de papel en el manual de bienvenida; si se pierde o se estropea, mucha gente deja la máquina en el ajuste de fábrica (que suele ser nivel 3 o 4). Con un bote de tiras reactivas 16-en-1 recuperas el control total: sumerges una tira dos segundos en el vaso de agua que vas a verter al depósito, esperas 30 segundos y lees el color de la casilla 'Hardness' (Dureza) en ppm. Además, te sirve para comprobar cada mes si tu jarra filtrante sigue reteniendo la cal o ya necesita recambio.",
+      "queryES": "tiras reactivas dureza agua potable 16 en 1",
+      "queryUS": "16 in 1 drinking water test strips hardness"
+    },
+    {
+      "name": "Kit de Gotas Reactivas GH/KH (Test Titulométrico de Precisión)",
+      "badge": "Máxima Precisión (°dH Exactos)",
+      "bestFor": "Baristas caseros y dueños de cafeteras de gama alta (Jura, Sage/Breville, ECM) que buscan medir grados alemanes exactos gota a gota.",
+      "technology": "Titulación química líquida por cambio de color (rojo a verde / azul a amarillo)",
+      "certifications": "Precisión de laboratorio de +/- 1 °dH",
+      "capacityOrLife": "Más de 100 mediciones según la dureza del agua",
+      "priceRange": "14–22 €/$",
+      "keySpecs": [
+        "Mide directamente en grados alemanes (°dH): cada gota equivale a 1 °dH",
+        "Separa Dureza Total (GH) de Dureza de Carbonatos (KH, responsable del sarro)",
+        "No sufre errores de interpretación por luz artificial como las tiras",
+        "Probeta graduada incluida de 5 ml"
+      ],
+      "pros": [
+        "Exactitud matemática: cuentas gotas hasta que el agua cambia de color",
+        "Distingue el KH (alcalinidad que neutraliza la acidez del café y crea cal)",
+        "Ideal para equilibrar agua remineralizada o mezclas de ósmosis y grifo"
+      ],
+      "cons": [
+        "Requiere un par de minutos más que sumergir una tira de papel",
+        "Los reactivos líquidos deben guardarse en lugar fresco lejos de niños"
+      ],
+      "analysis": "Si quieres afinar tanto la protección de la caldera/termobloque como el sabor del espresso, el kit de gotas GH/KH es muy superior a las tiras de papel. Su funcionamiento es intuitivo: llenas la probeta con 5 ml de agua y vas añadiendo gotas una a una agitando suavemente hasta que el líquido vira de rojo a verde. El número de gotas gastadas es exactamente tu dureza en grados alemanes (°dH). Por ejemplo, si cambia en la gota 14, tienes 14 °dH exactos y sabes sin margen de duda qué nivel programar en tu cafetera.",
+      "queryES": "test gotas dureza agua gh kh",
+      "queryUS": "api gh kh test kit water hardness drops"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-ajustar-dureza",
+      "heading": "Por qué el ajuste de dureza protege tu cafetera y mejora el espresso",
+      "level": 2,
+      "paragraphs": [
+        "Las cafeteras superautomáticas no tienen un sensor físico que analice la cal del agua en tiempo real. En su lugar, utilizan un algoritmo interno que cruza los litros de agua bombeados con el nivel de dureza que tú hayas introducido en el menú de configuración para calcular cuándo encender el testigo de descalcificación y cuándo pedir el cambio del cartucho interno (como Philips AquaClean o De'Longhi DLSC002).",
+        "Si vives en una zona con agua blanda (como Madrid o Bogotá) y dejas la máquina configurada en nivel 4 de fábrica, la cafetera te obligará a descalcificar y cambiar filtros el doble de veces de lo necesario. Por el contrario, si vives en una zona con agua muy dura (como Valencia o Monterrey) y la dejas en nivel 1, el termobloque se obstruirá de sarro antes de que salte la alerta."
+      ],
+      "bullets": [
+        "Ajuste demasiado alto: gasto innecesario en pastillas descalcificadoras y filtros.",
+        "Ajuste demasiado bajo: pérdida de temperatura, menor crema y avería en la electroválvula.",
+        "Agua equilibrada (~4 a 8 °dH): extracción óptima de dulzor y acidez en el grano."
+      ],
+      "callout": {
+        "label": "Regla Fundamental de Medición",
+        "text": "Mide siempre el agua que REALMENTE vas a echar al depósito de la cafetera. Si rellenas el depósito con agua de una jarra filtrante o de garrafa embotellada, haz el test sobre esa agua ya tratada, no sobre el grifo directo."
+      }
+    },
+    {
+      "id": "como-convertir-unidades-dh-fh-ppm",
+      "heading": "Cómo convertir ppm, grados alemanes (°dH) y grados franceses (°fH)",
+      "level": 2,
+      "paragraphs": [
+        "El mayor quebradero de cabeza al leer la etiqueta de un test o el informe de la compañía de aguas es que cada país utiliza una unidad distinta. En España y Latinoamérica es habitual encontrar informes municipales en mg/L de CaCO3 (equivalente a ppm) o en grados franceses (°fH), mientras que los manuales de cafeteras europeas piden grados alemanes (°dH).",
+        "Para pasar de ppm (mg/L de CaCO3) a grados alemanes (°dH), divide el valor entre 17.85. Para pasar de grados franceses (°fH) a grados alemanes (°dH), multiplica por 0.56 (o divide entre 1.78). Por ejemplo, un agua con 250 ppm equivale a 25 °fH o 14 °dH."
+      ],
+      "bullets": [
+        "1 °dH = 17.85 ppm (mg/L CaCO3) = 1.78 °fH.",
+        "1 °fH = 10 ppm (mg/L CaCO3) = 0.56 °dH.",
+        "Ejemplo práctico: 180 ppm / 17.85 = 10.08 °dH (Nivel 2 en casi todas las marcas)."
+      ]
+    },
+    {
+      "id": "configuracion-segun-marca-cafetera",
+      "heading": "Cómo programar el nivel en De'Longhi, Philips/Saeco, Jura y Siemens",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la lógica es idéntica en todas las marcas, cada fabricante agrupa los grados alemanes en 4 o 5 escalones en su menú de ajustes. Antes de confirmar el nivel, revisa si vas a usar un cartucho interno dentro del depósito, ya que algunas máquinas como Philips AquaClean o Jura Claris ajustan automáticamente el contador cuando activas la función de filtro.",
+        "En De'Longhi (Magnifica, Dinamica, Eletta) mantén pulsado el botón de menú o enjuague según el modelo hasta que parpadeen los cuatro indicadores de intensidad/granos: 1 luz encendida equivale a agua blanda (<7 °dH) y 4 luces a agua muy dura (>21 °dH). En Philips/Saeco basta entrar en Ajustes -> Dureza del agua y marcar las 1 a 4 gotas correspondientes a los cuadros rojos de la tira."
+      ],
+      "bullets": [
+        "De'Longhi: Escala de 1 a 4 niveles (Nivel 1: <7 °dH | Nivel 2: 7–14 °dH | Nivel 3: 14–21 °dH | Nivel 4: >21 °dH).",
+        "Philips / Saeco: 4 niveles en pantalla o mediante tiras de 4 cuadros reactivos.",
+        "Jura / Bosch / Siemens: Permiten introducir el rango exacto en °dH o niveles 1–4 desde el menú de mantenimiento."
+      ]
+    },
+    {
+      "id": "que-pasa-si-usas-agua-embotellada-u-osmosis",
+      "heading": "Qué nivel configurar si usas agua embotellada o de ósmosis inversa",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas agua de ósmosis inversa o agua mineral de mineralización muy débil (con residuo seco inferior a 50 mg/L), debes programar tu cafetera en el Nivel 1 (el más blando). En este escenario no suele ser necesario instalar un filtro anti-cal en el depósito, aunque un filtro básico de carbón puede seguir aportando frescura si el agua pasa días en el tanque.",
+        "Un error muy frecuente con el agua embotellada es asumir que todas son blandas: algunas aguas minerales naturales tienen un contenido elevado de calcio y bicarbonatos (por encima de 150 mg/L de residuo seco o >12 °dH). Mídelas siempre con una tira reactiva antes de confiar en la etiqueta frontal."
+      ],
+      "bullets": [
+        "Ósmosis inversa: programa Nivel 1 y descalcifica solo de forma preventiva una vez al año.",
+        "Agua de jarra filtrante: mide el agua recién filtrada; suele bajar de Nivel 3–4 a Nivel 1–2.",
+        "Recuerda que el filtro de la cafetera dura 2–3 meses: si se agota, la dureza vuelve a subir."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué kit de medición comprar para tu cafetera en casa",
+    "paragraphs": [
+      "Si solo quieres confirmar rápidamente en qué nivel programar tu máquina De'Longhi, Philips o Krups y revisar de vez en cuando el estado de tu filtro de jarra, un bote de tiras reactivas 16-en-1 es la opción más barata y cómoda.",
+      "Si eres entusiasta del café de especialidad o tienes una cafetera de gama alta donde buscas controlar tanto la cal (GH) como la alcalinidad tampón (KH) para no apagar la acidez del café, elige un kit de gotas titulométrico GH/KH."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un medidor digital TDS para saber la dureza del agua de la cafetera?",
+      "answer": "Sirve solo como referencia aproximada, no como medida exacta de dureza. Un medidor TDS mide todos los sólidos disueltos (incluyendo sodio tras un descalcificador de sal, que no genera cal), mientras que una tira reactiva o kit GH mide específicamente calcio y magnesio."
+    },
+    {
+      "question": "¿Si pongo el filtro AquaClean o De'Longhi DLSC002 en el depósito debo bajar la dureza en el menú?",
+      "answer": "No manualmente. En la mayoría de cafeteras superautomáticas debes configurar la dureza real del agua que viertes en el tanque y activar en el menú la opción 'Filtro instalado'. La electrónica de la máquina ya recalcula internamente el intervalo de descalcificación."
+    },
+    {
+      "question": "¿Cada cuánto cambia la dureza del agua del grifo?",
+      "answer": "En grandes ciudades con varios embalses o plantas desaladoras (como Barcelona, Madrid o Ciudad de México) la dureza puede variar según la época del año o el origen del suministro. Conviene repetir la prueba con una tira reactiva cada 6 meses."
+    },
+    {
+      "question": "¿Qué dureza es la ideal para que el espresso salga rico y sin cal?",
+      "answer": "Según la Specialty Coffee Association (SCA), el rango óptimo para preparar café se sitúa entre 3 y 5 °dH (aprox. 50–90 ppm de CaCO3) con una alcalinidad moderada. Este equilibrio protege las resistencias frente al sarro y permite extraer los aromas del tueste."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-cafeteras-superautomaticas-espresso",
+    "philips-saeco-aquaclean-ca6903-analisis",
+    "como-activar-philips-aquaclean-sin-error-8-filtros",
+    "como-instalar-cebar-filtro-delonghi-dlsc002-sin-aire"
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": 112,
+  "slug": "usar-filtro-agua-cafetera-o-descalcificar-cada-cuanto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-cafeteras-electrodomesticos",
+  "title": "Si Uso Filtro en la Cafetera, ¿Tengo Que Descalcificarla Igual?",
+  "metaDescription": "Cómo interactúan los cartuchos de resina con el contador de cal interno de Philips, De'Longhi y Krups, y cuándo usar descalcificador líquido.",
+  "primaryKeyword": "si uso filtro de agua en cafetera tengo que descalcificar igual",
+  "secondaryKeywords": [
+    "si uso filtro de agua en cafetera tengo que descalcificar igual guia",
+    "filtros cafeteras electrodomesticos mantenimiento",
+    "De'Longhi EcoDecalk solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: si uso filtro de agua en cafetera tengo que descalcificar igual.",
+  "amazonBrandsModels": [
+    "De'Longhi EcoDecalk",
+    "Philips AquaClean CA6903"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Filtro Resina + Descalcificador Ácido Láctico",
+    "compatibleSystems": "Philips/Saeco AquaClean, De'Longhi DLSC002, Bosch/Siemens TZ70003, Krups F088",
+    "micronRating": "Resina catiónica + carbón activo (~20 µm)",
+    "certifications": "Fórmulas biodegradables TÜV / Grado alimentario",
+    "serviceLife": "Filtro cada 2–3 meses | Descalcificación cada 6–18 meses según marca"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1613,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, incluso usando filtro de agua en el depósito tendrás que descalcificar la cafetera tarde o temprano, aunque con mucha menor frecuencia. Ningún cartucho de depósito elimina el 100 % del calcio disuelto durante toda su vida útil, y además las marcas dejan pasar un pequeño bypass mineral para preservar el sabor del espresso. El filtro espacia el aviso de descalcificación de cada 2–3 meses a cada 6–18 meses (o hasta 5.000 tazas tras 8 filtros en Philips AquaClean).",
+  "comparisonTable": {
+    "caption": "Frecuencia de descalcificación con y sin filtro según fabricante de cafetera",
+    "headers": [
+      "Marca / Sistema",
+      "Sin filtro (agua media/dura)",
+      "Con filtro de depósito activo",
+      "Límite del contador interno",
+      "Descalcificador recomendado"
+    ],
+    "rows": [
+      [
+        "Philips / Saeco (AquaClean CA6903)",
+        "Cada 2–3 meses (~400 tazas)",
+        "Tras 8 filtros seguidos (~5.000 tazas)",
+        "Pide descalcificar obligatoriamente tras el 8.º filtro",
+        "Philips CA6700 (ácido cítrico/láctico)"
+      ],
+      [
+        "De'Longhi (Magnifica / Dinamica DLSC002)",
+        "Cada 1,5–3 meses",
+        "Cada 4–6 meses (espacia ~2x el aviso)",
+        "Calculado por litros y dureza configurada",
+        "De'Longhi EcoDecalk (ácido láctico)"
+      ],
+      [
+        "Bosch / Siemens (Brita Intenza TZ70003)",
+        "Cada 2–3 meses",
+        "Cada 6–9 meses (programa Calc'nClean)",
+        "Ajustado según anillo A-B-C y menú",
+        "Pastillas Bosch TCZ8002A"
+      ],
+      [
+        "Krups (Claris F088)",
+        "Cada 2 meses",
+        "Cada 4–6 meses",
+        "Contador por ciclos de café y vapor",
+        "Krups F054 / Ácido láctico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips AquaClean CA6903/10 Filtro de Agua Antical (Pack 2)",
+      "badge": "Máximo Espaciado de Descalcificación",
+      "bestFor": "Propietarios de cafeteras Philips LatteGo, Series 2200/3200/5400 y Saeco con depósito AquaClean",
+      "technology": "Intercambio iónico microporoso patentado + carbón activo",
+      "certifications": "Ensayado por TÜV / Libre de BPA",
+      "capacityOrLife": "Hasta 625 tazas por filtro (~3 meses) | 5.000 tazas con 8 filtros",
+      "priceRange": "24–32 €/$ (pack de 2)",
+      "keySpecs": [
+        "Retrasa la alerta de descalcificación hasta completar 8 cambios de filtro consecutivos",
+        "Flujo microporoso que evita que partículas de cal lleguen al circuito",
+        "Instalación Click&Go en el conector azul del depósito",
+        "Compatible con gamas Philips EP y Saeco PicoBaristo/Incanto/Xelsis modernas"
+      ],
+      "pros": [
+        "Es el sistema que más tiempo evita tener que ejecutar el ciclo largo de descalcificación",
+        "Protege el calentador Thermoblock manteniendo temperatura estable en la extracción",
+        "Elimina el sabor a cloro que arruina los espressos suaves"
+      ],
+      "cons": [
+        "Si olvidas activar el filtro en el menú o dejas pasar el aviso, el contador vuelve al modo rápido",
+        "Tras el octavo filtro la máquina exige obligatoriamente descalcificar para reiniciar el ciclo"
+      ],
+      "analysis": "El sistema Philips AquaClean CA6903 es el mejor ejemplo de cómo un cartucho bien integrado dialoga con el software de la cafetera. A diferencia de otros filtros genéricos, su tecnología de intercambio iónico reduce drásticamente el calcio antes de que entre a la bomba, permitiendo que la electrónica de Philips ignore el contador estándar de cal durante 8 ciclos seguidos (hasta 5.000 tazas de 100 ml). No obstante, al llegar al noveno ciclo o si el filtro se agota sin reponerlo a tiempo, el propio software bloquea el contador hasta que completes una descalcificación química.",
+      "queryES": "Philips AquaClean CA6903 filtro cafetera",
+      "queryUS": "Philips AquaClean CA6903 water filter"
+    },
+    {
+      "name": "De'Longhi EcoDecalk DLSC500 Descalcificador Líquido Ecológico (500 ml)",
+      "badge": "Descalcificador Seguro para Calderas",
+      "bestFor": "Descalcificación periódica de cualquier superautomática o espresso manual (De'Longhi, Philips, Krups, Sage)",
+      "technology": "Ácido láctico de origen vegetal de alta eficacia",
+      "certifications": "Fórmula biodegradable probada en laboratorio para aluminio y acero",
+      "capacityOrLife": "5 dosis de 100 ml (para 5 ciclos completos)",
+      "priceRange": "11–16 €/$",
+      "keySpecs": [
+        "Botella de 500 ml con marcas dosificadoras cada 100 ml",
+        "Disuelve incrustaciones de carbonato cálcico más rápido que el ácido cítrico tradicional",
+        "No ataca las juntas de silicona ni corroe calderas de aluminio",
+        "Válido para gamas Magnifica, Dinamica, Eletta, Dedica y otras marcas"
+      ],
+      "pros": [
+        "Mucho más suave con metales internos y juntas que el vinagre o el ácido cítrico puro",
+        "No deja olor residual agrio tras el aclarado final",
+        "Excelente rendimiento: un bote cubre entre 2 y 4 años si usas filtro en el depósito"
+      ],
+      "cons": [
+        "Debe retirarse SIEMPRE el filtro de agua del depósito antes de echar el líquido descalcificador",
+        "Si la cafetera ya está completamente atascada por años sin mantenimiento, puede requerir dos ciclos"
+      ],
+      "analysis": "Incluso manteniendo los cartuchos al día, toda cafetera acumula microcristales de cal en la válvula de vapor y en el intercambiador térmico. Para ese mantenimiento anual o semestral, De'Longhi EcoDecalk es la opción más recomendable del mercado frente a remedios caseros. Su base de ácido láctico disuelve el sarro con rapidez sin corroer los bloques de aluminio ni resecar las juntas tóricas de goma, evitando fugas internas que suelen aparecer tras usar vinagre blanco.",
+      "queryES": "De'Longhi EcoDecalk DLSC500 descalcificador",
+      "queryUS": "DeLonghi EcoDecalk descaler 500ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-contador-cal-cafetera",
+      "heading": "Por qué salta el aviso de cal aunque tengas el filtro puesto",
+      "level": 2,
+      "paragraphs": [
+        "Las cafeteras superautomáticas modernas no tienen un sensor químico dentro de la caldera que 'vea' la cal acumulada. Lo que llevan es un caudalímetro (flujómetro) que cuenta los litros exactos de agua bombeados y aplica una fórmula matemática según la dureza del agua que configuraste el primer día.",
+        "Cuando instalas un filtro de agua y lo activas en el menú de la cafetera, el software multiplica ese margen de litros (por ejemplo, pasa de pedir descalcificación cada 40 litros a pedirla cada 100 litros, o cada 625 tazas en AquaClean). Sin embargo, si no confirmas en la pantalla que has cambiado el filtro, o si te retrasas una semana en sustituirlo cuando caduca, el sistema vuelve automáticamente al cálculo de agua sin filtrar y enciende la luz roja o naranja de descalcificación."
+      ],
+      "bullets": [
+        "Philips / Saeco: permite enlazar hasta 8 filtros AquaClean antes de forzar una descalcificación obligatoria.",
+        "De'Longhi: duplica aproximadamente el intervalo de litros cuando activas el filtro DLSC002 en el menú, pero sigue pidiendo EcoDecalk cada pocos meses.",
+        "Bosch / Siemens: combina la información del filtro TZ70003 con la dureza programada para espaciar el aviso 'Calc'nClean'."
+      ]
+    },
+    {
+      "id": "por-que-el-filtro-no-elimina-100-cal",
+      "heading": "Por qué ningún filtro de depósito elimina el 100 % del sarro",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los cartuchos para cafetera contienen resina de intercambio iónico, están diseñados intencionadamente para dejar pasar una pequeña fracción de minerales (el llamado bypass o agua de equilibrio) por dos razones técnicas: primero, un agua con 0 minerales daña la extracción del café produciendo espressos ácidos y sin crema; segundo, los sensores capacitivos o sondas de nivel de algunas máquinas necesitan conductividad mínima en el agua para detectar si el depósito está lleno.",
+        "Además, hacia el final de la vida útil del cartucho (a partir del día 45–60), la resina pierde capacidad de intercambio y deja pasar progresivamente más carbonato cálcico. Ese pequeño goteo mineral acaba depositándose en la resistencia del Thermoblock donde el agua alcanza los 90–130 °C (especialmente al hacer vapor para leche)."
+      ],
+      "callout": {
+        "label": "Error fatal al descalcificar",
+        "text": "Retira SIEMPRE el cartucho filtrante del depósito antes de verter el líquido descalcificador. El ácido láctico o cítrico destruye al instante la resina de intercambio iónico del filtro y deja residuos químicos atrapados en el carbón."
+      }
+    },
+    {
+      "id": "agua-osmosis-o-embotellada-debil",
+      "heading": "¿Qué pasa si uso agua de ósmosis inversa o embotellada blanda?",
+      "level": 2,
+      "paragraphs": [
+        "Si rellenas el depósito de tu cafetera con agua de ósmosis inversa (con TDS de 15 a 40 ppm) o agua mineral muy débil (como Bezoya en España, con apenas 11 mg/L de residuo seco), no necesitas instalar filtro antical en el depósito. De hecho, añadir un filtro de resina sobre agua ya casi pura puede dejarla demasiado blanda y empeorar el sabor del café.",
+        "En ese escenario, basta con ajustar la dureza en el menú de la cafetera al nivel 1 (agua blanda) y realizar una descalcificación preventiva suave una vez al año para limpiar las trazas mínimas que puedan quedar en la boquilla de vapor y mantener el contador de mantenimiento al día."
+      ]
+    },
+    {
+      "id": "por-que-nunca-usar-vinagre",
+      "heading": "Ácido láctico vs. ácido cítrico vs. vinagre: qué líquido no daña tu máquina",
+      "level": 2,
+      "paragraphs": [
+        "Cuando toca descalcificar, usar vinagre doméstico es uno de los errores más caros en reparación de cafeteras. El ácido acético del vinagre ataca las juntas de goma EPDM/silicona del grupo de infusión, corroe los racores de latón y deja un olor persistente muy difícil de enjuagar en el circuito de vapor.",
+        "El ácido cítrico en polvo funciona, pero en concentraciones altas y a temperatura elevada puede formar citrato cálcico insoluble si la máquina lleva mucha cal acumulada, además de resultar algo agresivo con calderas de aluminio. Por eso los fabricantes como De'Longhi, Bosch y Krups recomiendan descalcificadores líquidos formulados con ácido láctico (como EcoDecalk) o mezclas tamponadas específicas que disuelven el sarro sin dañar metales ni gomas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Calendario práctico de mantenimiento para tu cafetera",
+    "paragraphs": [
+      "Si vives en una zona de agua media o dura (más de 120 mg/L de CaCO3), la combinación más rentable y segura para alargar la vida de la cafetera es usar el cartucho filtrante oficial (o compatible certificado TÜV) cambiándolo cada 2–3 meses según indique el fabricante, y ejecutar un ciclo completo con descalcificador de ácido láctico cada vez que la máquina lo solicite (normalmente cada 6 a 12 meses).",
+      "Si en casa ya tienes ósmosis inversa bajo el fregadero o usas agua mineral de mineralización muy débil, puedes prescindir del cartucho de depósito, configurar la dureza al mínimo en los ajustes de la máquina y hacer una única descalcificación anual preventiva con EcoDecalk."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo ignorar la luz de descalcificación si siempre uso filtro de agua?",
+      "answer": "No es recomendable. Aunque el filtro reduce entre el 70 % y el 90 % de la cal, siempre pasa un remanente mineral que se acumula lentamente en el calentador y en la lanza de vapor. Además, muchas máquinas bloquean funciones o reducen la temperatura hasta que completas el ciclo."
+    },
+    {
+      "question": "¿Hay que quitar el filtro del depósito para descalcificar la cafetera?",
+      "answer": "Sí, obligatoriamente. Si dejas el filtro puesto mientras pasas el descalcificador líquido, el ácido arruinará la resina interna del cartucho y contaminará el carbón activado. Sácalo antes de empezar y vuelve a colocarlo (o pon uno nuevo) tras el aclarado final."
+    },
+    {
+      "question": "¿Cuántos litros dura un bote de De'Longhi EcoDecalk de 500 ml?",
+      "answer": "Cada ciclo de descalcificación utiliza una dosis de 100 ml mezclada con agua según el manual de tu cafetera, por lo que una botella de 500 ml rinde para 5 ciclos completos (entre 2 y 4 años de uso si utilizas filtro en el depósito)."
+    },
+    {
+      "question": "¿Sirve el filtro Philips AquaClean para cafeteras De'Longhi o Bosch?",
+      "answer": "No. Cada marca usa una boquilla de conexión distinta en el fondo del depósito. Philips y Saeco modernas usan AquaClean CA6903, De'Longhi usa el cartucho DLSC002 de rosca, y Bosch/Siemens utilizan el Brita Intenza TZ70003."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-cafeteras-superautomaticas-espresso",
+    "philips-saeco-aquaclean-ca6903-analisis",
+    "como-activar-philips-aquaclean-sin-error-8-filtros",
+    "como-instalar-cebar-filtro-delonghi-dlsc002-sin-aire"
+  ]
+}

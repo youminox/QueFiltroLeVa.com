@@ -1,0 +1,229 @@
+{
+  "id": 123,
+  "slug": "arsenico-plomo-metales-pesados-agua-latinoamerica-espana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "osmosis-inversa",
+  "title": "Cómo Eliminar Arsénico, Plomo y Metales Pesados del Agua en Casa",
+  "metaDescription": "Guía técnica sobre qué filtros eliminan realmente metales pesados (ósmosis inversa NSF 58 vs carbón NSF 53) en zonas de riesgo.",
+  "primaryKeyword": "como eliminar arsenico plomo y metales pesados del agua casa",
+  "secondaryKeywords": [
+    "como eliminar arsenico plomo y metales pesados del agua casa guia",
+    "osmosis inversa mantenimiento",
+    "Waterdrop G3P600 solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: como eliminar arsenico plomo y metales pesados del agua casa.",
+  "amazonBrandsModels": [
+    "Waterdrop G3P600",
+    "APEC ROES-50",
+    "PUR Plus FM2500V"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "NSF/ANSI 58 (RO) & NSF/ANSI 53 (Pb)",
+    "compatibleSystems": "Ósmosis inversa bajo fregadero y bloques catalíticos certificados",
+    "micronRating": "0.0001 µm (Membrana RO) / 0.5 µm (Carbón bloque NSF 53)",
+    "certifications": "NSF/ANSI 58 (Arsénico V y metales) / NSF/ANSI 53 (Plomo y mercurio)",
+    "serviceLife": "Membrana RO 24–36 meses / Prefiltros 6–12 meses"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1645,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para eliminar arsénico, plomo y metales pesados disueltos en el agua doméstica no basta con un filtro básico de cloro (NSF 42) ni con hervir el agua, ya que hervir concentra aún más los metales. El plomo particulado y disuelto se reduce eficazmente con bloques de carbón certificados NSF/ANSI 53, mientras que el arsénico pentavalente (As V), cadmio, cromo y flúor requieren una membrana de ósmosis inversa certificada bajo la norma NSF/ANSI 58.",
+  "comparisonTable": {
+    "caption": "Eficacia real de cada tecnología doméstica frente a metales pesados (normas NSF/ANSI)",
+    "headers": [
+      "Contaminante",
+      "Jarra estándar (NSF 42)",
+      "Carbón bloque (NSF 53)",
+      "Ósmosis inversa (NSF 58)",
+      "Hervir el agua"
+    ],
+    "rows": [
+      [
+        "Plomo (tuberías antiguas)",
+        "Muy baja o nula",
+        "Alta (95% – 99%)",
+        "Muy alta (>99%)",
+        "Empeora (concentra)"
+      ],
+      [
+        "Arsénico V (acuíferos)",
+        "Nula (0%)",
+        "Nula o muy baja",
+        "Muy alta (95% – 99%)",
+        "Empeora (concentra)"
+      ],
+      [
+        "Arsénico III (trivalente)",
+        "Nula (0%)",
+        "Nula (0%)",
+        "Media (requiere oxidación)",
+        "Empeora (concentra)"
+      ],
+      [
+        "Mercurio, Cobre y Cadmio",
+        "Nula o parcial",
+        "Alta (mercurio/plomo)",
+        "Muy alta (>98%)",
+        "Empeora (concentra)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Waterdrop G3P600 Ósmosis Inversa Sin Tanque (Certificación NSF 58)",
+      "badge": "Máxima Eficacia Metales + Arsénico",
+      "bestFor": "Hogares en regiones con arsénico natural en acuíferos, nitratos o tuberías antiguas con plomo que buscan filtración certificada sin depósito.",
+      "technology": "Ósmosis inversa de 8 etapas con membrana RO de 0.0001 micras y bomba de flujo directo",
+      "certifications": "IAPMO R&T NSF/ANSI 58, NSF/ANSI 372 (libre de plomo) y FCC",
+      "capacityOrLife": "600 GPD (2,270 L/día) / Membrana RO hasta 24 meses",
+      "priceRange": "420–520 €/$",
+      "keySpecs": [
+        "Reducción certificada de arsénico, plomo, cromo, fluoruro, PFAS y TDS",
+        "Relación de rechazo eficiente 2:1 (2 litros puros por cada 1 de desecho)",
+        "Grifo inteligente con lector TDS en tiempo real y aviso de cambio",
+        "Sin tanque presurizado: evita estancamiento y ahorra el 70% del mueble"
+      ],
+      "pros": [
+        "Certificación NSF/ANSI 58 oficial que valida la retención de metales pesados disueltos",
+        "Caudal rápido de 1.6 L/min directamente al grifo sin esperas",
+        "Control instantáneo del TDS para verificar que la membrana sigue intacta"
+      ],
+      "cons": [
+        "Requiere toma de corriente eléctrica bajo el fregadero",
+        "Inversión inicial superior a la de un sistema RO tradicional con tanque"
+      ],
+      "analysis": "Cuando existe sospecha real de arsénico en aguas subterráneas o presencia simultánea de múltiples metales pesados, la ósmosis inversa sin tanque Waterdrop G3P600 ofrece la barrera física más segura del mercado doméstico. Su membrana de 0.0001 micras deja pasar únicamente moléculas de agua, rechazando hacia el desagüe los iones de arsénico V, plomo, cadmio, cobre y nitratos. Además, la pantalla LED integrada en el grifo auxiliar muestra el nivel de sólidos disueltos totales (TDS) en cada vaso, permitiendo detectar al instante cualquier pérdida de rendimiento de la membrana sin depender de suposiciones.",
+      "queryES": "waterdrop g3p600 osmosis inversa sin tanque",
+      "queryUS": "waterdrop g3p600 tankless reverse osmosis system nsf 58"
+    },
+    {
+      "name": "APEC Water Systems ROES-50 (Ósmosis Inversa Clásica 5 Etapas)",
+      "badge": "Alternativa Clásica Sin Electricidad",
+      "bestFor": "Viviendas con buena presión hidráulica (>3 bar) que prefieren un sistema RO tradicional con depósito y bajo coste de recambios.",
+      "technology": "Ósmosis inversa de 5 etapas con membrana TFC Dow Filmtec de 0.0001 µm",
+      "certifications": "Componentes certificados WQA / NSF 58 y libre de BPA",
+      "capacityOrLife": "50 GPD / Membrana RO 24–36 meses",
+      "priceRange": "190–250 €/$",
+      "keySpecs": [
+        "No requiere enchufe eléctrico (funciona con la presión de la red)",
+        "Incluye tanque presurizado de 15 litros (aprox. 8–10 L útiles)",
+        "Usa cartuchos estándar de 10 pulgadas muy fáciles de encontrar",
+        "Elimina hasta el 99% de arsénico, plomo, radio, fluoruro y sales"
+      ],
+      "pros": [
+        "Precio muy contenido para un equipo de ósmosis inversa completo de 5 etapas",
+        "Independiente de cortes eléctricos gracias al depósito presurizado",
+        "Mantenimiento semestral económico con filtros universales"
+      ],
+      "cons": [
+        "Desperdicia más agua de rechazo (aprox. 3:1 o 4:1) que un sistema tankless con bomba",
+        "El tanque ocupa bastante espacio debajo del fregadero"
+      ],
+      "analysis": "El APEC ROES-50 es un clásico consolidado para quienes necesitan eliminar metales pesados con un presupuesto ajustado o no tienen enchufe eléctrico debajo del fregadero. Al montar una membrana de película delgada (TFC) de 0.0001 micras precedida por un filtro de sedimentos y dos bloques de carbón activado, alcanza tasas de rechazo superiores al 95–99% frente a plomo, cobre, mercurio y arsénico pentavalente. Su punto fuerte es el uso de carcasas estándar de 10 pulgadas, evitando depender de cartuchos propietarios caros a largo plazo.",
+      "queryES": "apec roes 50 osmosis inversa 5 etapas",
+      "queryUS": "apec roes 50 reverse osmosis water filter system"
+    }
+  ],
+  "sections": [
+    {
+      "id": "origen-metales-espana-latinoamerica",
+      "heading": "De dónde vienen el arsénico y el plomo en España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "La presencia de metales pesados en el grifo responde a dos orígenes muy distintos. El arsénico suele ser de origen geológico natural: el agua subterránea disuelve minerales ricos en arsénico en acuíferos profundos de regiones como la llanura Chaco-Pampeana en Argentina, el norte de Chile, zonas de Guanajuato, Durango o Sonora en México, y áreas concretas de Castilla y León o Madrid en España.",
+        "El plomo y el cobre, en cambio, raramente salen de la planta potabilizadora municipal; se incorporan en el último tramo del recorrido. Edificios construidos antes de 1980 en ciudades europeas y latinoamericanas aún conservan acometidas antiguas, soldaduras de plomo o griferías de latón de baja calidad que liberan metal cuando el agua queda estancada toda la noche."
+      ],
+      "bullets": [
+        "Arsénico: riesgo principal en pozos privados, zonas rurales y acuíferos volcánicos o sedimentarios.",
+        "Plomo: riesgo principal en cascos históricos urbanos con tuberías previas a 1975–1980.",
+        "Mercurio y cadmio: asociados a vertidos industriales o minería en cuencas fluviales."
+      ],
+      "callout": {
+        "label": "Advertencia Crítica",
+        "text": "Hervir el agua NO elimina el arsénico ni el plomo. Al evaporarse parte del líquido, la concentración de metal pesado por mililitro aumenta peligrosamente."
+      }
+    },
+    {
+      "id": "nsf-53-vs-nsf-58",
+      "heading": "Por qué un filtro de carbón normal no sirve contra el arsénico (NSF 42 vs 53 vs 58)",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más graves al comprar un filtro es asumir que todos los cartuchos de carbón activado retienen lo mismo. La certificación NSF/ANSI 42 únicamente evalúa estética (cloro, sabor y partículas); un filtro con solo NSF 42 deja pasar prácticamente todo el plomo y el 100% del arsénico.",
+        "Si tu único problema son tuberías antiguas con plomo o cobre en agua clorada de red, un filtro de bloque de carbón denso o grifo certificado bajo la norma NSF/ANSI 53 (como un PUR Plus o un Waterdrop avanzado) sí reduce el plomo hasta en un 99%. Pero si hay arsénico disuelto, nitratos o fluoruro, necesitas obligatoriamente ósmosis inversa certificada NSF/ANSI 58 o medios de adsorción férrica específicos."
+      ],
+      "bullets": [
+        "NSF/ANSI 42: Solo cloro, olor y sedimentos estéticos.",
+        "NSF/ANSI 53: Reduce plomo, mercurio, quistes y ciertos compuestos orgánicos.",
+        "NSF/ANSI 58: Norma específica de ósmosis inversa para arsénico V, radio, cromo y TDS."
+      ]
+    },
+    {
+      "id": "arsenico-iii-vs-arsenico-v",
+      "heading": "El detalle técnico clave: Arsénico III frente a Arsénico V",
+      "level": 2,
+      "paragraphs": [
+        "En química del agua, el arsénico aparece en dos estados de oxidación: arsénico pentavalente (As V, arseniato), que tiene carga eléctrica negativa y es retenido con enorme eficacia (95–99%) por las membranas de ósmosis inversa; y arsénico trivalente (As III, arsenito), una molécula neutra mucho más difícil de rechazar.",
+        "En aguas municipales cloradas, el cloro oxida de forma natural el As III convirtiéndolo en As V, facilitando que equipos como el Waterdrop G3P600 o el APEC ROES-50 lo bloqueen casi por completo. Sin embargo, si extraes agua directamente de un pozo profundo sin cloro, es imprescindible realizar un análisis de laboratorio previo para verificar la especiación del arsénico y, si predomina el As III, instalar una pre-cloración o un cartucho de hidróxido férrico granular."
+      ],
+      "bullets": [
+        "Agua de red clorada: el arsénico suele estar en forma As V (ósmosis inversa muy efectiva).",
+        "Agua de pozo anóxica: puede contener As III neutro (requiere oxidación previa).",
+        "Revisa el rechazo real midiendo el TDS y realizando analítica periódica si es agua de pozo."
+      ]
+    },
+    {
+      "id": "medidas-inmediatas-plomo-grifo",
+      "heading": "Protocolo inmediato si sospechas plomo en las tuberías de casa",
+      "level": 2,
+      "paragraphs": [
+        "Mientras instalas un equipo de ósmosis inversa o un filtro certificado NSF 53, existen hábitos sencillos que reducen drásticamente la exposición al plomo doméstico. El metal se disuelve mucho más rápido cuando el agua permanece inmóvil durante horas y cuando la temperatura es elevada.",
+        "Por la mañana o tras volver del trabajo, deja correr el grifo de agua fría entre 1 y 2 minutos (hasta notar el agua más fresca procedente de la tubería general de la calle) antes de llenar el vaso o la cafetera. Asimismo, utiliza siempre agua fría del grifo para cocinar o preparar biberones, nunca agua caliente de la caldera."
+      ],
+      "bullets": [
+        "Descarta el primer chorro estancado cada mañana (puedes recogerlo para limpieza o riego).",
+        "Desenrosca y limpia el aireador (perlizador) del grifo cada 3 meses: allí se acumulan escamas de plomo.",
+        "Usa exclusivamente agua fría para beber y hervir alimentos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué sistema elegir según tu riesgo real de metales pesados",
+    "paragraphs": [
+      "Si vives en una ciudad con agua de red controlada pero en un edificio antiguo con sospecha de plomo o cobre, un filtro certificado NSF/ANSI 53 en el grifo o bajo fregadero es rápido, económico y suficiente. En cambio, si resides en una zona endémica de arsénico, tienes nitratos agrícolas elevados o buscas la máxima barrera sanitaria posible, invierte en un sistema de ósmosis inversa con certificación NSF/ANSI 58 como el Waterdrop G3P600 o el APEC ROES-50.",
+      "Ante cualquier duda en agua de pozo privado, solicita primero un análisis físico-químico en un laboratorio acreditado para conocer la concentración exacta en microgramos por litro (µg/L) antes de dimensionar el tratamiento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una jarra Brita o Philips normal elimina el arsénico del agua?",
+      "answer": "No. Las jarras convencionales utilizan carbón activado granular y resina de intercambio iónico diseñadas para cloro, sabor y dureza cálcica. Algunos cartuchos avanzados reducen trazas de plomo y cobre, pero no están certificados para eliminar arsénico disuelto ni flúor."
+    },
+    {
+      "question": "¿Un medidor TDS barato de Amazon mide si hay plomo o arsénico?",
+      "answer": "No directamente. Un medidor TDS indica la suma total de sales y minerales disueltos en partes por millón (ppm), pero no distingue entre calcio inofensivo y arsénico tóxico. Sin embargo, en un equipo de ósmosis inversa sí sirve para confirmar que la membrana rechaza >90% de las sales."
+    },
+    {
+      "question": "¿Cuántos microgramos de arsénico o plomo permite la OMS en el agua potable?",
+      "answer": "Tanto la Organización Mundial de la Salud (OMS) como la normativa de la Unión Europea y la EPA estadounidense establecen un límite máximo estricto de 10 µg/L (10 ppb) para el arsénico y de 5 a 10 µg/L para el plomo, aunque el objetivo sanitario para plomo en población infantil es cero."
+    },
+    {
+      "question": "¿Cada cuánto hay que cambiar la membrana RO si filtro agua con metales pesados?",
+      "answer": "En condiciones normales de agua municipal, una membrana de ósmosis inversa dura entre 24 y 36 meses. Si el agua de entrada tiene alta dureza o sedimentos, cambiar los prefiltros de sedimentos y carbón cada 6–12 meses protege la membrana para que no pierda capacidad de rechazo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-osmosis-inversa-casa",
+    "mejores-osmosis-inversa-sobremesa-sin-instalacion",
+    "mejores-osmosis-inversa-sin-tanque-tankless",
+    "waterdrop-g3p600-osmosis-inversa-analisis"
+  ]
+}

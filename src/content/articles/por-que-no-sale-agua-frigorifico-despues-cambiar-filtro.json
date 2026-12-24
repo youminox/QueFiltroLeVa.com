@@ -1,0 +1,211 @@
+{
+  "id": 58,
+  "slug": "por-que-no-sale-agua-frigorifico-despues-cambiar-filtro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-refrigerador",
+  "title": "Por Qué No Sale Agua del Frigorífico tras Cambiar el Filtro",
+  "metaDescription": "Las 6 causas reales (aire atrapado, pestañas mal alineadas, válvula cerrada, tubo congelado o chip RFID) y cómo solucionarlo en minutos.",
+  "primaryKeyword": "por que no sale agua del frigorifico despues de cambiar el filtro",
+  "secondaryKeywords": [
+    "por que no sale agua del frigorifico despues de cambiar el filtro guia",
+    "filtros refrigerador mantenimiento",
+    "Samsung DA29-00020B solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: por que no sale agua del frigorifico despues de cambiar el filtro.",
+  "amazonBrandsModels": [
+    "Samsung DA29-00020B",
+    "LG LT1000P"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Diagnóstico de flujo en cartuchos internos",
+    "compatibleSystems": "Samsung, LG, Whirlpool EveryDrop, GE, Bosch",
+    "micronRating": "0.5 µm (bloque de carbón)",
+    "certifications": "NSF/ANSI 42 y 53",
+    "serviceLife": "6 meses por cartucho"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1495,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si después de cambiar el filtro no sale agua del dispensador de tu frigorífico, la causa casi nunca es una avería grave. En el 90 % de los casos se debe a aire comprimido atrapado en las tuberías (requiere purga intermitente de 12–15 litros), a un cartucho que no giró hasta el tope para abrir la válvula interna del cabezal, a un bloqueo por chip RFID (en marcas como GE) o a la presencia de un tapón protector plástico que olvidaste retirar de la boquilla.",
+  "comparisonTable": {
+    "caption": "Guía de diagnóstico rápido cuando no sale agua tras el cambio de filtro",
+    "headers": [
+      "Síntoma exacto",
+      "Causa probable",
+      "Prueba de verificación",
+      "Solución",
+      "Tiempo"
+    ],
+    "rows": [
+      [
+        "Se oye zumbido de válvula pero no cae gota o escupe aire",
+        "Aire atrapado en el filtro nuevo seco",
+        "Retirar filtro y ver si sale agua sin él",
+        "Purgar pulsando 10 s ON / 10 s OFF durante 3 min",
+        "3–5 minutos"
+      ],
+      [
+        "Silencio total o chorro nulo incluso tras 2 minutos",
+        "Cartucho mal encajado (válvula cerrada)",
+        "Comprobar si el filtro viejo sí deja salir agua",
+        "Desenroscar, alinear flechas y girar hasta oír clic",
+        "2 minutos"
+      ],
+      [
+        "Mensaje de error en pantalla (GE / Café)",
+        "Filtro sin chip RFID o incompatible",
+        "Revisar código RPWFE o XWFE en etiqueta",
+        "Usar cartucho con chip RFID o bypass oficial",
+        "5 minutos"
+      ],
+      [
+        "Caudal nulo tras dejar la puerta abierta mucho rato",
+        "Congelación del depósito interno trasero",
+        "El hielo sí cae o la línea trasera está fría",
+        "Subir temp nevera a 4–5 °C o descongelar 2 h",
+        "1–2 horas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung DA29-00020B (HAF-CIN/EXP) Original",
+      "badge": "Encaje de Precisión Samsung",
+      "bestFor": "Frigoríficos Samsung French Door y Side-by-Side donde los genéricos duros no llegan a abrir la válvula",
+      "technology": "Bloque de carbón activo de 0.5 µm con boquilla de doble lengüeta reforzada",
+      "certifications": "NSF/ANSI 42 y 53",
+      "capacityOrLife": "1,135 litros (300 galones) o 6 meses",
+      "priceRange": "38–48 €/$",
+      "keySpecs": [
+        "Tolerancia exacta en el cuarto de vuelta de 90°",
+        "Válvula de alivio integrada para evitar picos de presión",
+        "Reduce cloro, plomo, mercurio, benceno y quistes",
+        "Compatible con múltiples series RF, RS y RH"
+      ],
+      "pros": [
+        "Gira suave sin forzar las pestañas internas del cabezal Samsung",
+        "No requiere fuerza excesiva para abrir el paso del agua",
+        "Purga limpia con mínima expulsión de polvo de carbón"
+      ],
+      "cons": [
+        "Precio superior al de los packs compatibles de Waterdrop o Icepure",
+        "Si el receptáculo interno ya está agrietado por un genérico previo, requiere cambiar el cabezal"
+      ],
+      "analysis": "Uno de los escenarios más frecuentes en frigoríficos Samsung es comprar un compatible muy económico cuyo cuello plástico mide apenas medio milímetro menos de lo debido o tiene juntas tóricas demasiado gruesas. Al intentar girarlo, el filtro parece haber llegado al tope pero no termina de presionar los dos vástagos internos del cabezal, dejando el circuito cerrado. El cartucho original Samsung DA29-00020B garantiza la longitud exacta de inserción y evita que acabes rompiendo la carcasa receptora del frigorífico.",
+      "queryES": "Samsung DA29-00020B HAF-CIN original",
+      "queryUS": "Samsung DA29-00020B HAF-CIN water filter"
+    },
+    {
+      "name": "LG LT1000P / ADQ74793501 Original",
+      "badge": "Encaje de Precisión LG",
+      "bestFor": "Frigoríficos LG InstaView, Door-in-Door y Side-by-Side recientes",
+      "technology": "Bloque de carbón activo de coco con puerto de acople estrecho",
+      "certifications": "NSF/ANSI 42, 53 y 401",
+      "capacityOrLife": "757 litros (200 galones) o 6 meses",
+      "priceRange": "42–52 €/$",
+      "keySpecs": [
+        "Sustituye a ADQ74793501, ADQ74793502 y Kenmore 9980",
+        "Punta estrecha con tres muescas de alineación",
+        "Elimina hasta el 99.9 % de quistes y metales pesados",
+        "Caudal nominal de 0.5 GPM"
+      ],
+      "pros": [
+        "Encaje directo sin holguras que causen vibración o ruido de martillo",
+        "Certificación triple NSF incluyendo contaminantes emergentes (NSF 401)",
+        "Juntas pre-lubricadas con silicona alimentaria para giro suave"
+      ],
+      "cons": [
+        "Coste elevado si se sustituye cada 6 meses exactos",
+        "Muy fácil confundirlo con el antiguo LG LT700P (más corto y ancho)"
+      ],
+      "analysis": "En el caso de LG, el error clásico tras el cambio de filtro ocurre al confundir el modelo LT1000P (largo y delgado) con el LT700P o al no presionar hacia arriba antes de girar en los compartimentos de puerta. El LG LT1000P original cuenta con juntas de silicona de baja fricción que permiten empujar el cartucho hasta el fondo sin esfuerzo antes de girarlo 90 grados, asegurando la apertura completa de la válvula automática de paso.",
+      "queryES": "LG LT1000P ADQ74793501 filtro original",
+      "queryUS": "LG LT1000P ADQ74793501 water filter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-filtro-viejo-o-bypass",
+      "heading": "La prueba de los 30 segundos: ¿es culpa del filtro nuevo o de la nevera?",
+      "level": 2,
+      "paragraphs": [
+        "Antes de desmontar medio frigorífico, realiza la comprobación definitiva: extrae el filtro nuevo e inserta de nuevo el filtro antiguo (o el tapón de derivación / bypass si tu nevera traía uno). Pulsa el dispensador.",
+        "Si con el filtro viejo vuelve a salir agua al instante, acabas de demostrar que la electroválvula, la bomba y las tuberías están perfectas: el problema está al 100 % en el cartucho nuevo (mal girado, tapón plástico olvidado o incompatibilidad dimensional). Si tampoco sale agua con el filtro viejo, el problema está en la llave de paso cerrada, en un bloqueo de hielo o en la electroválvula."
+      ],
+      "bullets": [
+        "Revisa siempre la punta del filtro nuevo: muchos traen un capuchón transparente o azul de protección que impide el paso del agua si no se retira.",
+        "Compara cara a cara las pestañas y el diámetro de la boquilla del filtro nuevo con el antiguo."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "En modelos Samsung (DA29-00020B) y Whirlpool (EveryDrop), las muescas del receptáculo interior pueden desalinearse si giraste demasiado fuerte. Si el filtro nuevo no entra suave, usa una linterna para comprobar que la ranura interior esté en posición vertical antes de empujar."
+      }
+    },
+    {
+      "id": "aire-atrapado-y-purga-intermitente",
+      "heading": "Causa #1: Aire comprimido en el circuito (y por qué pulsar seguido no sirve)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando retiras un filtro usado y colocas uno nuevo totalmente seco, el depósito del cartucho está lleno de aire. Al pulsar la palanca del dispensador, el agua entra a presión desde la red y comprime ese aire en la parte superior del cilindro y en el serpentín enfriador detrás del cajón de verduras.",
+        "Si mantienes pulsado el dispensador de forma continua durante un minuto sin soltar, el aire simplemente rebota dentro de la cámara sin salir. El método eficaz es la purga intermitente: pulsa 5 a 10 segundos, suelta otros 10 segundos para que la burbuja suba y vuelva a pulsar. Repite el ciclo hasta extraer entre 12 y 15 litros de agua."
+      ],
+      "bullets": [
+        "Escucharás silbidos, gorgoteos y chorros entrecortados durante los primeros 2 litros: es completamente normal.",
+        "No uses el hielo de las primeras dos bandejas tras la purga, ya que puede contener aire o finos de carbón."
+      ]
+    },
+    {
+      "id": "chip-rfid-y-tubo-congelado",
+      "heading": "Causas ocultas: bloqueo por chip RFID y congelación del depósito interno",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un frigorífico GE (General Electric) o Café que usa los modelos RPWFE o XWFE, el problema puede ser electrónico, no mecánico. Estos equipos llevan un lector RFID dentro del receptáculo: si instalas un filtro genérico sin chip o un XWF antiguo en un hueco XWFE, la pantalla bloquea la electroválvula por software y no saldrá ni una gota.",
+        "La otra causa habitual tras cambiar el filtro es la congelación del depósito de agua frío (el serpentín plástico ubicado detrás del cajón inferior). Si dejaste las puertas abiertas 20 minutos mientras limpiabas o si el termostato del refrigerador está por debajo de 2 °C, el agua quieta dentro del tubo se congela formando un tapón de hielo."
+      ],
+      "bullets": [
+        "En GE con bloqueo RFID: verifica que el filtro diga expresamente 'con chip RFID compatible' o usa el original.",
+        "Si sospechas de tubo congelado: sube el frigorífico a 4–5 °C durante un par de horas o aplica aire templado (nunca muy caliente) con un secador de pelo en el panel trasero inferior interior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo evitar este problema en el próximo cambio de filtro",
+    "paragraphs": [
+      "Un truco sencillo para reducir a la mitad el tiempo de purga es llenar de agua fría del grifo el cartucho nuevo (dejándolo en remojo vertical 5 minutos) antes de insertarlo en el frigorífico. De este modo expulsas el aire antes de cerrar el circuito hidráulico.",
+      "Por último, anota siempre en el móvil o en la pegatina del filtro el código OEM exacto que funcionó sin problemas (por ejemplo, DA29-00020B, LT1000P o EDR1RXD1) y desconfía de genéricos sin marca cuyo cuello plástico no coincida milimétricamente con el original."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tarda en salir el agua después de poner un filtro nuevo?",
+      "answer": "Es normal que tarde entre 20 y 45 segundos en empezar a caer la primera gota mientras el agua llena el cilindro seco del filtro y recorre el serpentín interior. Si tras 90 segundos pulsando de forma intermitente no sale nada ni hace ruido de llenado, el filtro está mal encajado."
+    },
+    {
+      "question": "¿Por qué sale agua muy despacio (un hilo fino) tras cambiar el filtro?",
+      "answer": "Un caudal muy débil suele indicar que el cartucho no giró el último milímetro del cuarto de vuelta (dejando la válvula medio cerrada) o que queda una bolsa de aire grande atrapada. Retira el filtro, vuelve a insertarlo hasta escuchar el clic claro y purga 10 litros más."
+    },
+    {
+      "question": "¿Puede estropearse la nevera por pulsar el dispensador en vacío mientras purgo?",
+      "answer": "No se estropea por pulsaciones cortas de 10 segundos, pero evita mantener la palanca apretada más de 2 minutos seguidos sin que salga agua, ya que la bobina solenoide de la electroválvula se calienta si trabaja en seco de forma continua."
+    },
+    {
+      "question": "¿El reset de la luz roja del filtro desbloquea el paso de agua?",
+      "answer": "En el 95 % de las marcas (Samsung, LG, Whirlpool, Bosch) la luz roja es solo un recordatorio visual y no corta el agua. La única excepción importante son algunos modelos GE modernos con chip RFID, donde el bloqueo es inmediato si no detecta un chip válido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-frigorificos-refrigeradores",
+    "samsung-da29-00020b-haf-cin-analisis-compatibles",
+    "lg-lt1000p-adq74793501-analisis-compatibles",
+    "bosch-ultraclarity-pro-borplftr50-11032531-analisis"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": 102,
+  "slug": "que-filtro-lleva-frigorifico-hisense-beko-haier",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-refrigerador",
+  "title": "Qué Filtro de Agua Llevan los Frigoríficos Hisense, Beko y Haier",
+  "metaDescription": "Guía rápida para distinguir entre el cartucho interno Hisense HX2019F-A y los sistemas externos in-line de 1/4\" en marcas asiáticas y europeas.",
+  "primaryKeyword": "que filtro de agua lleva frigorifico hisense beko haier",
+  "secondaryKeywords": [
+    "que filtro de agua lleva frigorifico hisense beko haier guia",
+    "filtros refrigerador mantenimiento",
+    "Hisense HX2019F-A solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: que filtro de agua lleva frigorifico hisense beko haier.",
+  "amazonBrandsModels": [
+    "Hisense HX2019F-A",
+    "FilterLogic FFL-191X"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Hisense HX2019F-A / Externo In-Line 1/4\"",
+    "compatibleSystems": "Frigoríficos americanos (Side-by-Side y French Door) Hisense, Beko, Haier, Grundig",
+    "micronRating": "0.5 µm – 5 µm (carbón bloque de coco)",
+    "certifications": "NSF/ANSI 42 (cloro, sabor y olor)",
+    "serviceLife": "6 meses o 1,135–1,500 litros"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1463,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los frigoríficos Hisense, Beko y Haier con dispensador se dividen en dos sistemas: los modelos con compartimento interior en el techo o pared usan cartuchos específicos de bayoneta como el Hisense HX2019F-A (o DA2010CB en algunos Beko/Haier), mientras que la mayoría de modelos europeos y latinoamericanos sin hueco interior utilizan un filtro externo universal \"in-line\" de 1/4\" conectado en la manguera trasera.",
+  "comparisonTable": {
+    "caption": "Identificación de filtros más comunes en Hisense, Beko y Haier",
+    "headers": [
+      "Marca",
+      "Ubicación del filtro",
+      "Referencia OEM habitual",
+      "Compatible recomendado",
+      "Tipo de conexión"
+    ],
+    "rows": [
+      [
+        "Hisense",
+        "Interno (techo o pared derecha)",
+        "HX2019F-A (K1951404)",
+        "FilterLogic FFL-191X / Waterdrop WD-HX2019F",
+        "Bayoneta interna (giro 1/4 de vuelta)"
+      ],
+      [
+        "Hisense",
+        "Externo (detrás de la nevera)",
+        "Filtro in-line universal 1/4\"",
+        "FilterLogic FFL-191X / Samsung DA29-10105J",
+        "Push-fit 1/4\" (6.35 mm)"
+      ],
+      [
+        "Beko / Grundig",
+        "Interno (pared o zócalo)",
+        "4874960100 / 4918450200",
+        "FilterLogic FFL-191X (si es externo) / FFL-130B",
+        "Según modelo (revisar manual)"
+      ],
+      [
+        "Haier",
+        "Externo o Interno (según serie)",
+        "0060820860 / RF-2800-13 / In-line",
+        "FilterLogic FFL-191X (externo) / Aqualogis",
+        "Push-fit 1/4\" o rosca interna"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hisense HX2019F-A Filtro de Agua Interno Original",
+      "badge": "Original Hisense Interno",
+      "bestFor": "Frigoríficos americanos Hisense con carcasa de filtro dentro del compartimento refrigerador",
+      "technology": "Carbón activado en bloque de cáscara de coco",
+      "certifications": "NSF/ANSI 42 (reducción de cloro, olor y sabor)",
+      "capacityOrLife": "6 meses o 1,135 litros (300 galones)",
+      "priceRange": "28–42 €/$",
+      "keySpecs": [
+        "Referencia exacta HX2019F-A (también listado como K1951404 / HRF-Q)",
+        "Cabezal con dos orejetas de giro rápido de 90 grados",
+        "Válvula de cierre automático al extraer el cartucho",
+        "Caudal nominal de 1.9 L/min"
+      ],
+      "pros": [
+        "Encaje hermético sin riesgo de goteo dentro del frigorífico",
+        "Mantiene la presión adecuada para el fabricador de hielo",
+        "Calidad alimentaria certificada sin polvo de carbón persistente"
+      ],
+      "cons": [
+        "Precio unitario superior a los filtros externos universales",
+        "No sirve para modelos Hisense que llevan el filtro por fuera"
+      ],
+      "analysis": "El Hisense HX2019F-A es el cartucho propietario que equipan los frigoríficos americanos French Door y Side-by-Side modernos de Hisense (como las series RQ560, RS670 o RF540 según mercado). Se identifica fácilmente porque el cabezal termina en dos aletas planas laterales y una junta tórica doble en la boquilla central. Su bloque de carbón de coco elimina el cloro y los sabores plásticos de las tuberías de la vivienda, protegiendo tanto el dispensador de agua fría como la bandeja de cubitos de hielo.",
+      "queryES": "Hisense HX2019F-A filtro agua frigorifico",
+      "queryUS": "Hisense HX2019F-A refrigerator water filter"
+    },
+    {
+      "name": "FilterLogic FFL-191X Filtro Externo Universal In-Line 1/4\"",
+      "badge": "Universal Externo Más Vendido",
+      "bestFor": "Cualquier frigorífico Hisense, Beko o Haier conectado con tubo fino de 1/4\" por detrás",
+      "technology": "Carbón activado granular / bloque de coco con conectores rápidos",
+      "certifications": "NSF/ANSI 42 y materiales compatibles WRAS",
+      "capacityOrLife": "6 meses o 1,500–2,000 litros",
+      "priceRange": "12–18 €/$",
+      "keySpecs": [
+        "Conexión rápida Push-Fit de 1/4\" (6.35 mm) en ambos extremos",
+        "Sustituye filtros externos de Beko, Haier, Hisense, Samsung, LG y Daewoo",
+        "Incluye clips de seguridad azules para evitar desconexiones",
+        "Flecha impresa en el cuerpo indicando el sentido del flujo de agua"
+      ],
+      "pros": [
+        "Precio muy económico frente a recambios de marca",
+        "Instalación en 2 minutos sin herramientas",
+        "Compatible con prácticamente cualquier refrigeradora europea o latina con filtro externo"
+      ],
+      "cons": [
+        "Requiere separar ligeramente el frigorífico de la pared para cambiarlo",
+        "Necesita un purgado previo de 5 litros antes de conectarlo a la entrada de la nevera"
+      ],
+      "analysis": "Más del 60% de los frigoríficos americanos Beko, Haier y Hisense vendidos en España y Latinoamérica no llevan el cartucho dentro de la nevera, sino colgado en la parte trasera sobre la manguera blanca de 1/4 de pulgada (6.35 mm). El FilterLogic FFL-191X es la solución universal directa para estos casos: incorpora racores rápidos push-fit integrados (solo hay que empujar el tubo hasta el tope y colocar los clips de bloqueo) y un lecho de carbón de coco certificado NSF 42 que elimina el cloro y los sedimentos finos antes de que el agua entre en la electroválvula del aparato.",
+      "queryES": "FilterLogic FFL-191X filtro externo frigorifico",
+      "queryUS": "external inline refrigerator water filter 1/4 push fit NSF 42"
+    }
+  ],
+  "sections": [
+    {
+      "id": "primer-paso-interno-o-externo",
+      "heading": "Primer paso: comprobar si tu nevera lleva filtro interno o externo",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de marcas como Samsung o LG donde casi todos los modelos recientes llevan el cartucho integrado dentro del compartimento refrigerador, en Hisense, Beko y Haier conviven ambos diseños según la serie y el año. Antes de buscar referencias por internet, abre las puertas del frigorífico y revisa el techo del compartimento superior, la esquina superior derecha o la rejilla inferior del zócalo.",
+        "Si ves una tapa abatible o un cilindro plástico con flechas de giro (Lock/Unlock), tu refrigeradora utiliza un cartucho interno propietario. Si por el contrario el interior es completamente liso y el tubo de agua entra directamente por la parte trasera desde la llave de paso de la pared, tu equipo lleva un filtro externo in-line de 1/4 de pulgada sujeto con unas pinzas a la parte posterior del mueble o cerca del grifo."
+      ],
+      "bullets": [
+        "Filtro interno: requiere buscar la referencia exacta (como Hisense HX2019F-A o Beko 4874960100).",
+        "Filtro externo: cualquier filtro in-line de 1/4\" (6.35 mm) certificado NSF 42 es compatible entre marcas.",
+        "Si tienes un sistema de ósmosis inversa alimentando el frigorífico, no necesitas filtro externo adicional (o puedes usar uno simple de carbón como postfiltro de sabor)."
+      ],
+      "callout": {
+        "label": "Truco del Tubo de 1/4\" (6.35 mm)",
+        "text": "Si tu filtro externo antiguo tiene tuercas de plástico roscadas en lugar de conectores rápidos push-fit, asegúrate de comprar un recambio que incluya los dos racores o corta el tubo recto con un cúter limpio para insertarlo directamente en un modelo push-fit como el FilterLogic FFL-191X."
+      }
+    },
+    {
+      "id": "referencias-por-marca-hisense-beko-haier",
+      "heading": "Referencias clave en Hisense, Beko y Haier para no equivocarte",
+      "level": 2,
+      "paragraphs": [
+        "En Hisense, el modelo interno más extendido es el HX2019F-A (también comercializado bajo códigos internos como K1951404). En algunos modelos French Door más antiguos aparece el formato alargado similar al Samsung DA29-00003G o sistemas externos directos. Siempre que extraigas el filtro viejo, anota el código impreso en la pegatina del propio cartucho antes de tirarlo.",
+        "En Beko (y su marca hermana Grundig) y Haier ocurre algo parecido: sus modelos con toma de agua suelen incluir en la caja un filtro externo in-line blanco conectado mediante tubo de 6.35 mm. No obstante, ciertas series altas de Haier (como las gamas HB21 o HRF) y Beko montan cartuchos internos específicos (como el Beko 4874960100 o el Haier 0060820860). Comprobar físicamente el cabezal evita devoluciones innecesarias."
+      ]
+    },
+    {
+      "id": "como-purgar-filtro-externo-sin-manchar-nevera",
+      "heading": "Cómo purgar un filtro externo nuevo antes de conectarlo al frigorífico",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico al instalar un filtro externo in-line nuevo es conectarlo por ambos extremos, abrir la llave de paso y pulsar directamente la palanca del dispensador. Al hacer esto, los primeros litros de agua arrastran polvo negro de carbón activado directamente hacia la electroválvula interna del frigorífico y hacia el fabricador de hielo.",
+        "Para hacerlo de forma limpia, conecta únicamente el lado de entrada (respetando el sentido de la flecha Flow impresa en el cilindro), coloca el extremo de salida dentro de un cubo o fregadero y abre el grifo de alimentación durante 2 o 3 minutos hasta que el agua salga totalmente transparente. Solo entonces cierra la llave, conecta el tubo hacia la nevera, coloca los clips de seguridad y purga otros 2 litros desde el dispensador frontal para sacar el aire."
+      ],
+      "bullets": [
+        "Corta siempre el tubo de polietileno en ángulo recto de 90° para evitar fugas en conexiones push-fit.",
+        "Tira los primeros 2 o 3 lotes de cubitos de hielo tras cambiar el filtro.",
+        "Si el indicador luminoso \"Filter\" sigue en rojo tras el cambio, mantén pulsado el botón correspondiente (suele ser \"Ice Type\" o \"Filter Reset\") durante 3 a 5 segundos hasta que parpadee."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar el recambio en Amazon",
+    "paragraphs": [
+      "Lo primero es confirmar si el filtro va dentro o fuera de la nevera. Si va por fuera, no te compliques buscando el recambio original de la marca del electrodoméstico, que suele costar el doble: un filtro externo universal de 1/4\" con certificación NSF/ANSI 42 (como el FilterLogic FFL-191X) ofrece exactamente el mismo rendimiento de carbón de coco a mitad de precio. Si va por dentro, verifica en las fotos del producto que las pestañas y juntas tóricas de la boquilla coincidan al 100% con el cartucho que acabas de sacar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un filtro externo Samsung o LG en un frigorífico Hisense, Beko o Haier?",
+      "answer": "Sí, siempre que sea un filtro externo \"in-line\" para tubo estándar de 1/4 de pulgada (6.35 mm). Las conexiones externas de los frigoríficos americanos son universales entre marcas. Lo que no es intercambiable entre marcas son los cartuchos internos que van encajados dentro del compartimento refrigerador."
+    },
+    {
+      "question": "¿Cada cuánto tiempo debo sustituir el filtro de mi frigorífico?",
+      "answer": "La recomendación estándar de los fabricantes y de la norma NSF 42 es cada 6 meses o cada 1,135–1,500 litros de uso. Pasado ese tiempo, el carbón activado se satura, deja de retener el cloro y puede acumular biopelícula bacteriana en el interior al estar en un entorno con poco flujo continuo."
+    },
+    {
+      "question": "¿El filtro del frigorífico quita la cal para que no se estropee el fabricador de hielo?",
+      "answer": "Los filtros estándar de carbón activo (tanto el HX2019F-A como los externos FFL-191X) eliminan cloro, mal sabor y partículas, pero no reducen la dureza del agua. Si vives en una zona con agua muy dura y quieres evitar cubitos blancos opacos o atascos por cal, conviene instalar un prefiltro con polifosfatos o resina, o alimentar el frigorífico desde una ósmosis inversa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-frigorificos-refrigeradores",
+    "samsung-da29-00020b-haf-cin-analisis-compatibles",
+    "lg-lt1000p-adq74793501-analisis-compatibles",
+    "bosch-ultraclarity-pro-borplftr50-11032531-analisis"
+  ]
+}

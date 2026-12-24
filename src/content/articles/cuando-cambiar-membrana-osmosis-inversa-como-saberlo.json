@@ -1,0 +1,210 @@
+{
+  "id": 117,
+  "slug": "cuando-cambiar-membrana-osmosis-inversa-como-saberlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "osmosis-inversa",
+  "title": "Cuándo Cambiar la Membrana RO: Cómo Comprobar su Tasa de Rechazo",
+  "metaDescription": "Fórmula exacta con medidor TDS (entrada vs salida): si tu tasa de rechazo cae por debajo del 85%, es momento de sustituir la membrana.",
+  "primaryKeyword": "cuando cambiar membrana osmosis inversa como comprobar con tds",
+  "secondaryKeywords": [
+    "cuando cambiar membrana osmosis inversa como comprobar con tds guia",
+    "osmosis inversa mantenimiento",
+    "HM Digital TDS-3 solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: cuando cambiar membrana osmosis inversa como comprobar con tds.",
+  "amazonBrandsModels": [
+    "HM Digital TDS-3",
+    "Membrana Filmtec 75 GPD"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Membrana RO 0.0001 µm (50–100 GPD)",
+    "compatibleSystems": "Equipos domésticos de ósmosis inversa con y sin depósito",
+    "micronRating": "0.0001 µm (Tasa de rechazo óptima 92–98%)",
+    "certifications": "NSF/ANSI 58",
+    "serviceLife": "2 a 4 años según dureza y prefiltración"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1512,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber cuándo cambiar la membrana de ósmosis inversa, mide los sólidos disueltos totales (TDS) del agua de entrada y del agua purificada usando la fórmula: [(TDS entrada − TDS salida) / TDS entrada] × 100. Una membrana sana rechaza entre el 90% y el 98% de las sales; si la tasa de rechazo cae por debajo del 85% o el caudal se desploma drásticamente, toca sustituirla.",
+  "comparisonTable": {
+    "caption": "Guía de interpretación de la tasa de rechazo RO según lectura del medidor TDS",
+    "headers": [
+      "Tasa de rechazo (%)",
+      "Ejemplo (Entrada 400 ppm)",
+      "Estado de la membrana",
+      "Acción recomendada",
+      "Prioridad"
+    ],
+    "rows": [
+      [
+        "92% – 98%",
+        "8 – 32 ppm",
+        "Óptimo (como nueva)",
+        "Mantener cambios anuales de prefiltros",
+        "Ninguna"
+      ],
+      [
+        "85% – 91%",
+        "36 – 60 ppm",
+        "Desgaste moderado",
+        "Vigilar cada 2 meses y revisar postfiltro",
+        "Baja"
+      ],
+      [
+        "75% – 84%",
+        "64 – 100 ppm",
+        "Membrana agotada",
+        "Programar reemplazo de membrana RO",
+        "Media-Alta"
+      ],
+      [
+        "< 75%",
+        "> 100 ppm",
+        "Fallo o rotura química",
+        "Sustituir membrana y carbón previo de inmediato",
+        "Urgente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "HM Digital TDS-3 Medidor Portátil de Sólidos Disueltos",
+      "badge": "Herramienta Esencial",
+      "bestFor": "Cualquier usuario con equipo de ósmosis inversa que quiera comprobar el estado real de su membrana sin adivinar",
+      "technology": "Sensor electroquímico de conductividad con compensación automática de temperatura (ATC)",
+      "certifications": "Calibrado de fábrica en NaCl (342 ppm)",
+      "capacityOrLife": "Uso ilimitado (pila de botón sustituible)",
+      "priceRange": "15–22 €/$",
+      "keySpecs": [
+        "Rango de medición de 0 a 9,990 ppm con resolución de 1 ppm hasta 999",
+        "Función Hold para congelar la lectura al sacar el sensor del vaso",
+        "Compensación automática de temperatura para evitar errores entre agua fría y templada",
+        "Incluye funda protectora y termómetro digital integrado"
+      ],
+      "pros": [
+        "Lectura instantánea en 3 segundos mucho más fiable que las tiras reactivas",
+        "Permite detectar al momento si un postfiltro remineralizador está subiendo el TDS",
+        "Tamaño de bolsillo y calibración estable durante años"
+      ],
+      "cons": [
+        "No mide contaminantes biológicos ni cloro libre, solo sales e iones conductores",
+        "Los electrodos deben secarse tras cada medición para evitar depósitos de cal"
+      ],
+      "analysis": "Cambiar la membrana de ósmosis cada dos años «a ojo» suele llevar a dos errores: tirarla cuando aún está al 94% de rendimiento, o dejarla puesta cuando ya deja pasar nitratos y cal porque los prefiltros están dañados. El medidor HM Digital TDS-3 es el estándar de referencia para técnicos de tratamiento de agua por su repetibilidad y su compensación térmica automática. Con una sola medición del agua del grifo sin filtrar y otra del grifo de ósmosis (idealmente antes del cartucho remineralizador si tu equipo lo lleva), sabrás en diez segundos el porcentaje exacto de rechazo de tu membrana.",
+      "queryES": "hm digital tds-3 medidor agua",
+      "queryUS": "hm digital tds-3 meter water quality"
+    },
+    {
+      "name": "Membrana DuPont Filmtec 75 GPD (TW30-1812-75)",
+      "badge": "Membrana Estándar Más Fiable",
+      "bestFor": "Sustitución en equipos domésticos de 5 etapas con portamembranas universal 1812",
+      "technology": "Poliamida compuesta de lámina fina (TFC) de 0,0001 micras",
+      "certifications": "NSF/ANSI 58",
+      "capacityOrLife": "2 a 4 años (284 litros/día nominales)",
+      "priceRange": "28–42 €/$",
+      "keySpecs": [
+        "Formato estándar universal 1812 (11,75\" largo × 1,75\" diámetro)",
+        "Tasa de rechazo estabilizada del 98% bajo condiciones estándar",
+        "Caudal de 75 GPD (aprox. 11–12 litros por hora a 3,4 bar)",
+        "Compatible con restrictor de rechazo de 400–450 cc/min"
+      ],
+      "pros": [
+        "Lámina de poliamida original de alta estabilidad frente a aguas duras",
+        "Mejora el tiempo de llenado del depósito si vienes de una membrana de 50 GPD",
+        "Sellado superior con doble junta tórica en el vástago de permeado"
+      ],
+      "cons": [
+        "Sensible al cloro libre: exige cambiar el prefiltro de carbón cada 6–12 meses",
+        "Si pasas de 50 GPD a 75 GPD conviene verificar que el restrictor de desagüe coincida"
+      ],
+      "analysis": "La membrana Filmtec 75 GPD de DuPont es la referencia industrial para equipos domésticos de ósmosis inversa estándar con carcasa roscada 1812. Su lámina TFC ofrece un equilibrio excelente entre velocidad de producción y rechazo de sales, manteniendo un 96–98% de retención desde las primeras horas tras la purga. Al sustituir una membrana agotada, recuerda revisar siempre el estado del prefiltro de carbón activo: si el carbón previo está saturado y deja pasar cloro de la red hacia la membrana nueva, el cloro oxidará la poliamida en cuestión de semanas y arruinará la tasa de rechazo.",
+      "queryES": "membrana filmtec 75 gpd osmosis inversa",
+      "queryUS": "dupont filmtec 75 gpd ro membrane tw30-1812-75"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-tasa-rechazo-tds",
+      "heading": "La fórmula exacta para calcular la tasa de rechazo con un medidor TDS",
+      "level": 2,
+      "paragraphs": [
+        "No existe una cifra universal de TDS de salida que sirva para todas las ciudades, porque la ósmosis inversa trabaja por porcentaje de rechazo, no por un valor absoluto fijo. Si el agua de tu grifo entra con 80 ppm (como en Madrid), un 95% de rechazo te dará unos 4 ppm. En cambio, si vives en una zona costera con 600 ppm de entrada, ese mismo 95% saludable arrojará 30 ppm en el vaso.",
+        "Para calcularlo con precisión, llena un vaso con agua fría del grifo sin filtrar y mide su valor (TDS entrada). Luego deja correr el grifo de ósmosis durante 2 minutos para vaciar el agua estancada en las tuberías —y si tu equipo tiene postfiltro remineralizador, toma la muestra justo antes de esa etapa si es posible— para obtener el TDS salida. Aplica la fórmula: Tasa de rechazo (%) = [(TDS entrada − TDS salida) / TDS entrada] × 100."
+      ],
+      "bullets": [
+        "Ejemplo sano: entrada 500 ppm, salida 25 ppm -> (500 − 25) / 500 × 100 = 95% de rechazo.",
+        "Ejemplo límite: entrada 500 ppm, salida 85 ppm -> (500 − 85) / 500 × 100 = 83% (toca cambiar).",
+        "Descarta el primer vaso tras horas sin usar el equipo por el efecto llamado TDS creep."
+      ],
+      "callout": {
+        "label": "Cuidado con el TDS Creep y los Remineralizadores",
+        "text": "Si tu ósmosis tiene una última etapa remineralizadora (calcita/magnesio), el TDS en el grifo puede subir entre 15 y 40 ppm de forma intencionada. Para evaluar la membrana real, desconecta un segundo el tubo que entra al remineralizador y mide ahí."
+      }
+    },
+    {
+      "id": "sintomas-membrana-obstruida-o-quemada",
+      "heading": "Los dos fallos opuestos: membrana taponada por cal vs perforada por cloro",
+      "level": 2,
+      "paragraphs": [
+        "Una membrana RO suele morir por dos caminos completamente opuestos según la química de tu agua y el mantenimiento previo. El primer escenario es el taponamiento físico o incrustación calcárea (fouling/scaling): el agua sigue saliendo con un TDS bajo, pero el caudal se vuelve desesperantemente lento, el depósito tarda horas en llenarse y el equipo apenas deja de tirar agua por el desagüe.",
+        "El segundo escenario es la oxidación química por cloro. Cuando el usuario olvida cambiar los prefiltros de carbón activo, el cloro libre municipal llega a la lámina de poliamida y abre microperforaciones en ella. En este caso el caudal parece normal o incluso más rápido de lo habitual, pero el medidor TDS se dispara acercándose al valor del agua de entrada."
+      ],
+      "bullets": [
+        "Caudal mínimo + TDS bajo = membrana saturada de cal o sedimentos.",
+        "Caudal normal/alto + TDS alto = membrana dañada químicamente por cloro.",
+        "Presión de red insuficiente (< 2,8 bar) también reduce el rechazo aunque la membrana esté nueva."
+      ]
+    },
+    {
+      "id": "que-cambiar-junto-con-membrana",
+      "heading": "Qué piezas revisar o sustituir al cambiar la membrana RO",
+      "level": 2,
+      "paragraphs": [
+        "Instalar una membrana nueva sobre un equipo con prefiltros viejos o un restrictor de desagüe atascado acorta su vida útil a la mitad. Cada vez que reemplaces la membrana (normalmente cada 2 a 4 años), aprovecha para renovar simultáneamente los prefiltros de sedimentos y carbón, además del postfiltro final.",
+        "También es muy recomendable comprobar el restrictor de flujo (la pequeña pieza cilíndrica insertada en el tubo de desagüe) para asegurarte de que no está obstruido por lodos calcáreos, y verificar con un manómetro que la cámara de aire del tanque presurizado mantiene entre 0,5 y 0,7 bar (7–10 psi) con el depósito vacío."
+      ],
+      "bullets": [
+        "Cambia siempre el prefiltro de carbón junto con la membrana nueva.",
+        "Desinfecta el portamembranas y purga los primeros 10–15 litros antes de beber.",
+        "Comprueba la relación entre GPD de la membrana y el restrictor de rechazo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar una membrana de repuesto compatible",
+    "paragraphs": [
+      "Antes de pedir un recambio en Amazon, comprueba si tu sistema utiliza una carcasa portamembranas universal (formato 1812, donde solo cambias el cilindro interior azul o blanco) o cartuchos propietarios encapsulados de bayoneta (como en equipos compactos sin tanque o marcas cerradas). En carcasas universales 1812, puedes elegir marcas contrastadas como DuPont Filmtec o Vontron.",
+      "Fíjate también en la capacidad en GPD (galones por día): las más comunes en hogar son 50 GPD y 75 GPD. Puedes subir de 50 a 75 GPD para ganar velocidad de llenado, siempre que sustituyas o verifiques que el restrictor de desagüe corresponde al caudal de la nueva membrana para mantener la relación agua pura/rechazo equilibrada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué el primer vaso de la mañana marca un TDS más alto y luego baja?",
+      "answer": "Es un fenómeno físico normal llamado TDS creep. Cuando el equipo está en reposo durante horas, las sales del lado de agua concentrada difunden lentamente a través de la membrana hacia el lado limpio. Al dejar correr el grifo 30–60 segundos, ese primer tramo se renueva y el TDS cae a su valor real."
+    },
+    {
+      "question": "¿Cuánto dura realmente una membrana de ósmosis inversa?",
+      "answer": "Con cambios puntuales de los prefiltros de sedimentos y carbón cada 6–12 meses, una membrana de calidad dura entre 2 y 4 años. En zonas de agua muy blanda puede superar los 4 años, mientras que en aguas muy duras sin prefiltración rigurosa puede agotarse en 18 meses."
+    },
+    {
+      "question": "¿Puedo limpiar una membrana obstruida con vinagre o ácido cítrico?",
+      "answer": "En equipos domésticos no suele compensar. Aunque existen lavados químicos profesionales con ácido cítrico para disolver cal, una membrana doméstica nueva cuesta entre 25 y 40 €/$ y garantiza una tasa de rechazo certificada del 96–98% sin riesgo de dañar la poliamida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-osmosis-inversa-casa",
+    "mejores-osmosis-inversa-sobremesa-sin-instalacion",
+    "mejores-osmosis-inversa-sin-tanque-tankless",
+    "waterdrop-g3p600-osmosis-inversa-analisis"
+  ]
+}

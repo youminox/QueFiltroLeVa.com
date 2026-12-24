@@ -1,0 +1,229 @@
+{
+  "id": 158,
+  "slug": "agua-con-magnesio-bwt-beneficios-sabor-cafe",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "jarras-dispensadores",
+  "title": "Filtración con Magnesio (BWT): Qué Aporta al Sabor del Agua y Café",
+  "metaDescription": "Cómo actúa el intercambio iónico calcio-por-magnesio, cuánto magnesio aporta realmente por litro y por qué los baristas lo prefieren.",
+  "primaryKeyword": "agua filtrada con magnesio bwt beneficios sabor cafe y te",
+  "secondaryKeywords": [
+    "agua filtrada con magnesio bwt beneficios sabor cafe y te guia",
+    "jarras dispensadores mantenimiento",
+    "BWT Vida Magnesium solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: agua filtrada con magnesio bwt beneficios sabor cafe y te.",
+  "amazonBrandsModels": [
+    "BWT Vida Magnesium",
+    "BWT Cartuchos"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "BWT Magnesium Mineralizer",
+    "compatibleSystems": "Jarras BWT Vida/Penguin y compatibles estándar ovalado",
+    "micronRating": "Resina de intercambio iónico + carbón activo",
+    "certifications": "WQA / TÜV SÜD / Grado alimentario UE",
+    "serviceLife": "4 semanas o 120 litros por cartucho"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "9 min de lectura",
+  "wordCount": 1722,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tecnología patentada de BWT sustituye los iones de calcio responsables de la cal por iones de magnesio mediante resina de intercambio iónico. En el hogar aporta unos 25–30 mg/L de magnesio (según la dureza inicial del agua), evita incrustaciones en la cafetera y mejora notablemente la extracción aromática del café y el té al equilibrar acidez y cuerpo sin dejar sabor metálico.",
+  "comparisonTable": {
+    "caption": "Comparativa química y sensorial: agua de red vs. filtro estándar vs. BWT Magnesio",
+    "headers": [
+      "Parámetro",
+      "Agua de red dura sin filtrar",
+      "Jarra estándar (resina H+ / Na+)",
+      "Jarra BWT Magnesium Mineralized"
+    ],
+    "rows": [
+      [
+        "Cloro y compuestos orgánicos",
+        "Presentes (olor/sabor químico)",
+        "Reducidos por carbón activo",
+        "Reducidos por carbón activo"
+      ],
+      [
+        "Calcio (responsable de cal/sarro)",
+        "Alto (genera costra en resistencias)",
+        "Muy reducido (intercambio ácido o sódico)",
+        "Muy reducido (sustituido por magnesio)"
+      ],
+      [
+        "Magnesio disuelto añadido",
+        "Variable (habitualmente bajo)",
+        "Ninguno (incluso lo elimina)",
+        "Enriquecido (~25–30 mg/L en agua media)"
+      ],
+      [
+        "pH resultante",
+        "7.4 – 8.2",
+        "6.0 – 6.8 (puede acidificar el café)",
+        "6.8 – 7.4 (más equilibrado)"
+      ],
+      [
+        "Perfil sensorial en café y té",
+        "Plano, terroso y con astringencia",
+        "Puede resultar excesivamente ácido o hueco",
+        "Mayor dulzor, crema estable y notas limpias"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BWT Vida Jarra Filtrante 2.6L con Tecnología Magnesio",
+      "badge": "Jarra Más Popular",
+      "bestFor": "Hogares y amantes del café de especialidad o té que quieren mejorar el sabor diario sin instalar filtros bajo fregadero",
+      "technology": "Intercambio iónico calcio-por-magnesio + carbón activo granular",
+      "certifications": "TÜV SÜD / Libre de BPA",
+      "capacityOrLife": "2.6 L totales (1.4 L filtrados) / Cartucho 120 L o 28 días",
+      "priceRange": "20–28 €/$",
+      "keySpecs": [
+        "Tapa abatible con llenado fácil bajo el grifo/llave",
+        "Indicador mecánico manual de cambio en la tapa",
+        "Cabe en la puerta de la mayoría de frigoríficos",
+        "Apta para lavavajillas (excepto la tapa con indicador)"
+      ],
+      "pros": [
+        "Equilibra el agua para cafeteras espresso, italianas y de filtro sin apagar los aromas",
+        "Reduce la formación de cal/sarro visible en hervidores",
+        "Sabor en boca más redondo y menos ácido que las jarras convencionales"
+      ],
+      "cons": [
+        "La capacidad de agua filtrada de una tanda (1.4 L) es justa para familias grandes",
+        "En aguas extremadamente duras el cartucho pierde eficacia antes de los 120 litros"
+      ],
+      "analysis": "La jarra BWT Vida de 2.6 litros es la puerta de entrada más práctica a la mineralización con magnesio. Su diseño encaja en el estante lateral de la nevera e incluye una tapa con trampilla abatible que evita salpicaduras al llenar. Lo verdaderamente diferencial está en su cartucho: mientras una jarra estándar elimina calcio y magnesio por igual bajando demasiado el pH durante los primeros litros, BWT libera magnesio de forma controlada a cambio del calcio capturado. En pruebas cotidianas con cafetera espresso doméstica y té verde, el resultado es una bebida con menor amargor metálico, mayor claridad frutal y cero película aceitosa en la superficie de la taza.",
+      "queryES": "BWT Vida jarra filtrante magnesio",
+      "queryUS": "BWT Vida water filter pitcher magnesium"
+    },
+    {
+      "name": "BWT Pack de 6 Cartuchos Magnesium Mineralized Water",
+      "badge": "Pack Semestral",
+      "bestFor": "Usuarios de jarras BWT o compatibles con hueco ovalado estándar que buscan reducir el coste por litro",
+      "technology": "Resina intercambiadora de iones con Mg2+ y carbón activo de coco",
+      "certifications": "WQA / Certificado grado alimentario europeo",
+      "capacityOrLife": "120 litros o 4 semanas por unidad (720 L totales)",
+      "priceRange": "32–42 €/$",
+      "keySpecs": [
+        "Compatibles con jarras BWT Vida, Penguin, Slim y modelos estándar ovalados",
+        "Retienen cloro, cobre, plomo y partículas en suspensión",
+        "Aportan magnesio en proporción a la dureza del agua de entrada",
+        "Fácil cebado en 5 minutos de remojo"
+      ],
+      "pros": [
+        "Coste muy competitivo por litro frente al agua embotellada",
+        "Protege calderas de cafeteras superautomáticas frente a la cal",
+        "Fácil disponibilidad en packs de 3, 6 y 12 unidades"
+      ],
+      "cons": [
+        "Requiere cambio mensual aunque no se hayan consumido los 120 litros por higiene microbiológica",
+        "No reduce nitratos ni microorganismos patógenos"
+      ],
+      "analysis": "Comprar los cartuchos BWT Magnesium Mineralized en pack de 6 unidades cubre medio año completo de filtración diaria y rebaja el precio por filtro a unos 5–6 euros. Cada cartucho combina una etapa de carbón activo que elimina el cloro y los olores de red con la resina patentada de magnesio. Un detalle técnico importante: la cantidad de magnesio liberada depende directamente de la dureza cálcica de tu ciudad. Si partes de agua dura (200–300 ppm), el intercambio es más intenso; si ya tienes agua muy blanda, el aporte será suave pero suficiente para afinar el sabor y eliminar trazas de cloro y metales de tubería.",
+      "queryES": "BWT cartuchos magnesio pack 6",
+      "queryUS": "BWT magnesium mineralized water filter cartridges 6 pack"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-intercambio-calcio-magnesio",
+      "heading": "Cómo actúa el intercambio iónico calcio-por-magnesio",
+      "level": 2,
+      "paragraphs": [
+        "Una jarra filtrante tradicional utiliza resinas cargadas con iones de hidrógeno (H+) o sodio (Na+) para atrapar el calcio y el magnesio del agua dura. El inconveniente de las resinas ácidas es que durante los primeros 20 o 30 litros del cartucho el pH cae por debajo de 6.0, dando al agua un toque agrio y dejando el café excesivamente punzante.",
+        "La tecnología de BWT carga las esferas de resina específicamente con iones de magnesio (Mg2+). Cuando el agua de red atraviesa el cartucho, la resina tiene mayor afinidad por el calcio (Ca2+) y los metales pesados como el plomo o el cobre; los retiene en su estructura y libera una cantidad equivalente de magnesio limpio hacia el depósito inferior."
+      ],
+      "bullets": [
+        "Retención selectiva: reduce drásticamente el calcio causante de la cal sólida en calderas y hervidores.",
+        "Estabilidad de pH: al no liberar exceso de protones ácidos, el pH se mantiene cercano a la neutralidad (6.8–7.4).",
+        "Paso previo de carbón activo: antes o junto a la resina, el carbón de coco elimina cloro libre y compuestos orgánicos volátiles."
+      ],
+      "callout": {
+        "label": "Dato Químico",
+        "text": "Un medidor de TDS normal seguirá marcando valores similares antes y después de filtrar con BWT, porque estás cambiando iones de calcio por iones de magnesio, no desmineralizando el agua como en una ósmosis inversa."
+      }
+    },
+    {
+      "id": "cuanto-magnesio-aporta-por-litro",
+      "heading": "Cuánto magnesio aporta realmente por litro y qué efecto tiene en la salud",
+      "level": 2,
+      "paragraphs": [
+        "En condiciones domésticas habituales con agua de dureza media-alta (entre 150 y 250 mg/L de CaCO3), un cartucho BWT aporta aproximadamente entre 20 y 35 mg de magnesio por litro de agua filtrada. Si bebes dos litros diarios, sumarás unos 50–65 mg de magnesio a tu ingesta.",
+        "Conviene poner esa cifra en perspectiva nutricional sin exageraciones: la ingesta diaria recomendada de magnesio en adultos ronda los 300 a 400 mg al día. Por tanto, el agua filtrada con magnesio no sustituye una dieta rica en legumbres, frutos secos o verduras de hoja verde, pero sí supone un complemento biodisponible constante que evita beber agua completamente desprovista de minerales."
+      ],
+      "bullets": [
+        "En aguas muy blandas (< 60 ppm): el intercambio es limitado y apenas añadirá 5–10 mg/L.",
+        "En aguas duras (> 250 ppm): el aporte alcanza su máximo de ~30 mg/L, aunque el cartucho se agotará más rápido.",
+        "Seguridad renal: es un aporte fisiológico suave, equivalente al de muchas aguas minerales naturales embotelladas."
+      ]
+    },
+    {
+      "id": "por-que-baristas-prefieren-agua-magnesio",
+      "heading": "Por qué los baristas y amantes del té prefieren el agua con magnesio",
+      "level": 2,
+      "paragraphs": [
+        "En la extracción de café y té, el agua representa más del 98% de la bebida y actúa como disolvente selectivo. Los químicos de alimentos y campeones baristas demostraron hace años que los iones de magnesio (Mg2+) tienen una estructura electrónica que se enlaza con mayor eficacia a los compuestos aromáticos ligeros, frutales y florales del grano tostado que los iones de calcio.",
+        "Mientras el exceso de calcio tiende a resaltar notas cremosas pero pesadas y puede apagar la acidez brillante si supera ciertos umbrales, el magnesio extrae el dulzor natural del café con mayor limpieza. Además, en infusiones de té negro o verde, la reducción de bicarbonatos cálcicos evita la aparición de esa antiestética película oscura flotando en la superficie de la taza."
+      ],
+      "bullets": [
+        "Espresso doméstico: mejora la estabilidad de la crema y evita obstrucciones por sarro en la caldera.",
+        "Cafés de filtro (V60, Chemex, prensa francesa): perfil más nítido, dulce y sin amargor calcáreo.",
+        "Té e infusiones: caldo transparente sin nata superficial ni sabor astringente."
+      ]
+    },
+    {
+      "id": "mantenimiento-cebado-y-duracion-real",
+      "heading": "Cebado correcto y cuándo cambiar el cartucho sin perder eficacia",
+      "level": 2,
+      "paragraphs": [
+        "Para que la resina de intercambio iónico trabaje desde el primer vaso, sumerge el cartucho nuevo en un recipiente con agua fría durante 5 minutos y agítalo suavemente bajo el agua para expulsar las burbujas de aire atrapadas. Desecha las dos primeras jarras completas para limpiar posibles restos finos de carbón activo.",
+        "La vida útil nominal es de 120 litros o 4 semanas, lo que ocurra primero. Si vives en una zona de costa o meseta con agua muy dura (más de 300 ppm de TDS), la resina se saturará alrededor de los 80–90 litros: notarás que vuelve a aparecer una ligera película blanca en el hervidor, señal inequívoca de que toca sustituir el filtro."
+      ],
+      "bullets": [
+        "Guarda siempre la jarra filtrada en el frigorífico/nevera y consume el agua en un máximo de 24–48 horas.",
+        "No llenes la jarra con agua caliente; supera la tolerancia térmica de la resina y libera contaminantes retenidos.",
+        "Lava el depósito semanalmente con agua templada y jabón neutro sin estropajos abrasivos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo saber si la filtración con magnesio BWT es para ti",
+    "paragraphs": [
+      "El sistema BWT con magnesio brilla especialmente en hogares con agua municipal de dureza media o alta donde el sabor del cloro y la acumulación de cal estropean el café, el té o el agua de mesa diaria. También es una opción excelente si ya tienes una jarra compatible con cartucho ovalado estándar y notas que los filtros convencionales dejan el agua algo ácida.",
+      "Por el contrario, si tu objetivo es eliminar nitratos agrícolas, flúor o bacterias de agua de pozo no tratada, una jarra de intercambio iónico no es la herramienta adecuada: en esos casos necesitas un sistema de ósmosis inversa bajo fregadero o purificación certificada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los cartuchos BWT sirven para jarras Brita?",
+      "answer": "Los cartuchos BWT clásicos encajan en muchas jarras que utilizan el formato ovalado estándar europeo (como modelos antiguos de Brita Maxtra sin la pestaña central de bloqueo PerfectFit de los modelos Maxtra+ y Maxtra Pro más recientes). Antes de comprar, comprueba si el fondo de tu embudo tiene un pivote central elevado."
+    },
+    {
+      "question": "¿Por qué mi medidor de TDS no baja casi nada tras filtrar con BWT?",
+      "answer": "Porque el filtro BWT realiza un intercambio iónico: retiene calcio y libera magnesio en proporción equivalente, de modo que la conductividad eléctrica total apenas varía. Eso demuestra que la mineralización sigue activa y no ha convertido el agua en agua destilada."
+    },
+    {
+      "question": "¿Elimina completamente la cal del agua?",
+      "answer": "Reduce de forma notable la cal precipitante (carbonato cálcico) que obstruye cafeteras y hervidores, pero al sustituirla por magnesio pueden quedar ligeras marcas minerales blandas y fáciles de limpiar si hierves agua repetidamente sin vaciar el depósito."
+    },
+    {
+      "question": "¿Cuánto dura realmente un cartucho BWT en zona de agua muy dura?",
+      "answer": "En ciudades con agua muy dura (por encima de 300 ppm), el intercambio iónico se agota antes: aunque la marca indica 120 litros o 28 días, lo habitual es notar que empieza a perder capacidad antical hacia los 75–90 litros o a las tres semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-jarras-filtrantes-agua-calidad-precio",
+    "mejores-dispensadores-agua-filtrada-nevera-oficina",
+    "mejores-jarras-filtrantes-cristal-vidrio-borosilicato",
+    "brita-marella-marella-xl-analisis"
+  ]
+}

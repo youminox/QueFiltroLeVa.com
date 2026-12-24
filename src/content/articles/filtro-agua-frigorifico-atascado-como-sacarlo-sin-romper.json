@@ -1,0 +1,229 @@
+{
+  "id": 90,
+  "slug": "filtro-agua-frigorifico-atascado-como-sacarlo-sin-romper",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-refrigerador",
+  "title": "Filtro de Agua del Frigorífico Atascado: Cómo Sacarlo sin Romperlo",
+  "metaDescription": "Truco de despresurización cerrando la llave de paso y dispensando agua 5 segundos para liberar un cartucho trabado en Samsung, LG o Bosch.",
+  "primaryKeyword": "filtro de agua frigorifico atascado como sacarlo sin romperlo",
+  "secondaryKeywords": [
+    "filtro de agua frigorifico atascado como sacarlo sin romperlo guia",
+    "filtros refrigerador mantenimiento",
+    "Bosch UltraClarity 00644845 solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: filtro de agua frigorifico atascado como sacarlo sin romperlo.",
+  "amazonBrandsModels": [
+    "Bosch UltraClarity 00644845",
+    "Samsung DA29-00003G"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Mantenimiento Bayoneta / Push-Pull",
+    "compatibleSystems": "Frigoríficos Samsung, LG, Bosch, Siemens, Balay, Whirlpool y GE",
+    "micronRating": "Juntas tóricas EPDM + cabezal presurizado",
+    "certifications": "NSF/ANSI 42 y 53 (recambios OEM / compatibles)",
+    "serviceLife": "Sustitución preventiva cada 6 meses para evitar agarrotamiento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1624,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si el filtro de agua del frigorífico está atascado y no gira ni sale, la causa casi siempre es la presión hidráulica residual (40–60 psi) o juntas tóricas resecas tras más de 6 meses sin cambiarlo. Para liberarlo sin partir el cabezal: cierra la llave de paso trasera del agua, dispensa agua por la puerta durante 5–10 segundos para despresurizar el circuito y gira o pulsa el cartucho suavemente con un paño de goma.",
+  "comparisonTable": {
+    "caption": "Causas de atasco según el tipo de anclaje del frigorífico y método de liberación",
+    "headers": [
+      "Sistema de anclaje",
+      "Marcas habituales",
+      "Causa típica de bloqueo",
+      "Sentido de extracción",
+      "Precaución clave"
+    ],
+    "rows": [
+      [
+        "Giro 1/4 de vuelta (Bayoneta)",
+        "Samsung DA29-00020B, Bosch UltraClarity",
+        "Presión de línea o junta EPDM pegada",
+        "90° en sentido antihorario",
+        "No usar alicates metálicos en el plástico"
+      ],
+      [
+        "Rosca corta (1/2 vuelta)",
+        "Samsung DA29-00003G, modelos antiguos",
+        "Cal acumulada en los hilos de rosca",
+        "Sentido antihorario firme",
+        "Despresurizar antes para no partir pestañas"
+      ],
+      [
+        "Botón pulsador (Push-to-Release)",
+        "Whirlpool EveryDrop 1/2/3, LG LT700P",
+        "Muelle interno agarrotado por presión",
+        "Pulsar botón y tirar recto hacia fuera",
+        "Sujetar el cabezal si es abatible"
+      ],
+      [
+        "Compuerta abatible superior",
+        "LG LT1000P, Kenmore",
+        "Pestaña plástica enganchada",
+        "Bajar 45° y girar hacia la izquierda",
+        "No forzar la bisagra hacia abajo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Filtro Original Bosch UltraClarity 00644845 (644845 / 9000077104)",
+      "badge": "Encastre de Precisión Bosch/Siemens",
+      "bestFor": "Frigoríficos side-by-side Bosch, Siemens y Balay con toma interna superior o inferior.",
+      "technology": "Bloque de carbón activo sinterizado de alta densidad",
+      "certifications": "NSF/ANSI 42 y 53",
+      "capacityOrLife": "6 meses o 2,800 litros (740 galones)",
+      "priceRange": "38–52 €/$",
+      "keySpecs": [
+        "Juntas tóricas de silicona calibradas para evitar bloqueos por dilatación",
+        "Giro suave de 90 grados con tope mecánico preciso",
+        "Reduce cloro, sedimentos, quistes y trazas farmacéuticas",
+        "Compatible con referencia 9000194412 y 00644845"
+      ],
+      "pros": [
+        "Tolerancias exactas en las aletas de bayoneta que reducen el riesgo de atasco frente a genéricos",
+        "Caudal estable tanto en dispensador de agua fría como en fabricador de hielo",
+        "No requiere herramientas para su montaje"
+      ],
+      "cons": [
+        "Precio elevado frente a alternativas compatibles certificadas",
+        "Si se deja puesto más de 12 meses sin lubricación, puede adherirse igualmente"
+      ],
+      "analysis": "Los frigoríficos Bosch, Siemens y Balay que montan el UltraClarity 00644845 son conocidos por tener un cabezal muy ajustado. Cuando un usuario instala un cartucho compatible con juntas ligeramente más gruesas o deja pasar más de un año sin cambiarlo, el giro de un cuarto de vuelta se endurece muchísimo. El recambio original mantiene el diámetro exacto de las tóricas y facilita una extracción limpia tras despresurizar.",
+      "queryES": "Bosch UltraClarity 00644845 filtro",
+      "queryUS": "Bosch UltraClarity 644845 filter"
+    },
+    {
+      "name": "Filtro Original Samsung DA29-00003G (Aqua-Pure Plus)",
+      "badge": "Clásico Giro Corto Samsung",
+      "bestFor": "Frigoríficos Samsung antiguos y medianos con filtro corto de rosca superior derecha.",
+      "technology": "Bloque de carbón activo de alta presión",
+      "certifications": "NSF/ANSI 42 y 53",
+      "capacityOrLife": "6 meses o 1,135 litros (300 galones)",
+      "priceRange": "30–42 €/$",
+      "keySpecs": [
+        "Sustituye a los antiguos DA29-00003A, 00003B y 00003F",
+        "Cabezal con dos muescas anchas de bloqueo",
+        "Válvula interna que corta el paso de agua al extraerlo",
+        "Instalación rápida en sentido horario hasta alinear el candado"
+      ],
+      "pros": [
+        "Pestañas robustas diseñadas para soportar el par de giro",
+        "Elimina eficazmente el sabor a cloro y protege la válvula solenoide del hielo",
+        "Muy fácil de encontrar tanto en versión OEM como en Waterdrop/AquaCrest"
+      ],
+      "cons": [
+        "Su posición elevada en el techo de la nevera dificulta hacer fuerza si está trabado",
+        "La goma superior tiende a pegarse si no se humedece antes de instalar"
+      ],
+      "analysis": "El Samsung DA29-00003G es uno de los filtros que más consultas genera por atasco, principalmente porque va ubicado en una esquina alta del compartimento refrigerador donde cuesta hacer palanca. Aplicar el protocolo de cierre de llave y purga de 5 segundos antes de girarlo evita partir las pestañas internas del receptáculo del frigorífico, cuya reparación supera fácilmente los 150 €/$.",
+      "queryES": "Samsung DA29-00003G filtro original",
+      "queryUS": "Samsung DA29-00003G water filter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-atasca-el-filtro-del-frigorifico",
+      "heading": "Por qué se queda atascado el filtro del frigorífico",
+      "level": 2,
+      "paragraphs": [
+        "Cuando intentas girar o extraer el cartucho y sientes que está soldado al cabezal, casi nunca es porque la rosca esté dañada. Existen tres culpables mecánicos muy claros detrás de este problema.",
+        "El primero es la presión del agua de red: el circuito permanece presurizado a 3–5 bares (45–70 psi) empujando el cartucho hacia fuera contra las pestañas de bloqueo. El segundo es la dilatación y secado de las juntas tóricas de goma (O-rings) cuando el filtro lleva más de 9 o 12 meses puesto sin moverse. El tercero es la acumulación de cal o el uso de un cartucho compatible con juntas demasiado gruesas que entran forzadas."
+      ],
+      "bullets": [
+        "La presión interna bloquea las pestañas de bayoneta contra el cabezal plástico.",
+        "Dejar el filtro más de 6–8 meses hace que la goma EPDM se adhiera al alojamiento.",
+        "Un golpe de ariete en la red doméstica puede clavar aún más el cartucho."
+      ],
+      "callout": {
+        "label": "Peligro de Rotura",
+        "text": "Nunca uses llaves grifa ni alicates metálicos directamente sobre el cuerpo del filtro haciendo fuerza bruta: si partes el cuello de plástico dentro del cabezal, tendrás que desmontar todo el soporte hidráulico del frigorífico."
+      }
+    },
+    {
+      "id": "protocolo-paso-a-paso-para-sacarlo-sin-romperlo",
+      "heading": "Protocolo seguro paso a paso: el truco de la despresurización",
+      "level": 2,
+      "paragraphs": [
+        "Antes de volver a tocar el cartucho, sigue este orden exacto. En el 90 % de los casos el filtro sale con la mano en menos de dos minutos.",
+        "Primero, localiza la llave de paso de agua detrás del frigorífico (o bajo el fregadero si comparte toma) y ciérrala por completo. Segundo, coloca un vaso en el dispensador de la puerta y mantén pulsada la palanca durante 5 a 10 segundos hasta que deje de salir agua; esto libera toda la presión acumulada en el circuito y afloja el empuje sobre las pestañas del filtro."
+      ],
+      "bullets": [
+        "Paso 1: Cierra la llave de paso del suministro de agua hacia la nevera.",
+        "Paso 2: Pulsa el dispensador de agua 5–10 segundos para vaciar la presión interna.",
+        "Paso 3: Coloca un paño de cocina o guante de goma alrededor del filtro para mejorar el agarre.",
+        "Paso 4: Presiona ligeramente el filtro hacia dentro mientras giras 90° en sentido antihorario (o pulsa el botón de liberación según tu modelo)."
+      ]
+    },
+    {
+      "id": "que-hacer-si-sigue-duro-tras-despresurizar",
+      "heading": "Qué hacer si sigue bloqueado después de quitar la presión",
+      "level": 2,
+      "paragraphs": [
+        "Si tras despresurizar el circuito el cartucho sigue sin moverse ni un milímetro, es probable que las juntas tóricas estén pegadas por cal o sequedad. En modelos de bayoneta accesibles, puedes aplicar una llave de cinta de goma (strap wrench, como las usadas para abrir botes o filtros de aceite) rodeando la base del cartucho para repartir la fuerza sin aplastar el plástico.",
+        "Otra maniobra muy efectiva es hacer micro-movimientos alternos: en lugar de tirar o girar con violencia hacia la izquierda, gira apenas 2 milímetros en sentido horario (apretar) para despegar la junta y enseguida gira hacia la izquierda para soltar. Si el filtro se rompió por la base y quedó el cuello dentro, desconecta el frigorífico de la corriente, asegúrate de que la llave de agua esté cerrada y usa unos alicates de punta fina para girar el núcleo restante o llama al servicio técnico."
+      ],
+      "bullets": [
+        "Una llave de correa de goma multiplica el par de giro sin marcar ni rajar el plástico.",
+        "Evita aceites minerales o WD-40 cerca de la toma de agua potable.",
+        "Ten una toalla debajo: siempre caerán entre 50 y 100 ml de agua residual al extraerlo."
+      ]
+    },
+    {
+      "id": "como-evitar-que-vuelva-a-atascarse-el-nuevo-filtro",
+      "heading": "Cómo instalar el nuevo filtro para que no vuelva a atascarse",
+      "level": 2,
+      "paragraphs": [
+        "La prevención al montar el cartucho nuevo lleva diez segundos y te ahorrará futuros dolores de cabeza. Antes de insertar el filtro nuevo, inspecciona el alojamiento interior con una linterna para confirmar que no quedó ninguna junta tórica negra del filtro antiguo pegada en el fondo (tener dos juntas puestas a la vez bloquea el giro y provoca fugas).",
+        "Después, humedece con agua limpia o una gota mínima de lubricante de silicona de grado alimentario las juntas tóricas del filtro nuevo. Encájalo alineando las flechas, gira suavemente hasta sentir el tope sin forzar más allá de la marca, abre la llave de paso y purga 3 a 4 litros de agua por el dispensador para expulsar el aire y el polvo de carbón."
+      ],
+      "bullets": [
+        "Comprueba que no se haya quedado una junta tórica vieja dentro del cabezal.",
+        "Moja las juntas nuevas con agua limpia antes de introducir el cartucho.",
+        "No superes los 6–8 meses entre cambios para evitar que la goma se reseque."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar al comprar el recambio tras un atasco",
+    "paragraphs": [
+      "Si el filtro que se quedó trabado era un genérico sin marca, aprovecha el cambio para pasar a un cartucho original OEM o a una marca compatible con tolerancias contrastadas como Waterdrop o AquaCrest. Unas décimas de milímetro de diferencia en el grosor de las juntas o en las rampas de bayoneta marcan la diferencia entre un giro suave y un cabezal partido.",
+      "Verifica siempre el código exacto en la etiqueta del filtro retirado (por ejemplo DA29-00020B, LT1000P o 00644845) y revisa la fecha de fabricación o el estado de las dos juntas negras antes de montarlo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es normal que salga un poco de agua al sacar el filtro del frigorífico?",
+      "answer": "Sí, aunque el cabezal tenga válvula de cierre automático y hayas cerrado la llave de paso, siempre quedan unos mililitros dentro del propio cartucho y del conducto. Coloca un paño o recipiente pequeño debajo justo antes de tirar de él."
+    },
+    {
+      "question": "¿Puedo usar vaselina normal en las juntas tóricas del filtro nuevo?",
+      "answer": "No. La vaselina derivada del petróleo puede degradar ciertos compuestos de goma EPDM con el tiempo y dejar película en el agua. Si quieres lubricar las juntas, usa únicamente agua limpia o grasa de silicona certificada NSF H1 de grado alimentario."
+    },
+    {
+      "question": "¿Qué pasa si intento sacar el filtro sin cerrar la llave de paso trasera?",
+      "answer": "En la mayoría de neveras modernas con válvula bypass integrada el agua no saldrá a chorro, pero la presión interna de la tubería dificultará mucho el giro y aumentará el riesgo de dañar las pestañas de plástico o las juntas del cabezal."
+    },
+    {
+      "question": "¿Con qué frecuencia debo cambiar el filtro para que no se quede pegado?",
+      "answer": "Cada 6 meses como máximo. Aunque consumas poca agua y el indicador de la puerta tarde más en ponerse rojo, pasar de 8 o 12 meses favorece que las juntas se resequen, acumulen cal y se queden adheridas al receptáculo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-frigorificos-refrigeradores",
+    "samsung-da29-00020b-haf-cin-analisis-compatibles",
+    "lg-lt1000p-adq74793501-analisis-compatibles",
+    "bosch-ultraclarity-pro-borplftr50-11032531-analisis"
+  ]
+}

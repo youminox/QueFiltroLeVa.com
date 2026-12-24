@@ -1,0 +1,304 @@
+{
+  "id": 61,
+  "slug": "filtros-agua-ge-frigidaire-puresource-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "filtros-refrigerador",
+  "title": "Filtros de Agua GE y Frigidaire PureSource: Guía de Compra",
+  "metaDescription": "Análisis de cartuchos GE RPWFE/XWF con chip RFID y Frigidaire EPTWFU01/ULTRAWF con alternativas compatibles certificadas en Amazon.",
+  "primaryKeyword": "filtros de agua ge general electric y frigidaire puresource",
+  "secondaryKeywords": [
+    "filtros de agua ge general electric y frigidaire puresource amazon",
+    "GE RPWFE RFID opiniones",
+    "GE XWF / XWFE compatibilidad"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) orientada a comparar y comprar en Amazon: GE RPWFE RFID, GE XWF / XWFE, GE MWF.",
+  "amazonBrandsModels": [
+    "GE RPWFE RFID",
+    "GE XWF / XWFE",
+    "GE MWF",
+    "Frigidaire EPTWFU01",
+    "Frigidaire ULTRAWF"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "GE RPWFE / XWFE / MWF & Frigidaire PureSource",
+    "compatibleSystems": "General Electric, GE Profile, Café, Frigidaire Gallery/Pro",
+    "micronRating": "0.5 µm (bloque de carbón activo)",
+    "certifications": "NSF/ANSI 42, 53 y 401",
+    "serviceLife": "6 meses o 643–1,135 L"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "10 min de lectura",
+  "wordCount": 2010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto General Electric (GE) como Frigidaire dividen sus frigoríficos en generaciones mecánicas muy distintas, y en GE además existe un bloqueo electrónico por chip RFID en los modelos RPWFE y XWFE. Si tu nevera GE pide RPWFE o XWFE, no compres un compatible barato sin chip porque cortará el agua al instante; busca el original o un compatible certificado que incluya el chip RFID integrado (como Waterdrop Plus). En Frigidaire PureSource, la clave está en distinguir el EPTWFU01 (PureSource Ultra II, plano con asa) del ULTRAWF (PureSource Ultra, cilíndrico largo).",
+  "comparisonTable": {
+    "caption": "Tabla de compatibilidad GE (General Electric) y Frigidaire PureSource",
+    "headers": [
+      "Código OEM",
+      "Marca y Serie",
+      "¿Lleva chip RFID?",
+      "Formato de instalación",
+      "Capacidad / Vida útil"
+    ],
+    "rows": [
+      [
+        "GE RPWFE",
+        "GE Profile / French Door",
+        "Sí (bloquea el agua sin chip)",
+        "Cartucho ancho vertical con bisagra",
+        "643 L (170 gal) / 6 meses"
+      ],
+      [
+        "GE XWFE (sustituye a XWF)",
+        "GE recientes (desde 2018)",
+        "Sí (XWFE) / No (XWF antiguo)",
+        "Cilindro corto de inserción recta",
+        "643 L (170 gal) / 6 meses"
+      ],
+      [
+        "GE MWF / MWFP",
+        "GE clásicos Side-by-Side",
+        "No",
+        "Cilindro corto con rosca 1/4 vuelta",
+        "1,135 L (300 gal) / 6 meses"
+      ],
+      [
+        "Frigidaire EPTWFU01",
+        "PureSource Ultra II",
+        "No",
+        "Cartucho negro plano con asa superior",
+        "757 L (200 gal) / 6 meses"
+      ],
+      [
+        "Frigidaire ULTRAWF",
+        "PureSource Ultra",
+        "No",
+        "Cilindro blanco largo con botón push",
+        "757 L (200 gal) / 6 meses"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "GE RPWFE Original con Chip RFID (o Waterdrop WD-RPWFE con Chip)",
+      "badge": "Obligatorio con Chip RFID",
+      "bestFor": "Frigoríficos GE French Door, Profile y Café con lector electrónico RPWFE",
+      "technology": "Bloque de carbón activo de 0.5 µm + Etiqueta RFID integrada",
+      "certifications": "NSF/ANSI 42, 53 y 401 (GE Original) / NSF 42 y 372 (Waterdrop RFID)",
+      "capacityOrLife": "643 litros (170 galones) o 6 meses",
+      "priceRange": "48–58 €/$ (OEM) | 26–32 €/$ (compatible con chip)",
+      "keySpecs": [
+        "Sustituye al antiguo RPWF (sin 'E') añadiendo chip de verificación",
+        "Reduce hasta 50 contaminantes incluyendo fármacos, plomo y cloro",
+        "Instalación en compartimento lateral abatible",
+        "Evita el mensaje de error 'Replace Filter / Leak Detected' en pantalla"
+      ],
+      "pros": [
+        "El original GE ofrece la certificación más completa (incluye NSF 401 para fármacos)",
+        "Los compatibles modernos de Waterdrop ya incluyen el chip RFID funcional a mitad de precio",
+        "Sellado firme sin fugas en la bisagra lateral"
+      ],
+      "cons": [
+        "Si compras por error la versión sin chip (RPWF), el dispensador se bloqueará",
+        "Capacidad ligeramente menor (170 galones) frente a los 300 galones del antiguo MWF"
+      ],
+      "analysis": "El GE RPWFE fue el modelo que inició la polémica de los chips DRM en los filtros de nevera. El cartucho incorpora una pequeña etiqueta RFID en su lomo que se comunica con la placa del frigorífico; si no recibe la señal correcta, la electroválvula se cierra e impide dispensar agua o fabricar hielo. Hoy en día tienes dos caminos seguros en Amazon: comprar el original GE RPWFE (imbatible si buscas certificación NSF 401 frente a fármacos y pesticidas) o elegir la versión compatible de Waterdrop con chip RFID preinstalado, que funciona sin errores de lectura.",
+      "queryES": "GE RPWFE filtro agua RFID",
+      "queryUS": "GE RPWFE refrigerator water filter"
+    },
+    {
+      "name": "GE XWFE / XWF Original (con Chip RFID)",
+      "badge": "Estándar GE Moderno",
+      "bestFor": "Frigoríficos GE compactos, Side-by-Side y French Door fabricados a partir de 2018",
+      "technology": "Bloque de carbón activo de alta densidad + Chip RFID",
+      "certifications": "NSF/ANSI 42, 53 y 401",
+      "capacityOrLife": "643 litros (170 galones) o 6 meses",
+      "priceRange": "46–56 €/$",
+      "keySpecs": [
+        "El modelo XWFE es 100 % retrocompatible con frigoríficos que usaban el XWF sin chip",
+        "Reduce el 98 % de PFOA/PFOS, plomo y 5 trazas farmacéuticas",
+        "Fácil inserción recta sin necesidad de herramientas",
+        "Caudal de 0.5 GPM"
+      ],
+      "pros": [
+        "Sirve tanto para neveras nuevas con lector RFID como para modelos XWF antiguos",
+        "Certificación contrastada contra compuestos perfluorados (PFAS/PFOA)",
+        "Encaje directo muy intuitivo"
+      ],
+      "cons": [
+        "Un filtro XWF antiguo (sin 'E') NO funcionará en una nevera que exija XWFE",
+        "Precio elevado si se cambia cada seis meses exactos"
+      ],
+      "analysis": "La transición de GE del cartucho XWF al XWFE generó mucha confusión entre los propietarios. Físicamente ambos cartuchos son idénticos, pero el XWFE añade la letra 'E' de 'Electronic' por su chip RFID interno. La regla es sencilla: un XWFE funciona en todas partes (tanto en neveras XWF como XWFE), mientras que un XWF sin chip solo funciona en las más antiguas. Además, el bloque de carbón del XWFE original destaca por su certificación específica frente a sustancias perfluoroalquiladas (PFOA/PFOS).",
+      "queryES": "GE XWFE filtro agua original",
+      "queryUS": "GE XWFE refrigerator water filter"
+    },
+    {
+      "name": "GE MWF / MWFP (y Waterdrop WD-MWF Pack 3)",
+      "badge": "Clásico Más Económico",
+      "bestFor": "Frigoríficos GE y Hotpoint clásicos con filtro corto en la esquina superior derecha",
+      "technology": "Bloque de carbón activo de coco",
+      "certifications": "NSF/ANSI 42 y 53 (OEM) / NSF 42 y 372 (Waterdrop)",
+      "capacityOrLife": "1,135 litros (300 galones) o 6 meses",
+      "priceRange": "38–46 €/$ (OEM) | 22–28 €/$ (pack 3 compatible)",
+      "keySpecs": [
+        "Sustituye a MWF, MWFP, MWFA, GWF y Kenmore 9991",
+        "Sin chip RFID: cero bloqueos electrónicos",
+        "Gran capacidad de 1,135 litros reales",
+        "Instalación por giro de cuarto de vuelta en sentido horario"
+      ],
+      "pros": [
+        "Permite usar compatibles certificados de alta calidad sin restricciones de software",
+        "Dura 300 galones (casi el doble de volumen que los RPWFE/XWFE)",
+        "Repuesto muy abundante y fácil de encontrar en packs ahorro"
+      ],
+      "cons": [
+        "Hay que tener cuidado al enroscar para no dañar la junta tórica superior",
+        "Requiere resetear manualmente el botón del panel manteniendo pulsado 3 segundos"
+      ],
+      "analysis": "El GE MWF (y su versión actualizada MWFP) es uno de los filtros más longevos del mercado. Al carecer de electrónica RFID, es el escenario ideal para aprovechar la excelente relación calidad-precio de los packs compatibles certificados de marcas como Waterdrop o Icepure, que ofrecen carbón de coco de gran porosidad por menos de 9 €/$ la unidad y mantienen intactos los 1,135 litros de capacidad.",
+      "queryES": "GE MWF Waterdrop WD-MWF filtro",
+      "queryUS": "GE MWF refrigerator water filter"
+    },
+    {
+      "name": "Frigidaire EPTWFU01 (PureSource Ultra II)",
+      "badge": "Frigidaire Gama Actual",
+      "bestFor": "Frigoríficos Frigidaire Gallery y Professional recientes con filtro plano negro",
+      "technology": "Bloque de carbón activo de cáscara de coco",
+      "certifications": "NSF/ANSI 42, 53 y 401",
+      "capacityOrLife": "757 litros (200 galones) o 6 meses",
+      "priceRange": "42–52 €/$ (OEM) | 24–30 €/$ (pack 2 compatible)",
+      "keySpecs": [
+        "Diseño rectangular plano de color negro con asa plegable superior",
+        "Sustituye a EPTWFU01, EPTWFU01C y 012505454226",
+        "Reduce el 99 % del plomo, mercurio, quistes y pesticidas",
+        "Se inserta presionando hasta hacer clic (mecanismo push-in/push-out)"
+      ],
+      "pros": [
+        "Fácil de extraer gracias a su mecanismo de resorte por presión",
+        "No lleva chip RFID, compatible con alternativas certificadas",
+        "Excelente eliminación de sabores residuales en cubitos de hielo"
+      ],
+      "cons": [
+        "Si se inserta torcido, el muelle interior puede atascarse",
+        "Fácil de confundir en búsquedas con el antiguo PureSource 3 (WF3CB)"
+      ],
+      "analysis": "El Frigidaire PureSource Ultra II (EPTWFU01) rompió con la estética cilíndrica tradicional para adoptar un formato plano y estrecho que ahorra espacio en la esquina superior del frigorífico. Su bloqueo mecánico funciona como el de un bolígrafo: empujas para que quede fijado y vuelves a empujar para que el resorte lo expulse al cabo de seis meses. Es fundamental no forzarlo ni girarlo al instalarlo, ya que entra completamente recto.",
+      "queryES": "Frigidaire EPTWFU01 PureSource Ultra II",
+      "queryUS": "Frigidaire EPTWFU01 PureSource Ultra II"
+    },
+    {
+      "name": "Frigidaire ULTRAWF (PureSource Ultra)",
+      "badge": "Frigidaire Clásico Cilíndrico",
+      "bestFor": "Frigoríficos Frigidaire y Electrolux con filtro largo blanco en el techo superior izquierdo",
+      "technology": "Bloque de carbón activo de coco",
+      "certifications": "NSF/ANSI 42, 53 y 401",
+      "capacityOrLife": "757 litros (200 galones) o 6 meses",
+      "priceRange": "40–48 €/$ (OEM) | 20–28 €/$ (pack 3 compatible)",
+      "keySpecs": [
+        "Cilindro blanco largo con dos puntas de conexión en un extremo",
+        "Sustituye a ULTRAWF, 242017801, 242069601 y Kenmore 9999",
+        "Instalación recta mediante empuje hasta el clic de bloqueo",
+        "Compatible con múltiples series Electrolux PureAdvantage"
+      ],
+      "pros": [
+        "Gran disponibilidad de packs compatibles certificados a bajo coste",
+        "Caudal constante y silencioso tras purgar 3 galones",
+        "Cabezal robusto con baja tasa de incidencias"
+      ],
+      "cons": [
+        "Muy parecido en fotos al WF3CB (PureSource 3), pero sus boquillas son distintas",
+        "El botón de expulsión puede endurecerse si hay mucha cal en el agua"
+      ],
+      "analysis": "El Frigidaire ULTRAWF (PureSource Ultra) equipó a miles de refrigeradores Frigidaire y Electrolux antes de la llegada del Ultra II plano. Aunque a simple vista parece un tubo blanco genérico, su doble boquilla asimétrica lo diferencia del WF3CB (PureSource 3). Antes de comprarlo en Amazon, saca tu cartucho actual y comprueba si en la etiqueta pone ULTRAWF (con borde superior redondeado) o WF3CB.",
+      "queryES": "Frigidaire ULTRAWF PureSource Ultra",
+      "queryUS": "Frigidaire ULTRAWF PureSource Ultra"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-bloqueo-rfid-ge",
+      "heading": "El bloqueo RFID de General Electric: qué pasa si pones un filtro sin chip",
+      "level": 2,
+      "paragraphs": [
+        "General Electric incorporó lectores de radiofrecuencia (RFID) en sus modelos RPWFE y XWFE con el argumento de garantizar que solo se instalen filtros capaces de retener fármacos y metales pesados. En la práctica, si introduces un cartucho compatible económico sin chip en una nevera GE moderna, la pantalla mostrará un aviso de error y cortará la corriente a la electroválvula: no saldrá agua ni se llenará la cubitera.",
+        "Algunos usuarios recurren al truco casero de despegar con un cúter la pegatina RFID del filtro original viejo y pegarla en el cuerpo de un filtro genérico nuevo (o en la pared interior del receptáculo). Aunque funciona en muchos casos, si el filtro viejo se daña al despegar la antena o si prefieres evitar chapuzas, lo más práctico hoy es comprar compatibles que ya vienen con chip RFID de fábrica (como Waterdrop Plus) o el original GE."
+      ],
+      "bullets": [
+        "GE RPWFE y XWFE: llevan chip RFID obligatorio.",
+        "GE MWF y XWF antiguos: NO llevan chip RFID.",
+        "Frigidaire (EPTWFU01, ULTRAWF, WF3CB): NO llevan chip RFID en ninguno de sus modelos."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si tu nevera GE no tiene filtro o quieres usar un sistema de ósmosis inversa externo conectado a ella, puedes pedir a soporte de GE el 'Bypass Plug' oficial con chip RFID para anular el filtrado interno sin perder el flujo de agua."
+      }
+    },
+    {
+      "id": "diferencias-frigidaire-puresource",
+      "heading": "Cómo no confundir los códigos de Frigidaire PureSource (Ultra II, Ultra y 3)",
+      "level": 2,
+      "paragraphs": [
+        "El catálogo de Frigidaire es famoso por tener nombres casi idénticos para cartuchos físicamente incompatibles. El 'PureSource Ultra' (ULTRAWF) es un cilindro largo blanco, mientras que el 'PureSource Ultra II' (EPTWFU01) es una pastilla negra plana y rectangular.",
+        "Además, existe un tercer modelo muy común en neveras básicas llamado 'PureSource 3' (WF3CB), que también es un cilindro blanco largo pero con una boquilla más gruesa y corta que el ULTRAWF. Confundir 'Ultra' con '3' es el error número uno de devoluciones en Amazon."
+      ],
+      "bullets": [
+        "PureSource Ultra II = EPTWFU01 (negro, plano, rectangular).",
+        "PureSource Ultra = ULTRAWF (blanco, cilíndrico largo, boquilla fina).",
+        "PureSource 3 = WF3CB (blanco, cilíndrico, boquilla ancha con una sola pestaña)."
+      ]
+    },
+    {
+      "id": "purga-y-reset-luces",
+      "heading": "Purga inicial y reseteo del indicador de filtro",
+      "level": 2,
+      "paragraphs": [
+        "Tanto en GE como en Frigidaire, los cartuchos nuevos de carbón bloque de 0.5 micras contienen aire seco y finos de carbón. Tras encajar el filtro nuevo, dispensa entre 8 y 12 litros de agua en intervalos de 10 segundos hasta que salga completamente transparente y sin burbujas.",
+        "En los modelos GE con chip RFID, el indicador de cambio en la pantalla se reinicia automáticamente al detectar un cartucho nuevo con chip válido. En cambio, en el GE MWF y en todos los Frigidaire (EPTWFU01 y ULTRAWF), deberás mantener pulsado el botón 'Water Filter' o 'Reset' durante 3 a 5 segundos hasta que la luz vuelva a verde o azul."
+      ],
+      "bullets": [
+        "Descarta las dos primeras tandas de cubitos de hielo tras cada cambio de filtro.",
+        "Si el filtro Frigidaire EPTWFU01 no queda fijo al empujar, verifica que no estés apretando por error el botón de liberación o que el cartucho esté boca abajo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendación final para comprar sin errores",
+    "paragraphs": [
+      "Abre ahora mismo el compartimento del filtro de tu frigorífico y haz una foto a la etiqueta del cartucho instalado. Si es GE y ves las siglas RPWFE o XWFE, asegúrate de que el título del producto en Amazon especifique claramente 'con chip RFID'. Si es GE MWF o cualquier Frigidaire, puedes elegir entre el OEM original (si priorizas certificación NSF 401 contra fármacos) o un pack múltiple de Waterdrop/Icepure (si buscas certificación NSF 42/53 ahorrando más del 50 %).",
+      "Evita siempre los packs genéricos sin marca de menos de 6 € la unidad en modelos con mecanismo de resorte como el EPTWFU01: sus tolerancias plásticas deficientes suelen atascar el muelle interior del frigorífico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un filtro GE XWF barato en una nevera que pide GE XWFE?",
+      "answer": "No. Aunque encajan físicamente igual, el XWF carece del chip electrónico RFID. Al insertarlo en un frigorífico diseñado para XWFE, la pantalla mostrará un aviso de error y bloqueará la salida de agua. Sin embargo, sí puedes usar un XWFE en una nevera que originalmente usaba XWF."
+    },
+    {
+      "question": "¿Cuánto dura un filtro GE RPWFE o Frigidaire EPTWFU01?",
+      "answer": "El estándar recomendado es de 6 meses. En capacidad volumétrica, el GE RPWFE y el XWFE rinden 643 litros (170 galones), mientras que el GE MWF alcanza los 1,135 litros (300 galones) y los Frigidaire EPTWFU01/ULTRAWF llegan a 757 litros (200 galones)."
+    },
+    {
+      "question": "¿Cómo sé si mi filtro Frigidaire es ULTRAWF o WF3CB?",
+      "answer": "El código exacto viene impreso en letras grandes en la pegatina del filtro actual y también en la tapa del receptáculo de la nevera. Si no tienes el filtro viejo, mira la forma de la punta: el ULTRAWF tiene dos pines estrechos paralelos, mientras que el WF3CB tiene una boquilla central gruesa."
+    },
+    {
+      "question": "¿Por qué sigue parpadeando la luz roja en mi Frigidaire después de cambiar el filtro?",
+      "answer": "Los filtros Frigidaire no tienen chip de autoreseteo. Debes mantener presionado el botón 'Water Filter' (o 'Reset') en el panel de control durante 3 segundos completos hasta escuchar un pitido o ver que el icono pasa de rojo a verde o se apaga."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-frigorificos-refrigeradores",
+    "samsung-da29-00020b-haf-cin-analisis-compatibles",
+    "lg-lt1000p-adq74793501-analisis-compatibles",
+    "bosch-ultraclarity-pro-borplftr50-11032531-analisis"
+  ]
+}

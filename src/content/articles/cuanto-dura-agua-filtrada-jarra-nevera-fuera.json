@@ -1,0 +1,228 @@
+{
+  "id": 86,
+  "slug": "cuanto-dura-agua-filtrada-jarra-nevera-fuera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "jarras-dispensadores",
+  "title": "Cuánto Dura el Agua Filtrada en la Jarra (en Nevera y a Temperatura Ambiente)",
+  "metaDescription": "Al eliminar el cloro residual, el agua pierde su desinfectante: plazos seguros de consumo en 24–48 horas y cuidados higiénicos.",
+  "primaryKeyword": "cuanto tiempo dura el agua filtrada en la jarra dentro y fuera nevera",
+  "secondaryKeywords": [
+    "cuanto tiempo dura el agua filtrada en la jarra dentro y fuera nevera guia",
+    "jarras dispensadores mantenimiento",
+    "Brita Flow 8.2L solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: cuanto tiempo dura el agua filtrada en la jarra dentro y fuera nevera.",
+  "amazonBrandsModels": [
+    "Brita Flow 8.2L",
+    "Brita Glass"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Higiene en Jarras / Carbón Activo",
+    "compatibleSystems": "Jarras Brita, BWT, Amazon Basics, Waterdrop y dispensadores de nevera",
+    "micronRating": "Carbón activo granular + resina de intercambio iónico",
+    "certifications": "NSF/ANSI 42 y normativa alimentaria EU 1935/2004",
+    "serviceLife": "Consumo en 24–48 h | Cambio de cartucho cada 30 días"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1582,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El agua filtrada en una jarra conserva sus condiciones higiénicas óptimas durante un máximo de 24 horas a temperatura ambiente (menos de 20–22 °C y sin luz solar directa) y entre 48 y 72 horas dentro de la nevera o frigorífico (4 °C). Al eliminar el cloro residual del grifo, el agua queda sin barrera desinfectante frente a bacterias ambientales.",
+  "comparisonTable": {
+    "caption": "Tiempo máximo recomendado de conservación del agua filtrada según almacenamiento",
+    "headers": [
+      "Condición de almacenamiento",
+      "Plazo óptimo",
+      "Límite máximo seguro",
+      "Riesgo principal",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Dentro del frigorífico (4 °C)",
+        "24–48 horas",
+        "72 horas",
+        "Olores absorbidos de alimentos",
+        "Usar tapa cerrada y renovar cada 2 días"
+      ],
+      [
+        "Encimera sin sol directo (18–22 °C)",
+        "12–24 horas",
+        "24 horas",
+        "Proliferación bacteriana rápida",
+        "Filtrar solo la cantidad que se bebe en el día"
+      ],
+      [
+        "Encimera con calor o sol (> 25 °C)",
+        "6–8 horas",
+        "12 horas",
+        "Microalgas verdes y biopelícula",
+        "Descartar el resto y lavar la jarra"
+      ],
+      [
+        "Dispensador de nevera (8.2 L)",
+        "48 horas",
+        "72 horas",
+        "Estancamiento en el grifo inferior",
+        "Purgar medio vaso si no se usa en 2 días"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dispensador Brita Flow XXL (8.2 L)",
+      "badge": "Gran Capacidad para Nevera",
+      "bestFor": "Familias de 3 a 5 personas u oficinas que guardan el agua siempre refrigerada en balda.",
+      "technology": "Cartucho MAXTRA PRO Pure Performance (carbón de coco + intercambio iónico)",
+      "certifications": "TÜV SÜD calidad alimentaria, libre de BPA",
+      "capacityOrLife": "8.2 L totales (5.2 L filtrados) | Cartucho cada 150 L o 4 semanas",
+      "priceRange": "45–58 €/$",
+      "keySpecs": [
+        "Diseño rectangular optimizado para estantes de frigorífico",
+        "Grifo dosificador frontal sin necesidad de levantar peso",
+        "Tapa deslizante superior para rellenado rápido",
+        "Indicador digital Brita Memo integrado"
+      ],
+      "pros": [
+        "Mantiene el agua de forma constante a 4 °C, duplicando la vida útil frente a una jarra exterior",
+        "Evita rellenar la jarra varias veces al día en hogares con alto consumo",
+        "Compatible con cartuchos MAXTRA PRO originales y alternativos certificados"
+      ],
+      "cons": [
+        "Ocupa bastante fondo en neveras compactas (30.7 x 21.5 x 22.6 cm)",
+        "Si pasa más de 3 días sin consumo, hay que vaciar 5 litros de golpe"
+      ],
+      "analysis": "El Brita Flow resuelve el mayor problema de seguridad alimentaria de las jarras convencionales: la tentación de dejarlas en la encimera de la cocina. Al vivir permanentemente dentro de la nevera a 4 °C, frena la multiplicación bacteriana una vez que el carbón activo ha retirado el cloro del grifo. Su grifo inferior permite servir sin abrir la tapa ni exponer el depósito principal al aire de la cocina.",
+      "queryES": "Brita Flow 8.2L dispensador",
+      "queryUS": "Brita Flow 8.2L water dispenser"
+    },
+    {
+      "name": "Jarra Brita Glass de Vidrio Borosilicato (2.5 L)",
+      "badge": "Máxima Higiene Sin Plásticos",
+      "bestFor": "Usuarios que priorizan la limpieza profunda en lavavajillas y cero absorción de olores.",
+      "technology": "Vidrio borosilicato ligero + cartucho MAXTRA PRO",
+      "certifications": "Vidrio apto para uso alimentario, libre de BPA",
+      "capacityOrLife": "2.5 L totales (1.5 L filtrados) | Cartucho cada 4 semanas",
+      "priceRange": "50–65 €/$",
+      "keySpecs": [
+        "Cuerpo 100 % vidrio borosilicato resistente a cambios térmicos",
+        "Apta para puerta estándar de frigorífico",
+        "Todas las piezas desmontables salvo el indicador LED Smart Light",
+        "Embudo interno fabricado con bioplástico"
+      ],
+      "pros": [
+        "El vidrio no se raya ni acumula biopelícula con tanta facilidad como el plástico SAN",
+        "No absorbe olores fuertes de cebolla o embutidos dentro de la nevera",
+        "Se puede higienizar a alta temperatura en el lavavajillas"
+      ],
+      "cons": [
+        "Más pesada y frágil ante golpes accidentales que una jarra de plástico",
+        "Su capacidad útil (1.5 L) requiere rellenarla con frecuencia si beben más de dos personas"
+      ],
+      "analysis": "Desde el punto de vista microbiológico, el vidrio borosilicato es el material más limpio para almacenar agua declorada. A diferencia de las jarras plásticas que con los meses desarrollan microarañazos donde se anclan bacterias, la Brita Glass mantiene una superficie lisa e inerte que soporta lavados periódicos con agua caliente sin deformarse ni transferir sabores.",
+      "queryES": "Brita Glass jarra cristal",
+      "queryUS": "Brita Glass water filter pitcher"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-caduca-el-agua-al-quitar-el-cloro",
+      "heading": "Por qué el agua filtrada dura menos que el agua del grifo",
+      "level": 2,
+      "paragraphs": [
+        "El agua potable municipal contiene una concentración controlada de cloro libre o cloramina (habitualmente entre 0.2 y 1.0 mg/L) precisamente para mantener el circuito estéril desde la planta potabilizadora hasta tu cocina. Ese residual químico impide que microorganismos oportunistas se reproduzcan en las tuberías.",
+        "En cuanto el agua atraviesa el carbón activo de una jarra filtrante, el cloro desaparece casi al 100 % para mejorar el sabor y el olor. Aunque es justo lo que buscamos al beber, ese cambio deja al agua completamente desprotegida frente a las esporas del aire, las manos al manipular la tapa o las bacterias presentes en el propio ambiente de la cocina."
+      ],
+      "bullets": [
+        "Sin cloro residual, las bacterias ambientales pueden duplicarse cada pocas horas a 25 °C.",
+        "El carbón activo húmedo del cartucho también es un entorno propicio si no se usa a diario.",
+        "Guardar la jarra en la nevera reduce drásticamente la velocidad de crecimiento microbiano."
+      ],
+      "callout": {
+        "label": "Advertencia Sanitaria",
+        "text": "Si observas un tono verdoso en las paredes internas o en el embudo de la jarra, se trata de microalgas provocadas por la luz solar directa. Descarta el agua, lava la jarra con jabón y reemplaza el cartucho de inmediato."
+      }
+    },
+    {
+      "id": "plazos-en-nevera-vs-temperatura-ambiente",
+      "heading": "Diferencias reales entre guardar la jarra dentro o fuera de la nevera",
+      "level": 2,
+      "paragraphs": [
+        "A temperatura ambiente (entre 20 y 24 °C), el plazo prudente de consumo es de 24 horas como máximo. Si vives en un clima cálido o la cocina supera los 26 °C en verano, conviene no dejar el agua filtrada más de 12 horas fuera del frigorífico y evitar siempre que le dé la luz solar por la ventana.",
+        "Dentro de la nevera, a una temperatura estable de entre 3 y 5 °C, la actividad biológica se ralentiza de forma notable. En estas condiciones puedes consumir el agua con tranquilidad durante 48 a 72 horas. Eso sí, si te vas de viaje durante más de tres días, lo más higiénico al volver es vaciar por completo el depósito y desechar el primer llenado."
+      ],
+      "bullets": [
+        "Nunca rellenes la jarra sobre agua filtrada de hace dos días: vacíala primero.",
+        "Para bebés o personas inmunodeprimidas, hierve el agua filtrada o consúmela en el mismo día.",
+        "Si prefieres beber agua del tiempo, guarda la jarra en la nevera y sírvete el vaso 15 minutos antes."
+      ]
+    },
+    {
+      "id": "mantenimiento-higienico-de-jarra-y-cartucho",
+      "heading": "Cómo limpiar la jarra y evitar que el cartucho se convierta en foco de bacterias",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas cambian el filtro cada mes pero pasan meses sin lavar el depósito y la tapa de la jarra. En los rincones donde se acumula humedad y cal se forma una película resbaladiza (biofilm) que contamina cada nuevo litro de agua recién filtrada.",
+        "Cada vez que sustituyas el cartucho (cada 4 semanas o 100–150 litros), desmonta la jarra y lava el recipiente, el embudo y la tapa con agua tibia y detergente neutro. Aclara bien para no dejar restos de jabón y evita estropajos abrasivos que rayen el plástico. Si el indicador electrónico de la tapa no es sumergible, retíralo o límpialo solo con un paño húmedo."
+      ],
+      "bullets": [
+        "Lava el cuerpo de la jarra cada 15 días aunque el cartucho siga vigente.",
+        "Comprueba que el cartucho no quede completamente seco durante días en verano.",
+        "Respeta el límite temporal de 30 días por cartucho aunque hayas bebido pocos litros."
+      ]
+    },
+    {
+      "id": "que-hacer-con-el-agua-sobrante-de-ayer",
+      "heading": "Qué hacer con el agua filtrada si han pasado más de 48 horas",
+      "level": 2,
+      "paragraphs": [
+        "Si encuentras media jarra olvidada en la encimera tras un fin de semana fuera o han pasado más de tres días en el frigorífico, no es necesario tirarla por el desagüe y desperdiciar agua potable. Aunque no sea recomendable beberla directamente en frío, sirve perfectamente para regar plantas de interior, llenar el cubo de fregar o hervirla para cocinar pasta y sopas.",
+        "En caso de que vayas a ausentarte de casa una semana o más, vacía la jarra por completo, saca el cartucho, envuélvelo en una bolsa limpia y guárdalo en la nevera para que no se reseque ni fermente. Al regresar, sumérgelo unos minutos y desecha los dos primeros llenados."
+      ],
+      "bullets": [
+        "Reutiliza el agua envejecida para riego de macetas o plancha de vapor (si está descalcificada).",
+        "Hervir el agua durante 1 minuto elimina cualquier carga bacteriana eventual.",
+        "En vacaciones largas, conserva el cartucho húmedo y refrigerado en bolsa cerrada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el tamaño de jarra ideal para no estancar el agua",
+    "paragraphs": [
+      "El error más habitual al comprar una jarra filtrante es elegir el modelo XL pensando en comodidad cuando en casa solo viven una o dos personas. Si filtras 3.5 litros de agua y tardas cuatro días en beberlos, el agua perderá frescura antes de terminar la jarra.",
+      "Para hogares de 1 o 2 personas, una jarra compacta de 2.4 a 2.6 litros (unos 1.4 litros útiles por llenado) garantiza una rotación diaria completa. Reserva los formatos de 3.6 litros o los dispensadores de 8.2 litros para familias de 3 o más miembros, asegurándote siempre de que quepan en la puerta o balda de tu nevera."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo dejar la jarra filtrante fuera de la nevera si en casa hace fresco?",
+      "answer": "Sí, siempre que la temperatura ambiente sea inferior a 20–22 °C, no reciba luz solar directa y consumas el agua dentro de las 24 horas posteriores al filtrado. Pasado ese tiempo, es mejor renovarla o guardarla en el frigorífico."
+    },
+    {
+      "question": "¿Por qué a veces el agua filtrada sabe rara tras varios días en la jarra?",
+      "answer": "Al no tener cloro, el agua estancada puede absorber olores de alimentos cercanos en la nevera o desarrollar un ligero sabor rancio por bacterias inocuas y biopelícula en las paredes. Lavar la jarra con jabón neutro suele resolverlo al instante."
+    },
+    {
+      "question": "¿Los cartuchos filtrantes tienen plata para evitar bacterias?",
+      "answer": "Muchos cartuchos de marcas reconocidas como Brita o BWT incorporan trazas de plata bacteriostática en el carbón activo para frenar el crecimiento microbiano dentro del propio filtro, pero esa plata no desinfecta el agua ya almacenada en el fondo de la jarra."
+    },
+    {
+      "question": "¿Es malo beber agua de un filtro que lleva más de un mes puesto?",
+      "answer": "Superar los 30–60 días recomendados por el fabricante agota la resina antical y satura el carbón activo, lo que reduce la filtración y eleva el riesgo de acumulación bacteriana en el medio filtrante. Conviene respetar siempre el calendario de cambio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-jarras-filtrantes-agua-calidad-precio",
+    "mejores-dispensadores-agua-filtrada-nevera-oficina",
+    "mejores-jarras-filtrantes-cristal-vidrio-borosilicato",
+    "brita-marella-marella-xl-analisis"
+  ]
+}

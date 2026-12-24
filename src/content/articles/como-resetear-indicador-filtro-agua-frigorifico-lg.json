@@ -1,0 +1,223 @@
+{
+  "id": 27,
+  "slug": "como-resetear-indicador-filtro-agua-frigorifico-lg",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-refrigerador",
+  "title": "Cómo Resetear la Luz de Filtro en Refrigeradores LG InstaView",
+  "metaDescription": "Pasos exactos para apagar la alerta 'Replace Filter' en modelos LG InstaView, Door-in-Door y Side-by-Side y purgar el circuito sin aire.",
+  "primaryKeyword": "como resetear indicador filtro agua frigorifico lg",
+  "secondaryKeywords": [
+    "como resetear indicador filtro agua frigorifico lg guia",
+    "filtros refrigerador mantenimiento",
+    "LG LT1000P solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: como resetear indicador filtro agua frigorifico lg.",
+  "amazonBrandsModels": [
+    "LG LT1000P",
+    "LG LT700P"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Water Filter 3s / ThinQ",
+    "compatibleSystems": "LG InstaView, Door-in-Door, French Door y Side-by-Side",
+    "micronRating": "Ciclo electrónico de 6 meses",
+    "certifications": "Cartuchos OEM NSF/ANSI 42, 53 y 401",
+    "serviceLife": "6 meses o 757 litros (LT1000P / LT700P)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1461,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para resetear el indicador 'Replace Filter' o la luz del filtro de agua en un frigorífico LG InstaView o Side-by-Side, mantén pulsado durante 3 segundos seguidos el botón 'Water Filter' (o el botón 'Light / Filter' en modelos con panel táctil compacto) hasta escuchar un pitido y ver que el icono se apaga o vuelve a '6 meses'. En equipos recientes con panel oculto o Wi-Fi, también puedes reiniciarlo desde el botón 'Filter Reset' interior o mediante la app LG ThinQ.",
+  "comparisonTable": {
+    "caption": "Métodos de reinicio del indicador de filtro en frigoríficos LG",
+    "headers": [
+      "Serie / Diseño del panel LG",
+      "Botón o ruta exacta",
+      "Duración de pulsación",
+      "Indicador de éxito",
+      "Detalle clave"
+    ],
+    "rows": [
+      [
+        "LG InstaView / Door-in-Door (frontal táctil)",
+        "Botón 'Water Filter' (o 'Filter')",
+        "3 segundos continuos",
+        "Pitido y desaparición de 'Replace Filter'",
+        "Desactivar antes 'Lock' (candado) si está activo"
+      ],
+      [
+        "LG con botón compartido Light/Filter",
+        "Botón 'Light / Filter (Hold 3s)'",
+        "3 segundos continuos",
+        "Icono cambia de rojo/fijo a apagado",
+        "Pulsación corta cambia la luz; 3s reinicia filtro"
+      ],
+      [
+        "LG con panel interior superior",
+        "Botón 'Water Filter' dentro de la puerta",
+        "3 a 5 segundos continuos",
+        "Barra de estado vuelve al 100 %",
+        "Algunas versiones muestran 'Replace' hasta cerrar puerta"
+      ],
+      [
+        "Modelos LG con botón 'Ice Plus' antiguo",
+        "Botón 'Water Filter' o 'Ice & Water Filter'",
+        "3 segundos continuos",
+        "Testigo LED vuelve a azul o se apaga",
+        "Si falla, desconectar 5 min de la red eléctrica"
+      ],
+      [
+        "LG compatibles con LG ThinQ",
+        "App LG ThinQ > Estado del filtro > Reiniciar",
+        "Toque de confirmación en app",
+        "Sincronización inmediata en pantalla",
+        "Útil si el panel táctil frontal está bloqueado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "LG LT1000P (ADQ74793501) Original",
+      "badge": "Cartucho LG InstaView Actual",
+      "bestFor": "Frigoríficos LG InstaView Door-in-Door y French Door fabricados a partir de 2017.",
+      "technology": "Bloque de carbón activo de coco de alta pureza",
+      "certifications": "NSF/ANSI 42, 53 y 401",
+      "capacityOrLife": "757 litros (200 galones) o 6 meses",
+      "priceRange": "35–48 €/$",
+      "keySpecs": [
+        "Formato cilíndrico delgado de 17.8 cm de largo",
+        "Sustitución en el compartimento superior izquierdo de la puerta o techo",
+        "Elimina hasta el 99 % de quistes, plomo, cloro y compuestos farmacéuticos",
+        "Caudal nominal de 1.9 L/min"
+      ],
+      "pros": [
+        "Encaje preciso con giro de un cuarto de vuelta sin forzar el cabezal",
+        "Mantiene el hielo transparente y sin olores a nevera",
+        "Respaldo oficial de LG para evitar fugas en el circuito interno"
+      ],
+      "cons": [
+        "Capacidad de 757 litros algo justa en hogares de 4 o más personas",
+        "No es intercambiable con el LG LT700P ni el LT800P"
+      ],
+      "analysis": "El LG LT1000P (ADQ74793501) es el cartucho más frecuente en los populares modelos InstaView con ventana de cristal. Al cambiarlo cada seis meses, muchos propietarios se sorprenden al ver que el mensaje 'Replace Filter' permanece iluminado en el display exterior. Esto ocurre porque el cartucho no lleva ningún chip electrónico que comunique el cambio a la placa: el usuario debe pulsar el botón 'Water Filter' durante tres segundos tras completar la purga de aire.",
+      "queryES": "LG LT1000P ADQ74793501 filtro original",
+      "queryUS": "LG LT1000P ADQ74793501 water filter"
+    },
+    {
+      "name": "LG LT700P (ADQ36006101) Original",
+      "badge": "Cartucho LG Clásico",
+      "bestFor": "Refrigeradores LG French Door y Side-by-Side de generaciones anteriores (2010–2017).",
+      "technology": "Bloque de carbón activo prensado",
+      "certifications": "NSF/ANSI 42 y 53",
+      "capacityOrLife": "757 litros (200 galones) o 6 meses",
+      "priceRange": "30–42 €/$",
+      "keySpecs": [
+        "Cuerpo más corto y ancho (aprox. 14.5 cm × 5.2 cm) que el LT1000P",
+        "Instalación en el techo interior mediante tapa abatible con botón",
+        "Equivalencias OEM: ADQ36006101, ADQ36006102",
+        "Protección contra cloro, sedimentos, mercurio y plomo"
+      ],
+      "pros": [
+        "Muy fácil de extraer gracias al mecanismo basculante del techo",
+        "Precio habitualmente algo más bajo que el LT1000P",
+        "Amplia oferta de recambios originales y compatibles NSF"
+      ],
+      "cons": [
+        "Fácil de confundir visualmente si no se revisa el código ADQ36006101",
+        "Requiere buena purga inicial para evitar salpicaduras por aire atrapado"
+      ],
+      "analysis": "Si tu LG tiene unos años y el filtro cuelga de una carcasa abatible en el techo del refrigerador, probablemente emplee el LG LT700P (ADQ36006101). Al igual que en la serie InstaView, el aviso de cambio en la puerta se basa en un contador de tiempo de 6 meses. Tras encajar el nuevo cartucho y escuchar el clic de cierre de la tapa, basta con mantener pulsado el botón de filtro en el panel frontal para restablecer el ciclo.",
+      "queryES": "LG LT700P ADQ36006101 filtro agua",
+      "queryUS": "LG LT700P ADQ36006101 water filter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-aviso-en-lg",
+      "heading": "Cómo calcula tu frigorífico LG cuándo encender 'Replace Filter'",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de lo que mucha gente cree, los frigoríficos LG no miden la saturación real del carbón activo ni la calidad química del agua. El aviso 'Replace Filter' (o el icono del filtro en rojo/naranja) funciona mediante un temporizador interno fijado en 6 meses desde el último reinicio.",
+        "Esto explica dos situaciones habituales: si usas muy poca agua, la luz se encenderá igualmente a los 180 días; y si cambias el cartucho a los cuatro meses de forma preventiva, tendrás que hacer el reset manual en ese momento para que el contador vuelva a empezar desde cero."
+      ],
+      "bullets": [
+        "En algunos modelos LG recientes, la alerta puede adelantarse si la app LG ThinQ registra un uso muy intensivo del dispensador.",
+        "Un filtro compatible certificado tampoco apaga la luz solo; siempre requiere la pulsación de 3 segundos.",
+        "Si ves un icono con '6' o '100 %' tras pulsar el botón, el reinicio se ha completado."
+      ],
+      "callout": {
+        "label": "Bloqueo Infantil",
+        "text": "Si pulsas 'Water Filter' durante 3 segundos y la nevera pita dos veces sin hacer nada, comprueba el icono del candado ('Lock'). Mantén pulsado el botón Lock 3 segundos para desbloquear el panel antes de resetear."
+      }
+    },
+    {
+      "id": "guia-reset-modelos-instaview-y-door-in-door",
+      "heading": "Pasos exactos para resetear la luz en LG InstaView y Door-in-Door",
+      "level": 2,
+      "paragraphs": [
+        "En los modelos LG InstaView con panel táctil integrado sobre el dispensador, busca la palabra 'Water Filter' con la indicación 'Hold 3 sec' debajo. Coloca la yema del dedo de forma firme sobre el texto capacitivo y mantenla inmóvil durante 3 segundos completos (no des toques rápidos).",
+        "En los modelos más minimalistas donde el panel está oculto en el marco interior superior o dentro de la puerta izquierda, abre el frigorífico, localiza el botón 'Water Filter' o 'Filter Reset' y mantenlo presionado 3 segundos hasta que el testigo luminoso cambie de color o se apague."
+      ],
+      "bullets": [
+        "Paso 1: Instala el cartucho nuevo (LT1000P o LT700P) girando hasta hacer tope.",
+        "Paso 2: Verifica que el panel no esté bloqueado ('Lock' apagado).",
+        "Paso 3: Mantén pulsado 'Water Filter' (o 'Light/Filter') durante 3 segundos.",
+        "Paso 4: Comprueba que el texto 'Replace Filter' desaparece de la pantalla."
+      ],
+      "callout": null
+    },
+    {
+      "id": "purga-correcta-para-evitar-ruidos-y-aire",
+      "heading": "Cómo purgar el circuito tras el cambio para evitar ruidos y goteos",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico tras sustituir el filtro en un LG es empezar a beber de inmediato o dejar el dispensador pulsado dos minutos seguidos. Cuando colocas un cartucho nuevo, el cilindro está lleno de aire y de polvo fino de carbón procedente del transporte.",
+        "Para purgarlo sin forzar la electroválvula de entrada ni salpicar la cocina, dispensa agua en intervalos de 30 segundos presionando y soltando la palanca (descansando 30 segundos entre tandas) hasta completar unos 8 a 10 litros en total. Es totalmente normal que el primer litro salga con un tono grisáceo y burbujas blancas lechosas: desaparecerán en cuanto el aire salga del serpentín."
+      ],
+      "bullets": [
+        "Desecha las dos primeras tandas de cubitos de hielo fabricados tras el cambio.",
+        "Si el dispensador gotea ligeramente al soltar la palanca durante las primeras horas, suele ser aire residual comprimido en la línea; repite un par de purgas cortas.",
+        "Revisa la tapa del filtro tras 24 horas para confirmar que no hay humedad en la junta."
+      ],
+      "callout": {
+        "label": "Solución si no sale agua",
+        "text": "Si tras instalar un filtro nuevo no sale agua y solo se oye un zumbido, retira el cartucho y vuelve a insertarlo empujando firme hacia el fondo antes de girar: el vástago no terminó de abrir la válvula."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el recambio LG correcto antes de que salte la alerta",
+    "paragraphs": [
+      "Antes de comprar tu próximo cartucho en Amazon, verifica en la etiqueta del filtro actual si tu frigorífico usa el LG LT1000P (estrecho y alargado, ADQ74793501) o el LG LT700P (corto y ancho, ADQ36006101). Si tu modelo es europeo con filtro externo detrás de la nevera, necesitarás un cartucho en línea universal de 1/4 de pulgada.",
+      "Elige siempre cartuchos originales LG o compatibles con certificación NSF/ANSI 42 y 53 verificada para asegurar que la presión interna de tu dispensador y el fabricador de hielo automático trabajen sin obstrucciones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no funciona el botón Water Filter cuando lo mantengo pulsado 3 segundos?",
+      "answer": "Las dos causas más frecuentes son tener activado el bloqueo infantil ('Lock') en el panel o estar tocando la esquina del texto capacitivo en lugar del centro del icono. Desactiva primero el candado, seca el panel táctil si tiene humedad y mantén el dedo firme 4 segundos."
+    },
+    {
+      "question": "¿Puedo usar la app LG ThinQ para apagar la luz del filtro?",
+      "answer": "Sí, en los modelos LG InstaView y Door-in-Door con conectividad Wi-Fi SmartThinQ, puedes abrir la tarjeta del frigorífico en la aplicación, entrar en el apartado de mantenimiento o estado del filtro y pulsar 'Reiniciar' para sincronizar el contador."
+    },
+    {
+      "question": "¿Qué pasa si ignoro la luz 'Replace Filter' durante varios meses?",
+      "answer": "El frigorífico no bloqueará la salida de agua ni dejará de hacer hielo, pero el carbón activo perderá su capacidad para retener cloro y compuestos orgánicos. Además, el cartucho puede colmatarse con sedimentos y reducir drásticamente el caudal de salida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-frigorificos-refrigeradores",
+    "samsung-da29-00020b-haf-cin-analisis-compatibles",
+    "lg-lt1000p-adq74793501-analisis-compatibles",
+    "bosch-ultraclarity-pro-borplftr50-11032531-analisis"
+  ]
+}

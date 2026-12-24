@@ -1,0 +1,238 @@
+{
+  "id": 85,
+  "slug": "agua-ideal-cafe-especialidad-sca-dureza-alcalinidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-cafeteras-electrodomesticos",
+  "title": "El Agua Ideal para Café de Especialidad (Estándar SCA: 50–150 ppm)",
+  "metaDescription": "Por qué el agua destilada o con demasiada cal arruinan la extracción del espresso y qué mezcla de magnesio y alcalinidad buscan los baristas.",
+  "primaryKeyword": "agua ideal para cafe de especialidad sca dureza kh gh tds",
+  "secondaryKeywords": [
+    "agua ideal para cafe de especialidad sca dureza kh gh tds guia",
+    "filtros cafeteras electrodomesticos mantenimiento",
+    "BWT Vida Magnesium solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: agua ideal para cafe de especialidad sca dureza kh gh tds.",
+  "amazonBrandsModels": [
+    "BWT Vida Magnesium",
+    "BWT Bestsave M",
+    "HM Digital TDS-3"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Estándar SCA / WCR Water",
+    "compatibleSystems": "Cafeteras espresso, superautomáticas y métodos de filtro (V60, Chemex)",
+    "micronRating": "Intercambio iónico + carbón activo",
+    "certifications": "Estándar Specialty Coffee Association (SCA) y TÜV",
+    "serviceLife": "Cartuchos cada 1–2 meses o 120–150 L según dureza"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "9 min de lectura",
+  "wordCount": 1784,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Según el estándar oficial de la Specialty Coffee Association (SCA), el agua ideal para café de especialidad debe situarse entre 50 y 150 ppm de TDS (con un punto óptimo cercano a 75–100 ppm), una dureza total (GH) de 50–175 ppm rica en magnesio, una alcalinidad (KH) de 40–75 ppm para amortiguar la acidez sin apagarla y un pH neutro entre 6.5 y 7.5, totalmente libre de cloro.",
+  "comparisonTable": {
+    "caption": "Parámetros químicos del agua según el estándar oficial de la SCA",
+    "headers": [
+      "Parámetro",
+      "Objetivo ideal SCA",
+      "Rango aceptable",
+      "Si está por debajo",
+      "Si está por encima"
+    ],
+    "rows": [
+      [
+        "TDS (Sólidos disueltos)",
+        "100–150 mg/L (ppm)",
+        "75–250 ppm",
+        "Café aguado, extracción pobre",
+        "Sobreextracción amarga y mineralidad pesada"
+      ],
+      [
+        "Dureza total (GH / Ca + Mg)",
+        "68 ppm (4 granos)",
+        "50–175 ppm",
+        "Falta cuerpo y dulzor aromático",
+        "Incrustaciones de cal/sarro en la caldera"
+      ],
+      [
+        "Alcalinidad (KH / Bicarbonatos)",
+        "40 ppm",
+        "40–75 ppm",
+        "Acidez agresiva, agria y metálica",
+        "Taza plana, sin notas frutales ni brillo"
+      ],
+      [
+        "pH",
+        "7.0",
+        "6.5–7.5",
+        "Sensación punzante y corrosión interna",
+        "Sabor jabonoso y pérdida de vivacidad"
+      ],
+      [
+        "Cloro libre / Cloramina",
+        "0 mg/L",
+        "0 mg/L",
+        "Correcto (sin interferencias)",
+        "Aroma químico medicinal y amargor residual"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jarra Filtrante BWT Vida con Magnesio (2.6 L)",
+      "badge": "Estándar Barista en Casa",
+      "bestFor": "Aficionados al espresso y café de filtro que buscan cambiar calcio por magnesio sin instalar ósmosis.",
+      "technology": "Resina de intercambio iónico con liberación de Mg2+ y carbón activo",
+      "certifications": "Libre de BPA, calidad alimentaria europea",
+      "capacityOrLife": "120 litros por cartucho (approx. 4 semanas)",
+      "priceRange": "28–38 €/$",
+      "keySpecs": [
+        "Reduce la dureza carbonatada (cal) y el cloro residual",
+        "Enriquece el agua con iones de magnesio para potenciar aromas",
+        "Capacidad total de 2.6 L (1.4 L de agua filtrada)",
+        "Indicador manual de cambio en la tapa"
+      ],
+      "pros": [
+        "Mejora de forma inmediata la dulzura y el cuerpo en cafés de tueste medio y claro",
+        "Protege eficazmente la caldera y el thermoblock frente a incrustaciones de sarro",
+        "Muy económica frente a comprar agua embotellada mineralizada"
+      ],
+      "cons": [
+        "No reduce el TDS total si el agua de red supera los 350 ppm",
+        "Los cartuchos duran menos en zonas de agua extremadamente dura"
+      ],
+      "analysis": "La tecnología patentada de BWT sustituye parte de los iones de calcio responsables de la cal por iones de magnesio, un mineral que posee mayor afinidad química para ligarse a los compuestos aromáticos del café tostado. En pruebas prácticas con granos lavados de Etiopía o Colombia, el paso de agua del grifo sin tratar a agua filtrada con BWT Magnesium marca una diferencia clara: desaparece el regusto astringente del cloro y la acidez se vuelve más redonda. Además, reduce la formación de carbonato cálcico en las resistencias de cafeteras espresso domésticas y superautomáticas.",
+      "queryES": "BWT Vida jarra magnesio",
+      "queryUS": "BWT Vida magnesium water pitcher"
+    },
+    {
+      "name": "Medidor Digital HM Digital TDS-3",
+      "badge": "Herramienta de Diagnóstico",
+      "bestFor": "Comprobar en segundos si el agua del grifo, embotellada o filtrada entra en el rango de 50–150 ppm.",
+      "technology": "Conductivímetro digital con compensación automática de temperatura (ATC)",
+      "certifications": "Calibrado de fábrica con NaCl 342 ppm",
+      "capacityOrLife": "Batería de larga duración (aprox. 1,000 horas)",
+      "priceRange": "15–22 €/$",
+      "keySpecs": [
+        "Rango de medición de 0 a 9,990 ppm con resolución de 1 ppm",
+        "Termómetro integrado en grados Celsius y Fahrenheit",
+        "Función Hold para congelar la lectura fuera del vaso",
+        "Funda protectora con clip"
+      ],
+      "pros": [
+        "Permite verificar cuándo se agota un cartucho desmineralizador o una membrana de ósmosis",
+        "Lectura instantánea con precisión de ±2 %",
+        "Compacto y muy sencillo de calibrar"
+      ],
+      "cons": [
+        "Mide el TDS global, pero no distingue entre calcio, magnesio y sodio",
+        "No mide el pH ni la alcalinidad (KH) por separado"
+      ],
+      "analysis": "Aunque un medidor de TDS no sustituye a un kit de gotas para dureza (GH) y alcalinidad (KH), es el instrumento más práctico para el día a día. Si tienes un equipo de ósmosis inversa con válvula mezcladora o remineralizador, el HM Digital TDS-3 te permite ajustar el flujo hasta clavar los 80–120 ppm recomendados para espresso o V60. También te avisa cuando el filtro de la jarra o de la cafetera superautomática ha perdido capacidad de retención.",
+      "queryES": "HM Digital TDS-3 medidor",
+      "queryUS": "HM Digital TDS-3 meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-agua-define-el-98-por-ciento-del-cafe",
+      "heading": "Por qué el agua define el 98 % de una taza de café",
+      "level": 2,
+      "paragraphs": [
+        "Una taza de café filtrado es aproximadamente un 98.5 % agua, y un espresso ronda el 90 %. Por muy alta que sea la puntuación SCA del grano o la precisión del molino, la química del agua determina qué moléculas se disuelven durante la extracción y cómo las percibe el paladar.",
+        "Usar agua destilada o de ósmosis pura (0–10 ppm) es un error tan grave como usar agua muy calcárea. Sin minerales disueltos, el agua carece de capacidad de extracción: el café queda hueco, subextraído y con una acidez metálica desagradable. En el extremo opuesto, un agua con más de 250 ppm de TDS y exceso de cal obstruye las electroválvulas de la cafetera y apaga los matices florales y frutales del grano."
+      ],
+      "bullets": [
+        "El agua del grifo sin filtrar aporta cloro que genera sabores medicinales y planos.",
+        "El agua destilada pura puede provocar lecturas erróneas en sensores de nivel por falta de conductividad.",
+        "El equilibrio entre minerales extractores (GH) y tampón de acidez (KH) es lo que busca el estándar SCA."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Si tu cafetera superautomática o espresso tarda más en calentar o pierde presión en la lanza de vapor, la causa casi siempre es una dureza carbonatada superior a 120 ppm sin tratamiento previo."
+      }
+    },
+    {
+      "id": "diferencia-entre-gh-kh-y-tds-en-extraccion",
+      "heading": "GH, KH y TDS: qué hace cada parámetro en la extracción",
+      "level": 2,
+      "paragraphs": [
+        "El TDS (Total Dissolved Solids) suma todas las sales y minerales presentes en el agua, medidos en partes por millón (ppm o mg/L). Sin embargo, dos aguas con exactamente 100 ppm de TDS pueden comportarse de forma opuesta en la cafetera según su proporción de dureza total (GH) y alcalinidad (KH).",
+        "La dureza general o GH representa la concentración de iones de calcio (Ca2+) y magnesio (Mg2+). Ambos actúan como imanes químicos que atrapan los compuestos aromáticos y azúcares del café molido. El magnesio potencia especialmente las notas afrutadas, brillantes y dulces, mientras que el calcio aporta más peso y textura cremosa, aunque en exceso precipita como sarro al superar los 70 °C.",
+        "Por su parte, la alcalinidad o KH mide los bicarbonatos disueltos. Su función es actuar como tampón químico que neutraliza parte de los ácidos orgánicos del café. Si el KH es demasiado bajo (menos de 20 ppm), el espresso resulta punzante y avinagrado; si supera los 80 ppm, los bicarbonatos anulan toda la acidez positiva y dejan una taza plana, terrosa y amarga."
+      ],
+      "bullets": [
+        "Magnesio (Mg2+): ideal para resaltar acidez limpia y notas complejas en métodos de filtro.",
+        "Calcio (Ca2+): aporta cuerpo al espresso, pero debe mantenerse controlado para evitar cal.",
+        "Bicarbonatos (KH): objetivo ideal de 40 ppm para equilibrar cafés de tueste medio y claro."
+      ]
+    },
+    {
+      "id": "como-conseguir-agua-sca-en-casa-sin-complicarte",
+      "heading": "Tres formas prácticas de conseguir agua estándar SCA en casa",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta montar un laboratorio químico en la cocina para preparar agua equilibrada. Existen tres caminos fiables según la dureza de partida de tu ciudad y el presupuesto disponible.",
+        "La opción más directa para uso doméstico es una jarra filtrante específica para café, como los sistemas BWT con intercambio a magnesio, o el uso de cartuchos OEM en el depósito de la propia cafetera (como Philips AquaClean o De'Longhi DLSC002) cuando el agua de red tiene una dureza media de entre 120 y 220 ppm.",
+        "Si vives en una zona de agua muy blanda o utilizas agua mineral embotellada de mineralización muy débil (entre 40 y 90 ppm en residuo seco), basta con filtrar el agua del grifo con carbón activo para quitar el cloro o elegir botellas con bajo contenido en bicarbonatos. En cambio, en zonas costeras con agua muy dura (más de 300 ppm), la solución más rentable a largo plazo es combinar ósmosis inversa con una etapa remineralizadora o sobres minerales específicos para café."
+      ],
+      "bullets": [
+        "Agua de red blanda (< 100 ppm): filtro de carbón activo en grifo o jarra para eliminar cloro sin desmineralizar de más.",
+        "Agua de red media (100–220 ppm): jarra BWT Magnesium o cartucho interno de la cafetera.",
+        "Agua de red muy dura (> 250 ppm): ósmosis inversa con cartucho remineralizador o mezcla controlada 70/30."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-proteccion-de-la-cafetera",
+      "heading": "Cómo proteger tu cafetera espresso o superautomática del sarro",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un filtro de agua adecuado, el mantenimiento preventivo es obligatorio. Los filtros de resina reducen la precipitación de carbonato cálcico, pero no eliminan el 100 % de los minerales ni evitan que el agua estancada en el depósito genere biopelícula tras varios días sin uso.",
+        "Para evitar averías en bombas de vibración y calderas de latón o aluminio, vacía y limpia el depósito cada semana, sustituye el cartucho filtrante antes de que alcance su límite de litros y ejecuta los ciclos de descalcificación cuando lo indique el equipo, retirando siempre el filtro antes de añadir el producto descalcificador ácido."
+      ],
+      "bullets": [
+        "Nunca uses vinagre en cafeteras espresso modernas: corroe juntas de silicona y deja olor residual.",
+        "Utiliza descalcificadores líquidos formulados con ácido láctico o cítrico según el fabricante.",
+        "Mide el TDS del agua filtrada cada 3 semanas para detectar el agotamiento real de la resina."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el tratamiento de agua adecuado para tu cafetera",
+    "paragraphs": [
+      "Antes de comprar cualquier filtro, consulta el informe anual de calidad del agua de tu municipio o mide el agua del grifo con un medidor TDS y un test de gotas para dureza de carbonatos (KH). Ese diagnóstico de dos minutos evita gastar dinero en cartuchos que no se adaptan a tu química local.",
+      "Si preparas dos o tres tazas al día en cafetera italiana, V60 o superautomática y tu agua tiene una dureza media, una jarra con intercambio de magnesio resuelve tanto el sabor como la protección antical con un coste mínimo por litro. Para cafeteras espresso de doble caldera o uso intensivo, conviene priorizar sistemas bajo fregadero con cabezal bypass ajustable o remineralización controlada tras ósmosis."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar agua destilada o de ósmosis pura para hacer café?",
+      "answer": "No es recomendable. El agua sin minerales (0–10 ppm) extrae de forma deficiente los azúcares y aceites del café, dando una taza aguada y agria. Además, muchas cafeteras modernas usan la conductividad eléctrica del agua para detectar el nivel del depósito y pueden marcar depósito vacío por error."
+    },
+    {
+      "question": "¿Qué agua embotellada sirve para café de especialidad?",
+      "answer": "Busca en la etiqueta el parámetro 'Residuo seco a 180 °C' y comprueba que esté entre 50 y 150 mg/L, con bicarbonatos (HCO3-) por debajo de 60 mg/L y sodio bajo. Las aguas de mineralización muy débil suelen ofrecer extracciones limpias y equilibradas sin riesgo de cal."
+    },
+    {
+      "question": "¿Por qué el magnesio mejora el sabor del café frente al calcio?",
+      "answer": "El ion magnesio es más pequeño y tiene mayor densidad de carga que el calcio, lo que le permite unirse con más facilidad a las moléculas aromáticas responsables de las notas frutales, florales y dulces del café, además de no formar incrustaciones calcáreas duras en la caldera."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar el filtro del depósito de la cafetera?",
+      "answer": "La mayoría de los fabricantes fijan el límite entre 50 y 100 litros o cada 2 meses como máximo, incluso si no has alcanzado ese volumen. Superar ese plazo favorece la proliferación bacteriana en el carbón activo y deja de proteger frente a la cal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-cafeteras-superautomaticas-espresso",
+    "philips-saeco-aquaclean-ca6903-analisis",
+    "como-activar-philips-aquaclean-sin-error-8-filtros",
+    "como-instalar-cebar-filtro-delonghi-dlsc002-sin-aire"
+  ]
+}

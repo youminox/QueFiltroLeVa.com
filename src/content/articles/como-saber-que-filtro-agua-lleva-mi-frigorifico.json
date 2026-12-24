@@ -1,0 +1,238 @@
+{
+  "id": 25,
+  "slug": "como-saber-que-filtro-agua-lleva-mi-frigorifico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-refrigerador",
+  "title": "Cómo Saber Qué Filtro de Agua Lleva tu Frigorífico (Paso a Paso)",
+  "metaDescription": "Guía definitiva para localizar la etiqueta del modelo, identificar boquillas OEM y confirmar si tu nevera usa filtro interno o externo.",
+  "primaryKeyword": "como saber que filtro de agua lleva mi frigorifico",
+  "secondaryKeywords": [
+    "como saber que filtro de agua lleva mi frigorifico guia",
+    "filtros refrigerador mantenimiento",
+    "Samsung DA29-00020B solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: como saber que filtro de agua lleva mi frigorifico.",
+  "amazonBrandsModels": [
+    "Samsung DA29-00020B",
+    "LG LT1000P",
+    "Bosch UltraClarity Pro"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "OEM / E-Nr / Model No.",
+    "compatibleSystems": "Frigoríficos Samsung, LG, Bosch, Whirlpool, Haier y Beko",
+    "micronRating": "0.5 µm (bloque de carbón típico NSF 42/53)",
+    "certifications": "NSF/ANSI 42, 53 y 401 según modelo",
+    "serviceLife": "6 meses o 750–1,135 litros"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1677,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber exactamente qué filtro de agua lleva tu frigorífico o refrigeradora, localiza la placa de características en el interior de la pared izquierda o detrás del cajón de verduras y anota el código completo del modelo (por ejemplo, RF28 o KAG90). Después, confirma si usa cartucho interno (en el techo, esquina o rejilla inferior) o un filtro externo en línea conectado al tubo trasero de 1/4 de pulgada, y verifica siempre la forma de las pestañas de la boquilla.",
+  "comparisonTable": {
+    "caption": "Guía rápida de identificación de filtros OEM más habituales en frigoríficos",
+    "headers": [
+      "Marca",
+      "Código OEM frecuente",
+      "Ubicación habitual en la nevera",
+      "Tipo de encastre / boquilla",
+      "Equivalencia o apodo comercial"
+    ],
+    "rows": [
+      [
+        "Samsung",
+        "DA29-00020B / HAF-CIN",
+        "Interno, entre cajones o esquina derecha",
+        "Cilíndrico corto con 2 pestañas de bloqueo",
+        "Aqua-Pure Plus (HAF-CIN/EXP)"
+      ],
+      [
+        "Samsung",
+        "DA97-17376B / HAF-QIN",
+        "Interno, parte inferior entre cajones",
+        "Compacto ovalado con 3 orejetas",
+        "Serie Family Hub y French Door recientes"
+      ],
+      [
+        "LG",
+        "ADQ74793501 / LT1000P",
+        "Interno, esquina superior izquierda",
+        "Cilíndrico delgado con 2 ranuras laterales",
+        "LT1000P / LT1000PC / MDJ64844601"
+      ],
+      [
+        "Bosch / Siemens",
+        "11032531 / BORPLFTR50",
+        "Interno, zona inferior o lateral",
+        "Cabeza con bayoneta y junta tórica doble",
+        "UltraClarity Pro (BSH)"
+      ],
+      [
+        "Varias marcas (externo)",
+        "DA29-10105J / WSF-100",
+        "Externo, detrás de la nevera en el tubo",
+        "Conexión rápida Push-Fit 1/4 pulgada",
+        "Filtro universal en línea para manguera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung DA29-00020B Original (HAF-CIN/EXP)",
+      "badge": "Referencia Samsung Más Vendida",
+      "bestFor": "Frigoríficos americanos Samsung Side-by-Side y French Door fabricados entre 2010 y 2020.",
+      "technology": "Bloque de carbón activado de alta densidad (0.5 micras)",
+      "certifications": "NSF/ANSI 42, 53 y 401",
+      "capacityOrLife": "1,135 litros (300 galones) o 6 meses",
+      "priceRange": "32–45 €/$",
+      "keySpecs": [
+        "Longitud aproximada de 22.5 cm y cuerpo blanco con etiqueta azul",
+        "Boquilla con doble pestaña lateral y doble junta tórica negra",
+        "Válvula de cierre automático integrada al desenroscar",
+        "Reduce cloro, olor, quistes, plomo, mercurio y trazas farmacéuticas"
+      ],
+      "pros": [
+        "Encaje hermético sin riesgo de fugas ni goteos en el cabezal",
+        "Caudal estable de 1.9 litros por minuto sin caída de presión",
+        "Amplia disponibilidad tanto en versión original como en packs múltiples"
+      ],
+      "cons": [
+        "No es compatible con modelos Samsung más modernos que usan HAF-QIN (DA97-17376B)",
+        "Precio unitario elevado si se compra suelto frente a packs de 2 o 3"
+      ],
+      "analysis": "El Samsung DA29-00020B es el ejemplo perfecto de por qué nunca hay que comprar un cartucho solo por la marca de la nevera. Aunque comparte estética blanca con el antiguo DA29-00003G y con el moderno DA97-17376B, la geometría de sus orejetas de bloqueo y la profundidad de la boquilla cambian por completo. Si tu frigorífico lleva este modelo, verás impreso 'HAF-CIN' en el cartucho viejo o en la tapa del compartimento interior. Instalar el original garantiza que el vástago interno abra correctamente la válvula del cabezal sin forzar las juntas.",
+      "queryES": "Samsung DA29-00020B filtro agua original",
+      "queryUS": "Samsung DA29-00020B HAF-CIN water filter"
+    },
+    {
+      "name": "LG LT1000P (ADQ74793501) Original",
+      "badge": "Estándar LG InstaView",
+      "bestFor": "Refrigeradores LG InstaView, Door-in-Door y French Door recientes con dispensador.",
+      "technology": "Carbón activado en bloque de cáscara de coco",
+      "certifications": "NSF/ANSI 42, 53 y 401",
+      "capacityOrLife": "757 litros (200 galones) o 6 meses",
+      "priceRange": "35–48 €/$",
+      "keySpecs": [
+        "Formato largo y estrecho (aprox. 17.8 cm × 4.5 cm)",
+        "Código técnico ADQ74793501 / MDJ64844601",
+        "Diseñado para encastre en la parte superior de la puerta o techo interior",
+        "Filtración certificada contra cloro, plomo, benceno y pesticidas"
+      ],
+      "pros": [
+        "Tamaño muy compacto que ocupa poco espacio útil en la balda superior",
+        "Sustitución limpia con giro de un cuarto de vuelta",
+        "Excelente retención de sabor metálico y cloraminas"
+      ],
+      "cons": [
+        "Se confunde a menudo con el LG LT700P (que es más corto y grueso) o el LT800P",
+        "Capacidad nominal menor (757 L) que otros cartuchos de mayor volumen"
+      ],
+      "analysis": "En los frigoríficos LG, el error más habitual al buscar recambio es confundir las series LT500P, LT700P, LT800P y LT1000P. El LG LT1000P (ADQ74793501) es notablemente más delgado que el LT700P y se aloja habitualmente tras una tapa abatible en la esquina superior izquierda del compartimento refrigerador o dentro de la puerta izquierda en modelos Door-in-Door. Comprobar el número de referencia exacto en la etiqueta lateral del cartucho viejo evita devoluciones innecesarias y asegura el sellado perfecto.",
+      "queryES": "LG LT1000P ADQ74793501 filtro original",
+      "queryUS": "LG LT1000P ADQ74793501 water filter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paso-1-etiqueta-modelo-frigorifico",
+      "heading": "Paso 1: Localiza la etiqueta técnica del frigorífico (no el nombre comercial)",
+      "level": 2,
+      "paragraphs": [
+        "Decir 'tengo una nevera americana Samsung negra' o 'un combi LG de doble puerta' no sirve para acertar con el filtro. Los fabricantes cambian el tipo de cartucho de un año de fabricación a otro dentro de la misma gama estética. Lo primero que necesitas es la referencia exacta de la placa de características.",
+        "Abre la puerta del compartimento refrigerador y busca una pegatina blanca o plateada en la pared interior izquierda (a media altura), en el techo interior o detrás del cajón inferior de frutas y verduras. En Bosch, Siemens o Balay suele figurar como 'E-Nr'; en Samsung y LG aparece como 'Model Code' o 'Model No.'."
+      ],
+      "bullets": [
+        "Haz una foto nítida de la etiqueta con el móvil para leer bien las letras finales (ej. /EF, /EU, .ASTCNA0).",
+        "Evita confundir el número de serie (S/N) con el código de modelo.",
+        "Con ese código exacto puedes consultar el manual PDF oficial o la ficha de compatibilidad."
+      ],
+      "callout": {
+        "label": "Truco de Verificación",
+        "text": "Si tu nevera es de segunda mano y la etiqueta interior está borrada, revisa la parte trasera inferior cerca del compresor o el lateral exterior derecho: muchos fabricantes duplican allí la pegatina."
+      }
+    },
+    {
+      "id": "paso-2-filtro-interno-vs-externo",
+      "heading": "Paso 2: Comprueba si tu equipo usa filtro interno o externo en línea",
+      "level": 2,
+      "paragraphs": [
+        "Existen dos arquitecturas principales de filtración en neveras con dispensador de agua y fabricador de hielo. Los modelos más modernos integran un cartucho interno en el techo, en la esquina superior izquierda, entre los dos cajones de verduras o en la rejilla inferior del zócalo. Si ves una tapa plástica con el icono de un candado o una gota de agua, tu filtro es interno.",
+        "Por el contrario, muchos frigoríficos europeos (especialmente modelos antiguos de Samsung, LG, Daewoo, Beko o Haier) no llevan alojamiento interior: utilizan un filtro externo cilíndrico conectado directamente al tubo blanco de polietileno de 1/4 de pulgada (6.35 mm) que va desde la llave de paso de la pared hasta la parte trasera de la nevera."
+      ],
+      "bullets": [
+        "Filtro interno: requiere respetar exactamente el código OEM y la forma de la boquilla.",
+        "Filtro externo en línea: casi siempre es universal (ej. Samsung DA29-10105J o WSF-100) con racores rápidos Push-Fit de 1/4\".",
+        "Algunos hogares conectan la nevera directamente a un equipo de ósmosis inversa bajo tarja; en ese caso puedes prescindir del filtro externo o usar un tapón bypass."
+      ],
+      "callout": null
+    },
+    {
+      "id": "paso-3-extraer-y-comparar-boquilla",
+      "heading": "Paso 3: Extrae el cartucho actual y revisa la boquilla y las juntas",
+      "level": 2,
+      "paragraphs": [
+        "Si ya hay un filtro instalado dentro de tu nevera, la vía más rápida y segura es extraerlo (girando un cuarto de vuelta hacia la izquierda o pulsando el botón de expulsión según el modelo) y leer el código impreso en la etiqueta del propio cilindro. No te preocupes por el agua: la mayoría de cabezales actuales incorporan una válvula automática que corta el paso al retirar el cartucho.",
+        "Antes de pedir un compatible en Amazon, compara visualmente la punta del cartucho viejo con las fotos del producto nuevo. Fíjate en tres detalles críticos: el número de juntas tóricas de goma (una, dos o tres), la posición de las pestañas o muescas de bloqueo y si la punta es hueca o maciza."
+      ],
+      "bullets": [
+        "Un milímetro de diferencia en las pestañas impide que el filtro gire hasta el tope.",
+        "Si el cartucho compatible entra demasiado duro, no lo fuerces: podrías partir el cabezal plástico interno del frigorífico.",
+        "Guarda siempre la referencia del filtro antiguo en las notas del teléfono para futuras compras."
+      ],
+      "callout": {
+        "label": "Advertencia Importante",
+        "text": "Si al retirar el filtro antiguo ves un tapón plástico corto sin carbón dentro, tu nevera tiene colocado un 'bypass plug'. Puedes seguir usándolo si ya filtras el agua antes, o sustituirlo por el cartucho OEM correspondiente."
+      }
+    },
+    {
+      "id": "cuando-usar-original-vs-compatible",
+      "heading": "Original OEM frente a compatible certificado: cómo acertar en la compra",
+      "level": 2,
+      "paragraphs": [
+        "Una vez identificado el código exacto (por ejemplo, DA29-00020B, LT1000P o UltraClarity Pro), puedes optar por el recambio original de la marca o por un compatible de fabricantes reconocidos como Waterdrop, FilterLogic o AquaCrest. La regla de oro es exigir siempre certificación independiente NSF/ANSI 42 (cloro y sabor) y, si buscas reducir plomo o quistes, NSF/ANSI 53.",
+        "Desconfía de packs de 4 o 6 filtros sin marca a precios irrisorios: suelen emplear carbón granular suelto de baja densidad en lugar de bloque de carbón prensado, dejan pasar finos negros al vaso y sus juntas tóricas rígidas pueden provocar pequeñas fugas tras unos meses de presión continua."
+      ],
+      "bullets": [
+        "Verifica que el anuncio muestre el número de certificado NSF verificable en la web oficial de NSF International.",
+        "En frigoríficos en garantía, el fabricante suele recomendar el cartucho OEM para cubrir incidencias en el cabezal.",
+        "Cambia cualquier cartucho cada 6 meses aunque no hayas agotado los litros: el carbón húmedo acumula biofilm bacteriano."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido antes de pedir tu recambio en Amazon",
+    "paragraphs": [
+      "Anota primero el código completo de tu frigorífico y comprueba si el cartucho va dentro de la nevera o colgado detrás en la manguera de agua. Si es interno, extrae el viejo, fotografía su etiqueta y verifica la forma exacta de la boquilla antes de pulsar comprar.",
+      "Una vez confirmado el código OEM, prioriza cartuchos originales o compatibles con certificación NSF/ANSI 42 y 53, purga 10 litros de agua tras instalarlo para expulsar el aire y recuerda reiniciar el indicador luminoso del panel."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué pasa si mi frigorífico no trae filtro instalado sino una pieza de plástico vacía?",
+      "answer": "Esa pieza es el tapón bypass de fábrica. Permite que el agua y el hielo funcionen sin filtración, algo útil si ya alimentas la nevera desde un sistema de ósmosis inversa bajo fregadero. Si quieres filtrar en la propia nevera, solo tienes que retirar el bypass y roscar el cartucho OEM."
+    },
+    {
+      "question": "¿Puedo quitar el filtro viejo sin cerrar la llave de paso de la pared?",
+      "answer": "En la gran mayoría de frigoríficos modernos con filtro interno sí, porque el cabezal integra una válvula de retención que corta el flujo al desenroscar. Aun así, ten un paño a mano por si gotean unas gotas residuales. Si el filtro es externo en el tubo trasero, sí debes cerrar antes la llave de paso."
+    },
+    {
+      "question": "¿Cómo sé si un filtro externo universal vale para mi nevera?",
+      "answer": "Casi todas las mangueras traseras de frigoríficos americanos usan tubo de 1/4 de pulgada (6.35 mm). Si tu filtro externo lleva conectores rápidos Push-Fit de 1/4\" (o roscas de 1/4\" adaptadas), es universalmente compatible independientemente de la marca de la nevera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-frigorificos-refrigeradores",
+    "samsung-da29-00020b-haf-cin-analisis-compatibles",
+    "lg-lt1000p-adq74793501-analisis-compatibles",
+    "bosch-ultraclarity-pro-borplftr50-11032531-analisis"
+  ]
+}

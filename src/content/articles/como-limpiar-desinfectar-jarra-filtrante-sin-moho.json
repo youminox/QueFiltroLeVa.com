@@ -1,0 +1,203 @@
+{
+  "id": 63,
+  "slug": "como-limpiar-desinfectar-jarra-filtrante-sin-moho",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "jarras-dispensadores",
+  "title": "Cómo Limpiar y Desinfectar tu Jarra Filtrante para Evitar Algas y Moho",
+  "metaDescription": "Por qué aparece verdín si le da la luz solar, cómo lavar el depósito con vinagre o ácido cítrico sin dañar el LED y dónde guardarla.",
+  "primaryKeyword": "como limpiar y desinfectar jarra filtrante agua sin moho",
+  "secondaryKeywords": [
+    "como limpiar y desinfectar jarra filtrante agua sin moho guia",
+    "jarras dispensadores mantenimiento",
+    "Brita Glass 2.5L solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: como limpiar y desinfectar jarra filtrante agua sin moho.",
+  "amazonBrandsModels": [
+    "Brita Glass 2.5L",
+    "Brita Marella"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Protocolo Higiene Jarras / Depósitos",
+    "compatibleSystems": "Brita Marella, Brita Glass, Waterdrop, ZeroWater, Amazon Basics",
+    "micronRating": "Desinfección superficial sin cloro libre",
+    "certifications": "Seguro para plásticos SAN/AS sin BPA y vidrio borosilicato",
+    "serviceLife": "Limpieza recomendada cada 15–30 días"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1452,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las algas verdes y el moho aparecen en una jarra filtrante porque el carbón activado elimina el cloro desinfectante del agua del grifo; si luego recibe luz solar o calor ambiental, las esporas proliferan rápidamente. Para desinfectarla sin dañar el plástico ni el indicador LED, desmonta la tapa electrónica, lava el cuerpo con agua tibia y jabón neutro, y desinfecta con una solución de ácido cítrico o vinagre blanco diluido durante 20 minutos antes de guardarla en el frigorífico.",
+  "comparisonTable": {
+    "caption": "Agentes de limpieza seguros frente a productos que dañan tu jarra filtrante",
+    "headers": [
+      "Agente limpiador",
+      "Uso recomendado",
+      "Efecto sobre cal y biofilm",
+      "Precaución clave"
+    ],
+    "rows": [
+      [
+        "Jabón lavavajillas neutro",
+        "Limpieza semanal de rutina",
+        "Elimina grasa y biofilm inicial",
+        "Usar esponja suave para no rayar el plástico SAN"
+      ],
+      [
+        "Ácido cítrico (1 cda / 1 L agua)",
+        "Desincrustación y desinfección mensual",
+        "Disuelve cal blanca y frena esporas sin olor",
+        "Retirar el filtro y la tapa LED antes de sumergir"
+      ],
+      [
+        "Vinagre blanco diluido (1:4)",
+        "Alternativa casera contra cal y moho",
+        "Elimina sarro y neutraliza olores",
+        "Aclarar 3 veces con agua limpia para quitar el gusto ácido"
+      ],
+      [
+        "Lejía / Cloro puro",
+        "Solo emergencias con moho negro severo (1 gota/L)",
+        "Desinfección total de esporas",
+        "Nunca usar con el filtro puesto ni en tapas electrónicas"
+      ],
+      [
+        "Estropajo abrasivo / Alcohol",
+        "Prohibido en jarras plásticas",
+        "Raya el polímero",
+        "Crea microfisuras donde se incrusta el futuro moho"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Brita Glass 2.5L",
+      "badge": "Más Higiénica (Vidrio Borosilicato)",
+      "bestFor": "Usuarios cansados de plásticos opacos o rayados que buscan máxima higiene y limpieza en lavavajillas.",
+      "technology": "Jarra de vidrio de borosilicato ligero + cartucho MAXTRA PRO Pure Performance",
+      "certifications": "Vidrio reciclado al 60%, plástico bio-basado sin BPA",
+      "capacityOrLife": "2.5 L totales (1.5 L agua filtrada) | Filtro: 150 L o 4 semanas",
+      "priceRange": "45–60 €",
+      "keySpecs": [
+        "Cuerpo 100 % vidrio borosilicato no poroso que no absorbe olores ni sabores",
+        "Apta para lavavajillas hasta 50 °C (retirando el indicador Smart Light LED)",
+        "Base de silicona desmontable para evitar golpes en la encimera",
+        "Compatible con todos los cartuchos Brita MAXTRA+ y MAXTRA PRO"
+      ],
+      "pros": [
+        "El vidrio no se raya con el tiempo, impidiendo que el biofilm se adhiera en microgrietas",
+        "Resiste limpiezas profundas con ácido cítrico o agua caliente sin opacarse",
+        "Transparencia total para detectar al instante cualquier resto de cal o suciedad"
+      ],
+      "cons": [
+        "Más pesada que una jarra de plástico cuando está llena (casi 3 kg)",
+        "Menor capacidad útil (1.5 L filtrados) frente a modelos XL de nevera"
+      ],
+      "analysis": "La Brita Glass 2.5L ataca el problema del moho desde el material del recipiente. Mientras las jarras de plástico SAN o acrílico acumulan microarañazos invisibles tras meses de lavado —que actúan como refugio para bacterias y algas—, el vidrio de borosilicato mantiene una superficie completamente lisa y no porosa. Puedes lavarla en el lavavajillas con regularidad (quitando únicamente la pieza LED de la tapa) y desinfectar el embudo de plástico bio-basado con ácido cítrico. Es la opción más duradera si priorizas la higiene a largo plazo.",
+      "queryES": "Brita Glass 2.5L jarra cristal",
+      "queryUS": "Brita Glass water filter pitcher"
+    },
+    {
+      "name": "Brita Marella",
+      "badge": "Clásica Fácil de Desmontar",
+      "bestFor": "Quienes buscan una jarra ligera para la puerta de la nevera con tapa abatible fácil de limpiar.",
+      "technology": "Plástico SAN libre de BPA + tecnología MAXTRA PRO",
+      "certifications": "TÜV SÜD calidad alimentaria, libre de BPA",
+      "capacityOrLife": "2.4 L totales (1.4 L agua filtrada) | Modelo XL: 3.5 L (2.0 L filtrados)",
+      "priceRange": "22–34 €",
+      "keySpecs": [
+        "Diseño estilizado que encaja en la mayoría de puertas de frigorífico",
+        "Embudo interior extraíble para acceso completo a todas las esquinas",
+        "Indicador electrónico Brita Memo en la tapa superior",
+        "Compatible con lavavajillas (excepto la tapa con pantalla digital)"
+      ],
+      "pros": [
+        "Muy ligera y ergonómica para servir con una sola mano",
+        "Desmontaje completo en tres piezas (cuerpo, embudo y tapa) en segundos",
+        "Amplia disponibilidad de recambios originales y compatibles certificados"
+      ],
+      "cons": [
+        "La tapa con pantalla Memo no es hermética al agua: jamás debe sumergirse",
+        "El plástico puede enturbiarse si se lava con estropajos duros o vinagre muy concentrado"
+      ],
+      "analysis": "La Brita Marella sigue siendo la referencia más extendida por su simplicidad mecánica. Para evitar la aparición de verdín o moho negro en este modelo, la clave está en la rutina: su embudo interior se separa con un gesto limpio, permitiendo cepillar con suavidad la junta donde encaja el cartucho (el punto donde suele acumularse humedad estancada). Si la guardas siempre dentro de la nevera —lejos de la luz solar de la encimera— y limpias el cuerpo con jabón neutro cada vez que cambias el filtro mensual, se mantiene impecable durante años.",
+      "queryES": "Brita Marella jarra filtrante",
+      "queryUS": "Brita Marella water filter pitcher"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-salen-algas-verdes-y-moho",
+      "heading": "Por qué aparecen algas verdes y moho en el agua filtrada",
+      "level": 2,
+      "paragraphs": [
+        "El agua potable municipal llega a tu grifo o llave con una pequeña concentración de cloro libre residual (habitualmente entre 0.2 y 1.0 mg/L) precisamente para impedir que crezcan microorganismos en las tuberías. Cuando pasas esa agua por una jarra filtrante, el bloque o granulado de carbón activado adsorbe casi el 100 % del cloro para mejorar el sabor y el olor.",
+        "Al quedar desprovista de desinfectante, el agua filtrada es biológicamente vulnerable. Si dejas la jarra sobre la encimera cerca de una ventana, la combinación de luz solar (radiación fotosintética), temperatura ambiente superior a 20 °C y humedad constante en el embudo desencadena el crecimiento de algas microscópicas verdes (verdín) o moho negro en las juntas de silicona."
+      ],
+      "bullets": [
+        "Sin cloro residual, el agua filtrada debe tratarse como un alimento perecedero que requiere refrigeración.",
+        "El embudo superior y el anillo de asiento del filtro son los puntos críticos donde queda agua templada estancada.",
+        "Las esporas del moho viajan por el aire de la cocina y se depositan cada vez que abres la tapa para rellenar."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Una jarra filtrante nunca debe vivir al sol junto al fregadero. Guardarla en el frigorífico por debajo de 6 °C y renovar el agua cada 24–48 horas bloquea prácticamente al 100 % la aparición de algas."
+      }
+    },
+    {
+      "id": "protocolo-paso-a-paso-limpieza-desinfeccion",
+      "heading": "Protocolo paso a paso para desinfectar sin estropear el LED",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios cometen el error de meter la jarra entera al lavavajillas o sumergir la tapa en agua con vinagre, inutilizando el contador electrónico (Brita Memo, Smart Light o pantallas digitales de Waterdrop). Sigue este protocolo cada 30 días coincidiendo con el cambio de cartucho, o de inmediato si notas manchas verdosas o viscosidad al tacto."
+      ],
+      "bullets": [
+        "1. Desmontaje seguro: retira el filtro agotado y separa la tapa superior. Si el indicador LED es extraíble (como en Brita Glass o Waterdrop), sácalo antes de mojar la tapa; si es fijo, limpia la tapa solo con un paño húmedo.",
+        "2. Lavado mecánico: lava el cuerpo de la jarra y el embudo interior con agua tibia (máximo 50 °C) y unas gotas de jabón lavavajillas neutro usando una esponja blanda o cepillo de silicona para botellas.",
+        "3. Baño desincrustante y antimoho: llena la jarra con agua tibia y disuelve 1 cucharada sopera de ácido cítrico alimentario (o 1 parte de vinagre blanco por 4 de agua). Deja actuar 20 minutos para disolver la cal y despegar el biofilm.",
+        "4. Aclarado y secado: enjuaga tres veces con agua limpia del grifo y deja secar al aire boca abajo sobre un paño limpio antes de insertar el nuevo cartucho previamente purgado."
+      ]
+    },
+    {
+      "id": "donde-guardar-jarra-y-que-hacer-si-ya-tiene-moho",
+      "heading": "Dónde guardarla y qué hacer si el moho ya tocó el filtro",
+      "level": 2,
+      "paragraphs": [
+        "Si ya ves puntos negros en la tapa o un velo verde en el fondo del depósito, el cartucho filtrante actual debe desecharse de inmediato. Las resinas de intercambio iónico y el carbón activado del interior son porosos y no se pueden desinfectar ni hervir sin destruir su capacidad filtrante; seguir usándolo solo sembrará esporas nuevas en el agua limpia.",
+        "Tras desinfectar el cuerpo y el embudo con ácido cítrico (o una solución muy diluida de lejía alimentaria de 1 gota por litro en casos extremos de moho negro, aclarando exhaustivamente después), traslada la jarra al interior de la nevera. Si prefieres beber agua a temperatura ambiente, llena un vaso o una botella de cristal limpia y déjala fuera, manteniendo siempre la jarra filtrante en frío y a oscuras."
+      ],
+      "bullets": [
+        "Renueva el agua filtrada como máximo cada 48 horas; si te vas de viaje, vacía la jarra y guarda el filtro húmedo en una bolsa sellada dentro del frigorífico (hasta 1 semana) o deséchalo si pasas más tiempo fuera.",
+        "Evita colocar la jarra junto a electrodomésticos que emiten calor como la cafetera, el horno o el microondas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo lavar mi jarra filtrante en el lavavajillas?",
+      "answer": "Sí, el cuerpo principal y el embudo de la mayoría de jarras modernas (como Brita Glass o Brita Marella) soportan el lavavajillas en programa suave (máximo 50 °C). Sin embargo, debes retirar siempre la tapa o el módulo electrónico LED antes de meterla para no cortocircuitar la pila."
+    },
+    {
+      "question": "¿Es mejor usar vinagre blanco o ácido cítrico para limpiar la jarra?",
+      "answer": "El ácido cítrico en polvo de grado alimentario es superior porque tiene la misma eficacia desincrustante frente a la cal y el biofilm, pero no deja ningún olor ni sabor residual en las juntas de silicona o en el plástico."
+    },
+    {
+      "question": "¿Puedo hervir el cartucho de la jarra para matar el moho?",
+      "answer": "No. Hervir un cartucho filtrante de jarra derrite las soldaduras plásticas internas, daña la resina de intercambio iónico y puede liberar las impurezas retenidas. Si el filtro ha estado en contacto con moho o algas, debes sustituirlo por uno nuevo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-jarras-filtrantes-agua-calidad-precio",
+    "mejores-dispensadores-agua-filtrada-nevera-oficina",
+    "mejores-jarras-filtrantes-cristal-vidrio-borosilicato",
+    "brita-marella-marella-xl-analisis"
+  ]
+}

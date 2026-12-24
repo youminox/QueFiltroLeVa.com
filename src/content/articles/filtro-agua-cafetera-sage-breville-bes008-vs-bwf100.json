@@ -1,0 +1,202 @@
+{
+  "id": 139,
+  "slug": "filtro-agua-cafetera-sage-breville-bes008-vs-bwf100",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-cafeteras-electrodomesticos",
+  "title": "Sage / Breville Barista Express: ¿Lleva ClaroSwiss BES008 o BWF100?",
+  "metaDescription": "Según el código de fecha (PDC) de tu Barista Express el soporte del depósito cambia: aprende a identificarlo en 30 segundos.",
+  "primaryKeyword": "diferencia filtro sage breville claroswiss bes008 vs bwf100",
+  "secondaryKeywords": [
+    "diferencia filtro sage breville claroswiss bes008 vs bwf100 guia",
+    "filtros cafeteras electrodomesticos mantenimiento",
+    "Sage ClaroSwiss BES008 solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: diferencia filtro sage breville claroswiss bes008 vs bwf100.",
+  "amazonBrandsModels": [
+    "Sage ClaroSwiss BES008",
+    "Waterdrop WD-C12"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "BES008 (ClaroSwiss) vs. BWF100 (Clásico)",
+    "compatibleSystems": "Sage / Breville Barista Express (BES870/BES875), Barista Pro, Dual Boiler y Bambino Plus",
+    "micronRating": "Resina de intercambio iónico + carbón activo granular",
+    "certifications": "Materiales alimentarios libres de BPA (compatibles OEM)",
+    "serviceLife": "3 meses o 40 litros por cartucho"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1419,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Sage / Breville Barista Express (BES870 / BES875) utiliza el filtro BWF100 en unidades antiguas con código de fecha (PDC) igual o inferior a 1750, y el filtro ClaroSwiss BES008 en máquinas fabricadas a partir del PDC 1751 (finales de 2017 en adelante). Ambos son físicamente incompatibles entre sí porque cambia el encastre del soporte plástico en el fondo del depósito de agua.",
+  "comparisonTable": {
+    "caption": "Cómo distinguir Sage / Breville ClaroSwiss BES008 vs. BWF100 en 30 segundos",
+    "headers": [
+      "Característica",
+      "ClaroSwiss BES008 (BES008WHT0NEU1)",
+      "Clásico BWF100"
+    ],
+    "rows": [
+      [
+        "Código de fecha (PDC) de la cafetera",
+        "1751 o superior (finales de 2017 en adelante)",
+        "1750 o inferior (modelos 2013–2017)"
+      ],
+      [
+        "Forma del cartucho",
+        "Cilíndrico estrecho con anillo de fecha numérico arriba",
+        "Plano/ovalado más ancho de carbón con soporte vertical"
+      ],
+      [
+        "Tipo de encastre en depósito",
+        "Base con muescas laterales que encaja a presión en soporte ClaroSwiss",
+        "Soporte de cesta que sujeta el filtro plano en el fondo"
+      ],
+      [
+        "Modelos habituales",
+        "Barista Express recientes, Barista Pro, Barista Touch, Oracle Touch",
+        "Barista Express antiguas (BES870XL), Dual Boiler BES900/920 antiguos"
+      ],
+      [
+        "Vida útil recomendada",
+        "3 meses",
+        "2 a 3 meses"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sage ClaroSwiss BES008 Filtro de Agua Original (Pack)",
+      "badge": "Original Modelos Recientes (PDC >= 1751)",
+      "bestFor": "Propietarios de cafeteras Sage o Breville Barista Express, Pro o Touch fabricadas desde finales de 2017",
+      "technology": "Resina de intercambio iónico + carbón activado de alta pureza",
+      "certifications": "Recambio oficial Sage / Breville Appliances",
+      "capacityOrLife": "3 meses por cartucho",
+      "priceRange": "18–26 €/$ (unidad o pack)",
+      "keySpecs": [
+        "Referencia oficial BES008WHT0NEU1 / BES008",
+        "Incluye dial giratorio superior con los meses del año para recordar el cambio",
+        "Reduce la dureza cálcica para proteger el thermoblock / caldera sin quitar minerales del espresso"
+      ],
+      "pros": [
+        "Encaje exacto en el soporte ClaroSwiss de las Barista Express modernas",
+        "Previene eficazmente la acumulación de cal en la bomba y válvula solenoide",
+        "Mejora la crema y el sabor del café al eliminar el cloro de red"
+      ],
+      "cons": [
+        "Precio por unidad elevado frente a compatibles de marca blanca",
+        "No encaja en cafeteras antiguas con soporte BWF100"
+      ],
+      "analysis": "Si compraste tu Sage Barista Express (SES875) o Breville BES870 nueva en los últimos años, casi con total seguridad lleva el sistema ClaroSwiss BES008. A diferencia del antiguo BWF100 de carbón simple, el diseño ClaroSwiss optimiza el flujo a través de una resina descalcificadora pensada específicamente para proteger el thermoblock de aluminio/acero frente a incrustaciones de sarro. Antes de insertarlo, recuerda sumergirlo en agua fría durante 5 minutos en posición vertical hasta que salgan todas las burbujas de aire.",
+      "queryES": "Sage ClaroSwiss BES008 filtro agua",
+      "queryUS": "Breville ClaroSwiss BES008 water filter"
+    },
+    {
+      "name": "Waterdrop WD-C12 Filtro Compatible para Sage BES008",
+      "badge": "Mejor Compatible Calidad-Precio",
+      "bestFor": "Baristas caseros con cafeteras Sage/Breville PDC 1751+ que buscan ahorrar en recambios trimestrales",
+      "technology": "Resina de intercambio iónico + carbón activado de cáscara de coco",
+      "certifications": "Certificado NSF/ANSI 42 y materiales libres de BPA",
+      "capacityOrLife": "3 meses o 40 litros por filtro",
+      "priceRange": "20–28 €/$ (pack de 3 o 4 unidades)",
+      "keySpecs": [
+        "Compatible directo con BES008 (Barista Express SES875, Barista Pro SES878, Oracle SES980)",
+        "Incluye anillo indicador de mes en la parte superior",
+        "Sujeción firme sin fugas en el soporte del depósito"
+      ],
+      "pros": [
+        "Reduce a menos de la mitad el coste anual frente al recambio oficial Sage",
+        "No suelta partículas negras en el depósito tras un remojo correcto de 5 minutos",
+        "Misma eficacia frente al cloro y protección antical básica"
+      ],
+      "cons": [
+        "No es compatible con el soporte antiguo BWF100",
+        "Conviene purgar un par de segundos de agua caliente tras instalarlo"
+      ],
+      "analysis": "Cambiar el filtro cada 3 meses supone cuatro cartuchos al año. Con el recambio original BES008 esa factura ronda los 65–80 € anuales, mientras que el pack múltiple Waterdrop WD-C12 la recorta a menos de 30 € al año. En uso real sobre depósitos de 2 litros, el ajuste en la base ClaroSwiss es firme, el caudal hacia la bomba Ulka no sufre restricciones y la reducción de cloro y dureza mantiene el espresso equilibrado y libre de sabores químicos.",
+      "queryES": "Waterdrop WD-C12 filtro Sage BES008",
+      "queryUS": "Waterdrop replacement filter Breville BES008"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-leer-codigo-pdc-cafetera",
+      "heading": "Cómo localizar e interpretar el código PDC de tu Barista Express",
+      "level": 2,
+      "paragraphs": [
+        "Breville y Sage (su marca hermana en Europa) cambiaron el diseño interno del depósito de agua de la Barista Express a finales de 2017 sin cambiar el nombre comercial del modelo. Por eso, buscar simplemente 'filtro Barista Express' en Amazon lleva a confusión y devoluciones.",
+        "Para saber al 100 % qué filtro lleva tu máquina, mira la etiqueta de especificaciones debajo del equipo o en la parte trasera (junto al número de serie). Busca un código de 4 dígitos llamado PDC (Production Date Code) o simplemente un número de cuatro cifras cerca del código de barras. Los dos primeros dígitos indican el año y los dos últimos la semana de fabricación: por ejemplo, '1942' significa semana 42 de 2019."
+      ],
+      "bullets": [
+        "PDC 1751 o superior (por ejemplo 1805, 1942, 2210, 2401): necesitas el filtro cilíndrico ClaroSwiss BES008.",
+        "PDC 1750 o inferior (por ejemplo 1420, 1635, 1748): necesitas el filtro plano clásico BWF100.",
+        "Si compraste la cafetera de segunda mano sin etiqueta, saca el soporte blanco del depósito: si tiene una base redonda con dos pestañas y el filtro parece un cilindro estrecho, es BES008; si es una cesta rectangular abierta para una almohadilla gruesa, es BWF100."
+      ],
+      "callout": {
+        "label": "Truco Visual Rápido",
+        "text": "El BES008 tiene forma de tubo cilíndrico estrecho con un dial giratorio numérico (1-12) en la tapa superior. El BWF100 tiene forma rectangular/ovalada con bordes redondeados y parece una pastilla gruesa sin dial en el propio cartucho."
+      }
+    },
+    {
+      "id": "por-que-no-son-intercambiables",
+      "heading": "Por qué no puedes adaptar un BWF100 en un depósito BES008 (y viceversa)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos cartuchos cumplen la misma función —ablandar parcialmente el agua y eliminar el cloro antes de que entre en el thermoblock—, su geometría y el punto de succión del depósito son completamente distintos. El soporte del BWF100 sujeta el cartucho como una pinza vertical y el agua atraviesa la carcasa por ranuras laterales, mientras que el soporte ClaroSwiss BES008 encaja herméticamente por la base inferior directamente sobre la válvula de salida del tanque.",
+        "Si intentas forzar un filtro incorrecto o dejarlo suelto dentro del depósito, el agua tomará el camino de menor resistencia alrededor del filtro sin atravesar la resina ni el carbón, dejando tu cafetera totalmente desprotegida frente a la cal."
+      ]
+    },
+    {
+      "id": "preparacion-cebado-filtro-nuevo",
+      "heading": "Cómo cebar e instalar el filtro correctamente para no dañar la bomba",
+      "level": 2,
+      "paragraphs": [
+        "Un filtro nuevo sin cebar contiene bolsas de aire atrapadas entre las perlas de resina y el carbón. Si lo montas en seco y enciendes la cafetera, la bomba vibratoria aspirará aire, hará un ruido seco más agudo de lo normal y puede perder presión de extracción o dar error de flujo.",
+        "Antes de colocar cualquier BES008 o BWF100 nuevo: sumérgelo completamente en un bol con agua fría del grifo durante al menos 5 minutos. Agítalo suavemente bajo el agua para liberar todas las burbujas, ajusta el dial de fecha al mes actual (o +3 meses según tu preferencia), encájalo firmemente en su soporte hasta escuchar un 'clic' y coloca el depósito en la cafetera."
+      ],
+      "bullets": [
+        "Remoja el cartucho 5 minutos en agua fría antes de instalarlo.",
+        "Lava el depósito de agua con jabón suave y aclara bien cada vez que cambies el filtro.",
+        "Incluso usando filtro, ejecuta el ciclo de descalcificación cuando lo pida la máquina si vives en una zona de agua muy dura."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido antes de hacer clic en comprar",
+    "paragraphs": [
+      "Mira la etiqueta inferior de tu Sage o Breville Barista Express antes de añadir el filtro al carrito. Si la máquina fue fabricada desde 2018 en adelante (PDC >= 1751), ve directo a por el ClaroSwiss BES008 o su equivalente Waterdrop WD-C12.",
+      "Si tu cafetera es una Breville veterana anterior a finales de 2017 (PDC <= 1750), busca específicamente recambios BWF100. Y recuerda: si ya utilizas agua de ósmosis inversa remineralizada o agua embotellada de mineralización muy débil en el depósito, puedes prescindir del filtro o cambiarlo cada 4–5 meses."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un filtro ClaroSwiss BES008 en una Sage Barista Express antigua (PDC 1750 o menor)?",
+      "answer": "No directamente. El soporte plástico del depósito en las unidades antiguas está moldeado para el formato plano BWF100 y no encaja con la base del BES008. Solo podrías usarlo si sustituyeras el soporte del depósito completo por el de la versión moderna (siempre que la toma inferior del tanque coincida)."
+    },
+    {
+      "question": "¿El filtro BES008 evita que tenga que descalcificar la cafetera?",
+      "answer": "Reduce drásticamente la velocidad a la que se acumula la cal, pero no la elimina al 100 % en aguas muy duras. Sigue siendo recomendable descalcificar la máquina cuando aparezca el aviso o cada 4–6 meses según la dureza de tu ciudad."
+    },
+    {
+      "question": "¿Sirve el mismo filtro BES008 para la Sage Barista Pro, Barista Touch y Bambino Plus?",
+      "answer": "Sí. Prácticamente toda la gama moderna de Sage y Breville (Barista Express SES875/BES875, Barista Pro SES878, Barista Touch SES880, Oracle BES980 y Dual Boiler BES920 recientes) utiliza el cartucho ClaroSwiss BES008."
+    },
+    {
+      "question": "¿Es malo dejar el filtro más de 3 meses en el depósito?",
+      "answer": "Sí. Pasados 3 meses, la resina de intercambio iónico se satura y deja de proteger contra la cal, y el carbón activado pierde eficacia y puede acumular biopelículas en el agua estancada del depósito."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-cafeteras-superautomaticas-espresso",
+    "philips-saeco-aquaclean-ca6903-analisis",
+    "como-activar-philips-aquaclean-sin-error-8-filtros",
+    "como-instalar-cebar-filtro-delonghi-dlsc002-sin-aire"
+  ]
+}

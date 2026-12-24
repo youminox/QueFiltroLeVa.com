@@ -1,0 +1,216 @@
+{
+  "id": 29,
+  "slug": "por-que-jarra-brita-no-baja-tds-medidor-agua",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "jarras-dispensadores",
+  "title": "Por Qué tu Jarra Brita No Baja el TDS (y Por Qué Es Normal)",
+  "metaDescription": "Explicación científica de qué mide realmente un medidor TDS, qué elimina el carbón + resina y por qué conservar calcio/magnesio mantiene el TDS.",
+  "primaryKeyword": "por que la jarra brita no baja el tds del agua",
+  "secondaryKeywords": [
+    "por que la jarra brita no baja el tds del agua guia",
+    "jarras dispensadores mantenimiento",
+    "Brita Maxtra Pro solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: por que la jarra brita no baja el tds del agua.",
+  "amazonBrandsModels": [
+    "Brita Maxtra Pro",
+    "ZeroWater 5 Etapas",
+    "HM Digital TDS-3"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Carbón + Resina Catiónica Débil",
+    "compatibleSystems": "Jarras Brita (Maxtra Pro) frente a ZeroWater (5 etapas) y ósmosis",
+    "micronRating": "No desioniza totalmente (conserva minerales disueltos)",
+    "certifications": "DIN EN 17093 / TÜV SÜD (reducción de cloro y cal temporal)",
+    "serviceLife": "150 L (Brita Maxtra Pro) / 40–100 L (ZeroWater según dureza)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1555,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tu jarra Brita no baja significativamente el TDS porque un medidor de TDS mide conductividad eléctrica total de sales disueltas, mientras que el filtro Maxtra Pro está diseñado específicamente para eliminar cloro, sabor, metales pesados y dureza temporal mediante carbón activo y resina de intercambio iónico parcial, dejando pasar minerales saludables como el calcio residual, magnesio o sodio. Incluso puede sustituir un ion por otro manteniendo casi intacta la conductividad total.",
+  "comparisonTable": {
+    "caption": "Qué ocurre realmente con el TDS según el tipo de filtración que uses",
+    "headers": [
+      "Sistema de filtración",
+      "TDS entrada típico (300 ppm)",
+      "TDS salida esperado",
+      "Qué elimina principalmente",
+      "¿Baja el TDS en el medidor?"
+    ],
+    "rows": [
+      [
+        "Jarra Brita Maxtra Pro (Carbón + Resina)",
+        "300 ppm",
+        "240 – 295 ppm",
+        "Cloro, olores, plomo, cobre y dureza de carbonatos",
+        "Muy poco o nada (es su diseño normal)"
+      ],
+      [
+        "Filtro de grifo / bajo fregadero carbón bloque",
+        "300 ppm",
+        "290 – 300 ppm",
+        "Cloro, sedimentos, pesticidas y microplásticos (según micras)",
+        "No (mantiene el 100 % de los minerales)"
+      ],
+      [
+        "Jarra ZeroWater (Resina de lecho mixto 5 etapas)",
+        "300 ppm",
+        "000 – 002 ppm",
+        "Prácticamente el 99.6 % de todos los iones disueltos",
+        "Sí, lo deja a 000 ppm hasta que se satura la resina"
+      ],
+      [
+        "Ósmosis inversa doméstica (Membrana 0.0001 µm)",
+        "300 ppm",
+        "12 – 35 ppm",
+        "Sales, nitratos, flúor, arsénico, cal y metales",
+        "Sí, reduce el TDS entre un 90 % y un 96 %"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ZeroWater Jarra 10 Tazas (2.4 L) con Medidor TDS",
+      "badge": "Alternativa Si Buscas 000 ppm",
+      "bestFor": "Usuarios que realmente desean reducir el TDS a cero absoluto sin instalar ósmosis bajo el fregadero.",
+      "technology": "Filtración en 5 etapas con resina desionizadora de lecho mixto (DI) + carbón",
+      "certifications": "IAPMO / NSF 42 y 53 (reducción de plomo, cromo y PFOA/PFOS)",
+      "capacityOrLife": "Hasta 150 L en agua blanda o 40–60 L en agua dura (incluye medidor TDS)",
+      "priceRange": "42–55 €/$",
+      "keySpecs": [
+        "Reduce los sólidos disueltos totales (TDS) prácticamente a 000 ppm",
+        "Incluye lápiz medidor TDS digital en la propia caja",
+        "Cartucho de gran tamaño con 5 capas sucesivas",
+        "Grifo inferior integrado para servir cómodamente desde la nevera"
+      ],
+      "pros": [
+        "Única jarra doméstica capaz de dejar un agua dura en 0 ppm en el medidor",
+        "Excelente para planchas de vapor, acuarios pequeños o preparar agua desde cero para café",
+        "Elimina nitratos y flúor además de cloro y metales"
+      ],
+      "cons": [
+        "En zonas con agua muy dura (>350 ppm), los cartuchos se saturan rápido y resultan caros",
+        "Al llegar al límite de su vida útil, el agua adquiere un olor ácido/pescado avisando del cambio"
+      ],
+      "analysis": "Si compraste un medidor TDS pensando que una jarra filtrante debía dejar la lectura cerca de cero y te decepcionaste con Brita, la ZeroWater de 5 etapas es la única jarra que sí logra ese resultado. Gracias a su resina de intercambio iónico de lecho mixto (catiónica y aniónica), atrapa tanto los iones positivos (calcio, magnesio, sodio) como los negativos (cloruros, sulfatos, nitratos), llevando la conductividad a 000 ppm. Eso sí, en aguas muy duras su coste por litro es elevado frente a una ósmosis inversa.",
+      "queryES": "ZeroWater jarra filtrante 5 etapas TDS",
+      "queryUS": "ZeroWater 10-Cup Water Filter Pitcher TDS"
+    },
+    {
+      "name": "Brita Maxtra Pro All-in-1 (Pack 6 Filtros)",
+      "badge": "Diseñada para Sabor y Cal",
+      "bestFor": "Quienes buscan mejorar el sabor del agua del grifo eliminando cloro y reduciendo la cal sin desmineralizarla por completo.",
+      "technology": "Carbón activo de coco + resina de intercambio iónico débilmente ácida",
+      "certifications": "TÜV SÜD Food Grade / Norma DIN EN 17093",
+      "capacityOrLife": "150 litros o 4 semanas por unidad",
+      "priceRange": "32–42 €/$ (pack de 6)",
+      "keySpecs": [
+        "Malla superfina de retención en la base",
+        "Reduce cloro, olor, plomo, cobre y dureza de carbonatos",
+        "Conserva parte de los minerales disueltos equilibrados",
+        "Coste por litro muy contenido frente a jarras desionizadoras"
+      ],
+      "pros": [
+        "Agua de sabor natural y agradable sin sensación 'vacía' o plana",
+        "Protege cafeteras y hervidores frente a incrustaciones de cal blanca",
+        "Duración constante de un mes incluso en aguas de dureza media-alta"
+      ],
+      "cons": [
+        "No reduce de forma drástica el valor marcado en un medidor TDS",
+        "No elimina nitratos ni flúor"
+      ],
+      "analysis": "La Brita Maxtra Pro no está averiada cuando tu medidor TDS marca 260 ppm tras filtrar un agua de 290 ppm: está haciendo exactamente aquello para lo que fue diseñada. Su resina catiónica débil intercambia iones de calcio y magnesio asociados a la dureza temporal (los responsables de la cal blanca en la cafetera) por iones de hidrógeno que forman ácido carbónico suave, reduciendo la alcalinidad sin despojar al agua de todos sus electrolitos. El resultado es un agua sin sabor a cloro y con menos sarro, aunque siga conduciendo la electricidad.",
+      "queryES": "Brita Maxtra Pro pack 6 filtros",
+      "queryUS": "Brita Maxtra Pro 6 pack cartridges"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-trampa-del-medidor-tds",
+      "heading": "Qué mide realmente un lápiz TDS y por qué engaña en jarras",
+      "level": 2,
+      "paragraphs": [
+        "El nombre 'Sólidos Disueltos Totales' lleva a mucha gente a pensar que el medidor detecta suciedad, cloro o bacterias. En realidad, un lápiz TDS es un conductivímetro simple: envía una pequeña corriente eléctrica entre dos puntas metálicas y calcula cuánta electricidad atraviesa el agua. Cuantos más iones minerales cargados haya (calcio, magnesio, sodio, bicarbonatos, cloruros), mayor será la cifra en ppm.",
+        "El cloro libre, los pesticidas orgánicos, los compuestos que dan mal sabor y los microplásticos apenas alteran la conductividad eléctrica del agua. Por eso, aunque el carbón activado de tu jarra Brita elimine el 99 % del cloro y deje el agua con un sabor impecable, la pantalla del medidor TDS apenas se moverá."
+      ],
+      "bullets": [
+        "El carbón activo adsorbe moléculas orgánicas y cloro sin cambiar las sales minerales disueltas.",
+        "Un medidor TDS alto (250–350 ppm) no significa agua contaminada; solo indica agua mineralizada o dura.",
+        "Para comprobar si tu Brita sigue quitando cloro, usa tiras reactivas de cloro libre o simplemente el olfato/gusto, nunca un medidor TDS."
+      ],
+      "callout": {
+        "label": "Dato Químico",
+        "text": "Al filtrar agua nueva en un cartucho Brita recién activado, las primeras jarras pueden incluso subir temporalmente unos pocos ppm o bajar muy poco debido al ajuste de equilibrio iónico de la resina húmeda."
+      }
+    },
+    {
+      "id": "como-actua-la-resina-de-brita",
+      "heading": "Cómo funciona el intercambio iónico parcial de Brita Maxtra Pro",
+      "level": 2,
+      "paragraphs": [
+        "Además del carbón activado de cáscara de coco, los filtros Brita contienen perlas de resina de intercambio iónico diseñadas para atacar la dureza de carbonatos (la que genera escamas blancas en teteras y cafeteras). En este proceso químico, la resina captura iones de calcio (Ca²⁺) y magnesio (Mg²⁺).",
+        "Sin embargo, esta resina no captura sulfatos, cloruros ni sodio en gran proporción, y además no incorpora una segunda resina aniónica (como sí hace ZeroWater) para retirar los iones negativos restantes. Al mantener parte de la mineralización natural, el agua conserva un sabor equilibrado y sigue registrando conductividad en el medidor digital."
+      ],
+      "bullets": [
+        "La dureza temporal (carbonatos) sí baja notablemente en cartuchos nuevos, evitando cal en electrodomésticos.",
+        "El pH del agua filtrada en una Brita nueva puede bajar ligeramente (de 7.5 a 6.5–6.8) durante los primeros litros por la acción de la resina.",
+        "Esa ligera acidez inicial también aporta conductividad eléctrica que el medidor TDS interpreta como ppm."
+      ],
+      "callout": null
+    },
+    {
+      "id": "cuando-si-necesitas-bajar-el-tds",
+      "heading": "Cuándo conviene bajar el TDS de verdad (y qué equipo usar)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque para beber a diario un agua de 150–300 ppm sin cloro es perfectamente saludable, existen situaciones en las que sí interesa reducir drásticamente los sólidos disueltos totales: si vives en una zona con agua extremadamente dura (más de 450–600 ppm), si tienes nitratos elevados en el agua de red, si preparas agua para acuarios sensibles o si buscas el sabor ultraligero de un agua de mineralización muy débil.",
+        "En esos casos, una jarra convencional de carbón no es la herramienta adecuada. Para bajar el TDS por debajo de 30–50 ppm con un coste razonable por litro, la solución técnica definitiva es un sistema de ósmosis inversa doméstico bajo fregadero o de sobremesa. Si no puedes o no quieres instalar ósmosis y tu consumo diario es bajo, la jarra ZeroWater de 5 etapas es la alternativa portátil que sí lleva el TDS a cero."
+      ],
+      "bullets": [
+        "Consumo alto (>5 L/día) y agua dura (>300 ppm): elige ósmosis inversa bajo fregadero o sin instalación.",
+        "Consumo bajo (1–2 L/día) y necesidad de 0 ppm sin obra: elige jarra ZeroWater.",
+        "Agua de red ya aceptable donde solo molesta el cloro y algo de cal: quédate con Brita Maxtra Pro."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Nunca juzgues la eficacia de una jarra de carbón con un medidor TDS. El TDS solo sirve para evaluar membranas de ósmosis inversa o resinas desionizadoras de lecho mixto."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir si seguir con Brita o cambiar de tecnología",
+    "paragraphs": [
+      "Si el agua de tu jarra Brita sabe bien, no huele a cloro y tu hervidor tarda mucho más en acumular cal blanca, tu cartucho está funcionando al 100 % aunque el lápiz TDS marque casi lo mismo que el grifo.",
+      "Solo da el salto a una jarra ZeroWater o a un equipo de ósmosis inversa si necesitas eliminar nitratos, sodio, fluoruro o reducir la mineralización total de un agua muy dura por motivos de sabor o equipamiento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es malo beber agua que marca 300 ppm en el medidor TDS después de pasar por Brita?",
+      "answer": "En absoluto. La OMS sitúa el rango de agua excelente por sabor por debajo de 300 ppm y considera aceptable hasta 500–600 ppm. Muchas aguas minerales naturales embotelladas de gran prestigio superan los 250 o 400 ppm por su contenido en calcio y magnesio."
+    },
+    {
+      "question": "¿Cómo puedo comprobar si mi filtro Brita está gastado si no sirve el medidor TDS?",
+      "answer": "La forma más fiable es respetar el límite de 4 semanas o 150 litros del indicador Memo, o bien usar tiras reactivas de cloro libre y dureza total (GH/KH). Cuando el cartucho se satura, vuelve a percibirse un ligero olor a cloro o aparece película fina en la superficie del té."
+    },
+    {
+      "question": "¿Por qué un filtro Brita nuevo a veces marca incluso 10 ppm más en las primeras cargas?",
+      "answer": "Durante los primeros litros tras la activación, la resina de intercambio iónico libera pequeños iones de hidrógeno que reducen ligeramente el pH; como los iones H+ tienen una movilidad eléctrica muy alta, el medidor TDS puede interpretar ese ligero cambio de conductividad como unos pocos ppm adicionales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-jarras-filtrantes-agua-calidad-precio",
+    "mejores-dispensadores-agua-filtrada-nevera-oficina",
+    "mejores-jarras-filtrantes-cristal-vidrio-borosilicato",
+    "brita-marella-marella-xl-analisis"
+  ]
+}

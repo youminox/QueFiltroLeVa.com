@@ -1,0 +1,193 @@
+{
+  "id": 178,
+  "slug": "como-funcionan-filtros-polifosfatos-lavadora-son-potables",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-ducha-hogar",
+  "title": "Filtros de Polifosfatos para Lavadora y Caldera: Cómo Funcionan",
+  "metaDescription": "Por qué los cristales de polifosfato evitan que la cal se incruste en resistencias y cuándo NO deben usarse en agua destinada a beber.",
+  "primaryKeyword": "como funcionan filtros antical polifosfatos lavadora son potables",
+  "secondaryKeywords": [
+    "como funcionan filtros antical polifosfatos lavadora son potables guia",
+    "filtros ducha hogar mantenimiento",
+    "Dosificador Polifosfatos 3/4\" solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: como funcionan filtros antical polifosfatos lavadora son potables.",
+  "amazonBrandsModels": [
+    "Dosificador Polifosfatos 3/4\"",
+    "Bbagua Antical"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Polifosfato sódico/cálcico en cristales o cartucho",
+    "compatibleSystems": "Tomas de 3/4\" (lavadora/lavavajillas) y 1/2\" (calderas/termos)",
+    "micronRating": "No es filtración mecánica: dosificación química secuencial",
+    "certifications": "Uso técnico/sanitario (no recomendado en agua de bebida directa)",
+    "serviceLife": "6 a 12 meses (rellenable según consumo de agua)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1426,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los filtros de polifosfatos no eliminan la cal ni ablandan el agua: disuelven lentamente cristales de polifosfato que recubren los iones de calcio y magnesio, impidiendo que cristalizen e incrusten las resistencias de lavadoras, lavavajillas y calderas. Aunque existen polifosfatos de grado alimentario en dosis bajas (<5 mg/L), NO son recomendables para agua de beber ni de cocina; su uso debe limitarse exclusivamente a electrodomésticos y circuitos de agua caliente sanitaria.",
+  "comparisonTable": {
+    "caption": "Polifosfatos vs Descalcificador de Sal vs Ósmosis Inversa",
+    "headers": [
+      "Sistema antical",
+      "¿Elimina la cal del agua?",
+      "¿Protege resistencias?",
+      "¿Es apto para beber?"
+    ],
+    "rows": [
+      [
+        "Filtro de polifosfatos (3/4\" o 1/2\")",
+        "No (la mantiene en suspensión)",
+        "Sí (muy eficaz hasta 60–70 °C)",
+        "No recomendado para beber directo"
+      ],
+      [
+        "Descalcificador de resina + sal",
+        "Sí (intercambia calcio por sodio)",
+        "Sí (protección total)",
+        "Sí, salvo dietas estrictas bajas en sodio"
+      ],
+      [
+        "Ósmosis inversa (RO)",
+        "Sí (rechaza el 95% de sales)",
+        "Solo para cafeteras/planchas (bajo caudal)",
+        "Sí (agua ideal para consumo humano)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dosificador Antical de Polifosfatos 3/4\" para Lavadora y Lavavajillas",
+      "badge": "Protección Directa Electrodomésticos",
+      "bestFor": "Hogares con agua dura que quieren proteger la resistencia de la lavadora y lavavajillas en 2 minutos.",
+      "technology": "Vaso transparente con cristales de polifosfato de lenta disolución",
+      "certifications": "Uso técnico en línea de agua fría de electrodomésticos",
+      "capacityOrLife": "6 a 12 meses (rellenable con cargas de 150–250 g)",
+      "priceRange": "14–22 €/$",
+      "keySpecs": [
+        "Rosca estándar hembra/macho de 3/4\" (compatible con toda manguera de lavadora)",
+        "Vaso transparente que permite ver el nivel restante de cristales",
+        "Se instala directamente entre el grifo de escuadra y la manguera",
+        "Soporta presión doméstica estándar hasta 6–8 bares"
+      ],
+      "pros": [
+        "Instalación inmediata enroscando a mano sin herramientas ni fontanero",
+        "Reduce drásticamente la necesidad de pastillas antical caras en cada lavado",
+        "Cuesta menos de 20 €/$ y los recambios de cristales duran varios años"
+      ],
+      "cons": [
+        "No evita las manchas blancas si dejas secar gotas de agua en cristales o grifería",
+        "Los cristales pueden apelmazarse si el electrodoméstico pasa meses sin usarse"
+      ],
+      "analysis": "Un dosificador compacto de 3/4\" relleno de cristales de polifosfato es una de las inversiones más rentables en zonas de agua dura. Se enrosca directamente entre la llave de paso de la pared y la manguera de entrada de la lavadora o del lavavajillas. Cada vez que el electrodoméstico toma agua, el flujo disuelve una cantidad microscópica de polifosfato que bloquea la precipitación del carbonato cálcico cuando la resistencia calienta el agua a 40 °C o 60 °C. De este modo, alargas la vida útil del tambor, el calentador y las electroválvulas sin gastar dinero mensual en pastillas antical comerciales.",
+      "queryES": "filtro antical polifosfatos lavadora 3/4",
+      "queryUS": "polyphosphate scale inhibitor filter washing machine 3/4"
+    },
+    {
+      "name": "Bbagua Filtro Antical Polifosfatos en Línea (Calderas y Termos)",
+      "badge": "Ideal Calderas y Termos Eléctricos",
+      "bestFor": "Proteger el intercambiador de calor de calderas de gas y termos eléctricos en circuitos de ACS.",
+      "technology": "Dosificador proporcional o cartucho de polifosfatos de grado técnico",
+      "certifications": "Cumplimiento normativo para circuitos de agua caliente sanitaria",
+      "capacityOrLife": "6 a 9 meses según consumo del hogar",
+      "priceRange": "22–35 €/$",
+      "keySpecs": [
+        "Conexiones de 1/2\" o 3/4\" en latón para instalación fija bajo caldera",
+        "Evita incrustaciones en serpentines y ánodos de magnesio",
+        "Válvula de purga o vaso desenroscable para recarga rápida",
+        "Mejora la eficiencia energética al mantener limpio el intercambiador"
+      ],
+      "pros": [
+        "Previene averías costosas en calderas murales en zonas calcáreas",
+        "Mantiene el rendimiento térmico del agua caliente sin perder presión",
+        "Recambios universales fáciles de encontrar"
+      ],
+      "cons": [
+        "Requiere cortar la llave general y usar teflón para instalarlo bajo la caldera",
+        "No debe instalarse nunca en la tubería general de entrada si afecta al grifo de beber"
+      ],
+      "analysis": "En calderas de condensación y termos eléctricos, apenas 2 milímetros de cal adherida sobre el intercambiador reducen la transferencia térmica en más de un 15% y disparan el consumo de gas o electricidad. Instalar un filtro de polifosfatos como el de Bbagua justo en la entrada de agua fría de la caldera (nunca en la acometida general de la cocina) mantiene los minerales secuestrados en suspensión mientras el agua se calienta hacia las duchas y radiadores. Es fundamental revisar el vaso cada 6 meses y reponer los cristales antes de que desaparezcan por completo.",
+      "queryES": "Bbagua filtro polifosfatos caldera antical",
+      "queryUS": "polyphosphate water heater scale filter 1/2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanismo-quimico-secuestro-de-cal",
+      "heading": "Cómo funciona el efecto secuestrante de los polifosfatos (sin quitar la cal)",
+      "level": 2,
+      "paragraphs": [
+        "Es fácil confundir un filtro de polifosfatos con un descalcificador, pero hacen cosas completamente distintas. Si mides el agua antes y después de un filtro de polifosfatos con un test de dureza o un medidor TDS, obtendrás exactamente la misma lectura: el calcio y el magnesio siguen estando ahí.",
+        "Lo que hacen los cristales de polifosfato (generalmente polifosfato sódico o cálcico vítreo) al disolverse en dosis de apenas 1 a 3 partes por millón es formar una película microscópica alrededor de los núcleos de cristalización del carbonato cálcico. Esta barrera química impide que los iones se unan entre sí para formar piedra (incrustación dura) cuando el agua se calienta. La cal permanece disuelta y se evacua por el desagüe de la lavadora o por el grifo sin pegarse a las resistencias metálicas."
+      ],
+      "bullets": [
+        "Eficacia máxima entre 5 °C y 70 °C; por encima de 80 °C el efecto secuestrante empieza a degradarse.",
+        "No aporta sodio significativo ni cambia el pH de forma drástica como otros tratamientos químicos.",
+        "También forma una microcapa protectora anticorrosión en tuberías metálicas antiguas."
+      ]
+    },
+    {
+      "id": "son-potables-los-filtros-de-polifosfatos",
+      "heading": "¿Son potables? Por qué NO debes instalarlos en el agua de beber",
+      "level": 2,
+      "paragraphs": [
+        "La respuesta corta es clara: no instales un filtro de polifosfatos en la tubería que alimenta el grifo donde bebes o cocinas. Aunque existen cargas de polifosfato de grado alimentario autorizadas en normativa europea (hasta un máximo de 5 mg/L expresado en P2O5) para instalaciones de agua caliente sanitaria, un dosificador barato de cristales sin control proporcional puede liberar concentraciones irregulares tras varias horas con el agua estancada en la tubería.",
+        "Además, el consumo continuo de fosfatos añadidos en el agua de bebida no aporta ningún beneficio nutricional y resulta desaconsejable para personas con problemas renales o dietas controladas en fósforo. Por ello, los dosificadores de polifosfatos deben colocarse exclusivamente en la entrada individual de la lavadora, el lavavajillas, la caldera o el termo, dejando la línea de agua fría de la cocina completamente libre."
+      ],
+      "callout": {
+        "label": "Regla de Instalación Segura",
+        "text": "Si instalas un dosificador en el cuarto de baño o en la caldera, asegúrate de que va solo en el ramal del calentador o electrodoméstico, nunca en la llave general de la vivienda."
+      }
+    },
+    {
+      "id": "mantenimiento-y-cuando-cambiar-los-cristales",
+      "heading": "Mantenimiento: cuándo rellenar y qué pasa si se disuelven por completo",
+      "level": 2,
+      "paragraphs": [
+        "Los cristales de polifosfato tienen un aspecto vítreo translúcido y se van consumiendo de forma visible con el paso de los meses. En una lavadora doméstica que hace 4 o 5 coladas por semana, una carga de 150 gramos suele durar entre 6 y 10 meses. Cuando veas que el nivel ha bajado a menos de un tercio del vaso, basta con cerrar la llave, desenroscar el vaso transparente, tirar el polvillo residual y rellenar con cristales nuevos.",
+        "Si el filtro lleva cartucho desechable sellado en lugar de cristales sueltos, sustituye el cartucho completo cada 6 meses. Un síntoma claro de que toca reponerlo es notar que los cristales restantes se han vuelto opacos y pegajosos, señal de que han perdido su capacidad de dosificación uniforme."
+      ],
+      "bullets": [
+        "Si vas a estar fuera de casa más de un mes, cierra la llave de la lavadora para evitar que los cristales queden en remojo continuo formando una pasta.",
+        "En zonas con agua con mucha tierra o óxido, coloca un prefiltro de malla de 50 micras antes del dosificador para no ensuciar las piedras de polifosfato."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué solución antical elegir para cada parte de tu hogar",
+    "paragraphs": [
+      "Para proteger la lavadora, el lavavajillas o la caldera sin gastar dinero en reformas, un dosificador de polifosfatos de 3/4\" (para electrodomésticos) o de 1/2\" (para caldera) es la opción más barata y práctica del mercado.",
+      "En cambio, si quieres eliminar la cal de toda la casa —incluida la que mancha las mamparas de la ducha— o tener agua libre de cal para beber y cocinar, necesitarás un descalcificador de resina con sal en la entrada general y una ósmosis inversa bajo el fregadero de la cocina."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un filtro de polifosfatos en la ducha?",
+      "answer": "Aunque algunas alcachofas o prefiltros de termo incluyen polifosfatos, su función es proteger el calentador, no mejorar la piel ni el cabello. Para la ducha, si buscas eliminar el cloro y suavizar el agua en la piel, funcionan mucho mejor los filtros de ducha con KDF-55 y sulfito de calcio."
+    },
+    {
+      "question": "¿El agua tratada con polifosfatos daña una ósmosis inversa?",
+      "answer": "De hecho, muchas plantas industriales usan antiincrustantes de polifosfatos antes de membranas RO, pero en dosis controladas. En casa, no es recomendable pasar agua con cristales de polifosfatos domésticos por tu ósmosis de cocina: conecta la ósmosis al agua fría sin polifosfatos."
+    },
+    {
+      "question": "¿Cuánto ahorra frente a las pastillas antical para lavadora?",
+      "answer": "Un bote de recambio de 500 g a 1 kg de cristales de polifosfato cuesta entre 10 y 15 €/$ y puede durar entre 2 y 3 años de lavados, lo que supone un ahorro superior al 80% respecto al uso continuo de pastillas antical en cada ciclo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-ducha-anticloro-piel-cabello",
+    "sirven-realmente-filtros-ducha-piel-atopica-caida-cabello",
+    "kdf-55-vs-sulfito-calcio-vs-carbon-filtros-ducha",
+    "agua-dura-cal-ciudades-espana-latinoamerica-efectos"
+  ]
+}

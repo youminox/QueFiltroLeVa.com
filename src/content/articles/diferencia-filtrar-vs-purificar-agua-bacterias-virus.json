@@ -1,0 +1,227 @@
+{
+  "id": 41,
+  "slug": "diferencia-filtrar-vs-purificar-agua-bacterias-virus",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "gravedad-portatiles-outdoor",
+  "title": "Filtrar vs Purificar Agua: Qué Necesitas contra Bacterias, Quistes y Virus",
+  "metaDescription": "Tabla por tamaño microbiológico (protozoos 1–5 µm, bacterias 0.2 µm, virus 0.02 µm) para elegir bien entre Sawyer, Doulton, Grayl y UV.",
+  "primaryKeyword": "diferencia entre filtrar y purificar agua bacterias quistes virus",
+  "secondaryKeywords": [
+    "diferencia entre filtrar y purificar agua bacterias quistes virus guia",
+    "gravedad portatiles outdoor mantenimiento",
+    "Grayl GeoPress solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: diferencia entre filtrar y purificar agua bacterias quistes virus.",
+  "amazonBrandsModels": [
+    "Grayl GeoPress",
+    "Sawyer Squeeze",
+    "British Berkefeld 8.5L"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "0.1–0.2 µm vs < 0.02 µm",
+    "compatibleSystems": "Filtros de gravedad, fibra hueca, prensas purificadoras y UV",
+    "micronRating": "0.1 µm (filtro) / < 0.02 µm o electrostático (purificador)",
+    "certifications": "NSF P231 / NSF P248 / EPA Microbiological Purifier",
+    "serviceLife": "250 L (prensa) hasta 3,000+ L (gravedad/fibra)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1612,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un filtro de agua retiene por tamaño físico protozoos (1–5 micras) y bacterias (0.2–1 micra) mediante poros de 0.1 o 0.2 micras, pero deja pasar los virus (0.02 micras). Un purificador añade neutralización de virus mediante carga electrostática, luz ultravioleta (UV-C), desinfección química o ultrafiltración/ósmosis por debajo de 0.02 micras, cumpliendo el estándar EPA contra los tres grupos de patógenos.",
+  "comparisonTable": {
+    "caption": "Capacidad de retención microbiológica por tamaño de patógeno y tecnología",
+    "headers": [
+      "Grupo de patógeno",
+      "Tamaño aproximado",
+      "Ejemplos comunes",
+      "¿Lo detiene un filtro 0.1–0.2 µm?",
+      "¿Lo detiene un purificador?"
+    ],
+    "rows": [
+      [
+        "Protozoos / Quistes",
+        "1 a 15 µm",
+        "Giardia, Cryptosporidium",
+        "Sí (99.999 %)",
+        "Sí (99.999 %)"
+      ],
+      [
+        "Bacterias",
+        "0.2 a 2 µm",
+        "E. coli, Salmonella, Cólera",
+        "Sí (99.9999 %)",
+        "Sí (99.9999 %)"
+      ],
+      [
+        "Virus entéricos",
+        "0.02 a 0.08 µm",
+        "Norovirus, Rotavirus, Hepatitis A",
+        "No (atraviesan el poro)",
+        "Sí (99.99 % por carga, UV o < 0.02 µm)"
+      ],
+      [
+        "Químicos y metales",
+        "< 0.001 µm",
+        "Pesticidas, cloro, plomo",
+        "Solo si incluye carbón activado",
+        "Depende del modelo (sí en Grayl)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Grayl GeoPress 710 ml Botella Purificadora",
+      "badge": "Purificador Real Todo en Uno",
+      "bestFor": "Viajeros internacionales, zonas sin saneamiento y emergencias con riesgo viral",
+      "technology": "Intercambio iónico electropositivo + carbón activado ultra pulverizado",
+      "certifications": "Cumple protocolo EPA Guide Standard y NSF P231/P248",
+      "capacityOrLife": "250 litros (unos 350 prensados) por cartucho",
+      "priceRange": "95–115 €/$",
+      "keySpecs": [
+        "Purifica 710 ml en solo 8 segundos presionando con el peso corporal",
+        "Elimina 99.99 % de virus, 99.9999 % de bacterias y 99.9 % de protozoos",
+        "Reduce metales pesados, microplásticos, cloro y pesticidas",
+        "Construcción robusta resistente a caídas de 3 metros"
+      ],
+      "pros": [
+        "Cubre virus, bacterias, quistes y químicos en una sola operación",
+        "No necesita pilas, baterías ni tiempos de espera largos",
+        "Mejora notablemente el sabor del agua turbia o clorada"
+      ],
+      "cons": [
+        "Vida útil del cartucho limitada a 250 litros frente a filtros de fibra hueca",
+        "Requiere fuerza vertical para prensar si el agua trae mucho barro"
+      ],
+      "analysis": "El Grayl GeoPress es el ejemplo perfecto de la diferencia entre filtrar y purificar. En lugar de depender únicamente de un poro diminuto que bloquearía el paso manual del agua, su cartucho combina una malla cargada positivamente que atrae y atrapa virus submicroscópicos con carbón activado en polvo que adsorbe químicos y mejora el sabor. Es la herramienta indicada cuando viajas a países con riesgo de hepatitis A o norovirus en el grifo.",
+      "queryES": "Grayl GeoPress botella purificadora",
+      "queryUS": "Grayl GeoPress water purifier bottle"
+    },
+    {
+      "name": "Sawyer Squeeze Filtro de Fibra Hueca 0.1 µm",
+      "badge": "Filtro Ultraligero de Alta Durabilidad",
+      "bestFor": "Senderismo de montaña en Europa o Norteamérica con riesgo bajo de virus",
+      "technology": "Membrana de fibra hueca absoluta de 0.1 micras",
+      "certifications": "Pruebas EPA para bacterias (Log 6) y protozoos (Log 5)",
+      "capacityOrLife": "Hasta 378,000 litros con retrolavado periódico",
+      "priceRange": "40–55 €/$",
+      "keySpecs": [
+        "Peso pluma de 85 gramos",
+        "Rosca estándar compatible con botellas de agua PET de 28 mm",
+        "Incluye jeringa para limpieza por flujo inverso (backflush)",
+        "Sin productos químicos ni partes móviles eléctricas"
+      ],
+      "pros": [
+        "Durabilidad prácticamente de por vida si no se congela húmedo",
+        "Caudal rápido y mantenimiento sencillo con jeringa",
+        "Muy económico por litro tratado"
+      ],
+      "cons": [
+        "No detiene virus ni elimina sabor químico, pesticidas o metales pesados",
+        "Si se congela con agua dentro, las fibras se rompen sin aviso visual"
+      ],
+      "analysis": "El Sawyer Squeeze domina el senderismo de larga distancia gracias a sus poros absolutos de 0.1 micras, más estrechos que los filtros estándar de 0.2 micras. Detiene con solvencia E. coli, Giardia y Cryptosporidium en arroyos de alta montaña donde la contaminación fecal humana es rara. Sin embargo, al ser un filtro mecánico puro y no un purificador, no protege frente a virus ni filtra químicos agrícolas si recoges agua cerca de zonas ganaderas o urbanas.",
+      "queryES": "Sawyer Squeeze filtro agua",
+      "queryUS": "Sawyer Squeeze water filter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-tecnica-tamano-poro",
+      "heading": "La barrera de las 0.2 micras: por qué el tamaño manda",
+      "level": 2,
+      "paragraphs": [
+        "En tratamiento de agua portátil y doméstico, las palabras filtrar y purificar no son sinónimos comerciales, sino categorías técnicas definidas por la Agencia de Protección Ambiental (EPA) y las normas NSF. Un filtro trabaja como un colador microscópico: retiene todo aquello que sea más grande que el diámetro de sus poros.",
+        "Los filtros de fibra hueca (como Sawyer o LifeStraw) y las velas cerámicas (como Doulton o British Berkefeld) tienen poros entre 0.1 y 0.5 micras. Como los quistes de protozoos miden entre 1 y 15 micras y la mayoría de las bacterias patógenas superan las 0.2 micras, quedan retenidos mecánicamente. Pero los virus entéricos (rotavirus, norovirus, hepatitis A) miden entre 0.02 y 0.08 micras: atraviesan esos poros con total facilidad."
+      ],
+      "bullets": [
+        "Filtro mecánico: elimina turbidez, sedimentos, protozoos (99.9 %) y bacterias (99.9999 %).",
+        "Purificador microbiológico: alcanza además una reducción mínima del 99.99 % (Log 4) frente a virus.",
+        "Gravedad doméstica (Doulton/Berkefeld): filtra bacterias, quistes y turbidez de forma excelente, pero no purifica virus salvo que añadas desinfección."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Si vas a tratar agua de red municipal clorada o de arroyos limpios de alta montaña, un filtro de 0.1–0.2 micras suele bastar. Si hay riesgo de aguas residuales humanas o viajas a zonas tropicales, necesitas un purificador."
+      }
+    },
+    {
+      "id": "como-consigue-un-purificador-matar-virus",
+      "heading": "Cuatro formas reales de neutralizar virus en el agua",
+      "level": 2,
+      "paragraphs": [
+        "Para superar la barrera de los virus sin necesitar bombas industriales de alta presión, los purificadores portátiles y domésticos recurren a cuatro mecanismos físicos o químicos probados.",
+        "El primero es la atracción electrostática (como en Grayl GeoPress o cartuchos nanofibra), donde un medio cargado positivamente atrapa la cubierta negativa de los virus aunque el poro sea mayor de 0.02 micras. El segundo es la radiación ultravioleta UV-C (como SteriPEN), que daña el ADN/ARN viral en segundos siempre que el agua sea transparente. El tercero es la desinfección química con dióxido de cloro, y el cuarto es la ósmosis inversa o ultrafiltración de poro inferior a 0.02 micras."
+      ],
+      "bullets": [
+        "UV-C: rapidísimo y sin alterar el sabor, pero falla si el agua está turbia porque las partículas hacen sombra a los virus.",
+        "Dióxido de cloro en pastillas o gotas: económico y eficaz contra virus y Giardia, aunque requiere esperar entre 30 y 240 minutos.",
+        "Ósmosis inversa doméstica (0.0001 µm): físicamente bloquea virus, bacterias y sales, pero requiere presión de red."
+      ]
+    },
+    {
+      "id": "cuando-basta-un-filtro-y-cuando-purificador",
+      "heading": "Escenarios prácticos: qué equipo llevar según tu destino",
+      "level": 2,
+      "paragraphs": [
+        "Elegir mal entre filtro y purificador suele tener dos consecuencias: gastar de más en recambios innecesarios o quedar expuesto a una gastroenteritis viral. En rutas de senderismo en los Pirineos, los Alpes, la Patagonia o parques nacionales de Estados Unidos, el riesgo principal son las bacterias animales y los protozoos como Giardia; ahí un Sawyer Squeeze o una botella con fibra hueca rinde miles de litros a un coste mínimo.",
+        "Por el contrario, en viajes urbanos por el sudeste asiático, zonas rurales de Latinoamérica con saneamiento precario o tras inundaciones donde se mezclan aguas fecales, los virus son el peligro dominante. En esos casos, un purificador con electroabsorción (Grayl) o una combinación de filtro mecánico más pastillas de dióxido de cloro o luz UV marca la diferencia."
+      ],
+      "bullets": [
+        "Casa con agua potable dudosa o cortes de suministro: filtro de gravedad con velas cerámicas + carbón (British Berkefeld) para uso diario, apoyado con gotas potabilizadoras si hay emergencia sanitaria.",
+        "Viajes internacionales de mochila: botella purificadora todo en uno o filtro mecánico + pluma UV."
+      ]
+    },
+    {
+      "id": "el-papel-del-carbon-activado-en-ambos",
+      "heading": "Patógenos no es todo: por qué importa el carbón activado",
+      "level": 2,
+      "paragraphs": [
+        "Tanto un filtro de fibra hueca puro como una lámpara UV dejan intactos los contaminantes químicos disueltos. Si recoges agua en un río que atraviesa campos agrícolas tratados con herbicidas, o si bebes agua del grifo con exceso de cloro y metales pesados de cañerías viejas, ninguno de los dos solucionará el sabor ni la toxicidad química.",
+        "Por eso los sistemas más completos integran un bloque de carbón activado tras la etapa microbiológica. En el ámbito doméstico por gravedad, las velas cerámicas con núcleo de carbón (como las Ultra Sterasyl) combinan retención bacteriana en la cerámica exterior con adsorción química en el interior."
+      ],
+      "bullets": [
+        "El carbón activado por sí solo NO desinfecta bacterias ni virus.",
+        "Combina siempre barrera microbiológica + carbón cuando dudes tanto de los gérmenes como de la química del agua."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido para no equivocarte de categoría",
+    "paragraphs": [
+      "Lee siempre la letra pequeña de las certificaciones: busca las siglas NSF P231, NSF P248 o el estándar EPA Guide Standard for Testing Microbiological Water Purifiers si necesitas protección contra virus. Si el fabricante solo menciona NSF 42 (cloro y sabor) o NSF 53 (quistes y plomo) o indica un poro de 0.1 o 0.2 micras sin tecnología adicional, estás ante un filtro, no ante un purificador viral.",
+      "Evalúa también el volumen de agua diario. Para uso familiar en cocina, un sistema de gravedad de acero inoxidable de 8.5 litros con velas cerámicas ofrece autonomía cómoda y bajo coste por litro; para movilidad individual y riesgo viral real, un purificador de prensa como el Grayl GeoPress te da seguridad inmediata en cualquier grifo o río."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un filtro de gravedad Doulton o British Berkefeld elimina virus?",
+      "answer": "Las velas cerámicas estándar de 0.2 a 0.5 micras (como Ultra Sterasyl) eliminan más del 99.99 % de bacterias y quistes de protozoos, además de cloro y metales pesados, pero no están certificadas para retener virus. Son excelentes para agua municipal o de pozo controlado, pero no para aguas con contaminación fecal viral sin desinfección previa."
+    },
+    {
+      "question": "¿Hervir el agua cuenta como purificación completa?",
+      "answer": "Sí, desde el punto de vista microbiológico. Llevar el agua a ebullición sostenida durante al menos 1 minuto (3 minutos por encima de los 2,000 metros de altitud) inactiva virus, bacterias y protozoos. Sin embargo, hervir no elimina metales pesados, pesticidas ni sedimentos, y concentra las sales minerales."
+    },
+    {
+      "question": "¿La luz UV purifica el agua aunque esté marrón o con barro?",
+      "answer": "No de forma segura. Las partículas en suspensión actúan como un escudo físico que bloquea los rayos UV-C, permitiendo que bacterias y virus escondidos detrás del sedimento sobrevivan. Siempre debes prefiltrar el agua turbia a través de tela o un filtro mecánico antes de aplicar radiación ultravioleta."
+    },
+    {
+      "question": "¿Qué diferencia hay entre 0.1 micras y 0.2 micras en filtros portátiles?",
+      "answer": "Ambos tamaños detienen con eficacia las bacterias comunes y los protozoos. Un poro absoluto de 0.1 micras (como en Sawyer) ofrece un margen de seguridad extra frente a bacterias muy pequeñas o bajo presión de uso, aunque ambos siguen dejando pasar los virus."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-gravedad-acero-inoxidable",
+    "como-mantener-limpiar-velas-ceramicas-doulton-berkefeld",
+    "mejores-filtros-agua-frigorificos-refrigeradores",
+    "samsung-da29-00020b-haf-cin-analisis-compatibles"
+  ]
+}

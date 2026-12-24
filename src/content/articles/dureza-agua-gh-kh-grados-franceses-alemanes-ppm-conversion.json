@@ -1,0 +1,234 @@
+{
+  "id": 180,
+  "slug": "dureza-agua-gh-kh-grados-franceses-alemanes-ppm-conversion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-accesorios-agua",
+  "title": "Conversión de Dureza del Agua: °fH, °dH, mg/L CaCO₃ y ppm Explicados",
+  "metaDescription": "Tabla rápida para traducir el informe de agua de tu ciudad a la escala que piden tu lavavajillas, cafetera superautomática o descalcificador.",
+  "primaryKeyword": "tabla conversion dureza agua grados franceses alemanes a ppm",
+  "secondaryKeywords": [
+    "tabla conversion dureza agua grados franceses alemanes a ppm guia",
+    "medidores accesorios agua mantenimiento",
+    "Kit Gotas GH/KH solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: tabla conversion dureza agua grados franceses alemanes a ppm.",
+  "amazonBrandsModels": [
+    "Kit Gotas GH/KH",
+    "Tiras Reactivas 16-en-1"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Escalas °fH / °dH / ppm",
+    "compatibleSystems": "Lavavajillas, cafeteras espresso, descalcificadores y ósmosis",
+    "micronRating": "Medición iónica Ca²⁺ / Mg²⁺ y HCO₃⁻",
+    "certifications": "Norma UNE / DIN 19640 / ISO 6059",
+    "serviceLife": "Reactivos colorimétricos: 12–24 meses"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "10 min de lectura",
+  "wordCount": 1945,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para convertir la dureza del agua entre escalas, recuerda que 1 grado alemán (°dH) equivale a 1,78 grados franceses (°fH) y a 17,84 ppm (mg/L de CaCO₃). Por su parte, 1 °fH equivale exactamente a 10 mg/L de CaCO₃ (10 ppm). Si el informe de tu compañía de agua está en °fH y tu lavavajillas o cafetera pide °dH, multiplica por 0,56.",
+  "comparisonTable": {
+    "caption": "Tabla de equivalencias rápidas entre grados franceses (°fH), alemanes (°dH), mg/L CaCO₃ (ppm) y clasificación",
+    "headers": [
+      "Clasificación del agua",
+      "mg/L CaCO₃ (ppm)",
+      "Grados Franceses (°fH)",
+      "Grados Alemanes (°dH)",
+      "mmol/L (Ca²⁺ + Mg²⁺)"
+    ],
+    "rows": [
+      [
+        "Muy blanda",
+        "0 – 70 ppm",
+        "0 – 7 °fH",
+        "0 – 4 °dH",
+        "0,0 – 0,7 mmol/L"
+      ],
+      [
+        "Blanda",
+        "71 – 140 ppm",
+        "7,1 – 14 °fH",
+        "4,1 – 8 °dH",
+        "0,71 – 1,4 mmol/L"
+      ],
+      [
+        "Semidura (media)",
+        "141 – 250 ppm",
+        "14,1 – 25 °fH",
+        "8,1 – 14 °dH",
+        "1,41 – 2,5 mmol/L"
+      ],
+      [
+        "Dura",
+        "251 – 380 ppm",
+        "25,1 – 38 °fH",
+        "14,1 – 21 °dH",
+        "2,51 – 3,8 mmol/L"
+      ],
+      [
+        "Muy dura",
+        "> 380 ppm",
+        "> 38 °fH",
+        "> 21 °dH",
+        "> 3,8 mmol/L"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sera / Tetra / JBL Kit de Gotas GH y KH",
+      "badge": "Máxima Precisión Doméstica",
+      "bestFor": "Ajustar cafeteras superautomáticas, descalcificadores y acuarios",
+      "technology": "Titulación colorimétrica por reactivo líquido gota a gota",
+      "certifications": "Control de laboratorio estandarizado (escala °dH directa)",
+      "capacityOrLife": "Hasta 80–100 mediciones por frasco",
+      "priceRange": "12–18 €/$",
+      "keySpecs": [
+        "1 gota = 1 °dH (17,84 ppm CaCO₃)",
+        "Mide por separado dureza total (GH) y carbonatada (KH)",
+        "Sin interferencias de sodio tras descalcificador",
+        "Lectura visual por cambio de color neto"
+      ],
+      "pros": [
+        "Diferencia entre dureza permanente y dureza temporal (sarro por calor)",
+        "Mucho más exacto que las tiras de papel para programar un descalcificador",
+        "No requiere calibración electrónica ni pilas"
+      ],
+      "cons": [
+        "Requiere contar gotas con calma y enjuagar la probeta",
+        "Los reactivos caducan aproximadamente a los 18 meses tras abrirlos"
+      ],
+      "analysis": "Un kit de titulación por gotas para GH (dureza general) y KH (dureza de carbonatos o alcalinidad) es la herramienta más fiable que puedes tener en casa por menos de 20 euros. A diferencia de un medidor TDS digital, que suma todos los sólidos disueltos incluyendo el sodio o el cloruro que no generan cal, el test de gotas reacciona exclusivamente con los iones de calcio y magnesio (GH) y con los bicarbonatos (KH). Cada gota añadida a la probeta de 5 ml equivale directamente a 1 grado alemán (°dH). Si necesitas el dato en grados franceses para una caldera o un lavavajillas europeo, solo multiplicas las gotas contadas por 1,78; si lo quieres en ppm de CaCO₃, multiplicas por 17,84. Es imprescindible tras instalar un descalcificador de sal, donde el TDS se mantiene idéntico pero el GH cae cerca de 0 °dH.",
+      "queryES": "kit gotas test dureza agua gh kh",
+      "queryUS": "api gh kh test kit aquarium water hardness"
+    },
+    {
+      "name": "Tiras Reactivas de Calidad del Agua 16-en-1",
+      "badge": "Comprobación Rápida",
+      "bestFor": "Estimación orientativa de dureza total, pH y cloro en segundos",
+      "technology": "Almohadillas reactivas secas sobre soporte plástico",
+      "certifications": "Test multiparámetro doméstico (100 tiras)",
+      "capacityOrLife": "100 mediciones individuales",
+      "priceRange": "10–15 €/$",
+      "keySpecs": [
+        "Mide dureza total en mg/L CaCO₃ (ppm), pH, alcalinidad, cloro y nitratos",
+        "Resultado en 30–60 segundos",
+        "Escala impresa en bloques de 0, 25, 50, 120, 250, 425 ppm",
+        "Útil para verificar si un cartucho de jarra sigue reteniendo cal"
+      ],
+      "pros": [
+        "Muy rápidas y limpias para un chequeo semanal",
+        "Detectan también cloro libre y alcalinidad total en la misma inmersión"
+      ],
+      "cons": [
+        "Resolución por rangos amplios (saltos de 50 a 150 ppm entre colores)",
+        "Sensibles a la humedad si el bote no se cierra herméticamente"
+      ],
+      "analysis": "Las tiras reactivas multiparámetro 16-en-1 están pensadas para quienes buscan una referencia visual rápida sin manipular frascos de reactivos. Suelen expresar la dureza directamente en mg/L de CaCO₃ (ppm), con saltos habituales de 0, 50, 120, 250 y 425 ppm. Aunque esa resolución por bloques no sirve para afinar al milímetro una cafetera espresso de especialidad, sí resulta muy práctica para saber si tu grifo entrega agua blanda, media o muy dura, o para comprobar de un vistazo si un filtro antical de jarra ha agotado su resina de intercambio iónico. Conviene leer la almohadilla exactamente a los segundos indicados por el fabricante bajo luz natural, ya que dejar pasar dos minutos oscurece el reactivo y falsea la lectura hacia arriba.",
+      "queryES": "tiras reactivas agua 16 en 1 dureza ph",
+      "queryUS": "16 in 1 drinking water test strips hardness"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-existen-tantas-escalas-dureza",
+      "heading": "Por qué el informe de tu ciudad y tu electrodoméstico usan escalas distintas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando consultas el boletín analítico de la empresa municipal de aguas en España o Latinoamérica, lo más frecuente es encontrar la dureza expresada en miligramos por litro de carbonato cálcico (mg/L CaCO₃) o en grados franceses (°fH). Sin embargo, los manuales de lavavajillas Bosch, Siemens, Miele, las cafeteras superautomáticas De'Longhi o Philips y muchos cabezales de descalcificadores utilizan el grado alemán (°dH), mientras que en Estados Unidos y Reino Unido predomina el término ppm (partes por millón, numéricamente idéntico a mg/L) o los granos por galón (gpg).",
+        "Esta disparidad provoca errores constantes al configurar electrodomésticos: introducir un valor de 25 °fH en un lavavajillas que espera °dH hace que la máquina regenere su resina con demasiada frecuencia, consumiendo el doble de sal y dejando un ligero regusto salino en la vajilla. A la inversa, introducir °dH donde se piden °fH infraestima la cal en un 44 % y acelera las incrustaciones en la resistencia térmica."
+      ],
+      "bullets": [
+        "1 mg/L de CaCO₃ = 1 ppm de CaCO₃ (son exactamente la misma unidad en agua dulce).",
+        "1 °fH (grado francés) = 10 mg/L de CaCO₃ = 0,56 °dH.",
+        "1 °dH (grado alemán) = 17,84 mg/L de CaCO₃ = 1,78 °fH.",
+        "1 gpg (grano por galón EE. UU.) = 17,1 mg/L de CaCO₃ = 0,96 °dH."
+      ],
+      "callout": {
+        "label": "Fórmula de Bolsillo",
+        "text": "Si tu análisis municipal viene en °fH y tu aparato pide °dH, divide entre 1,78. Si viene en mg/L (ppm) y necesitas °dH, divide entre 17,84. Si viene en ppm y necesitas °fH, simplemente divide entre 10."
+      }
+    },
+    {
+      "id": "diferencia-entre-gh-dureza-total-y-kh-carbonatos",
+      "heading": "Diferencia técnica entre GH (dureza total) y KH (dureza temporal o de carbonatos)",
+      "level": 2,
+      "paragraphs": [
+        "No toda la dureza del agua se comporta igual al calentarse. La dureza total o general (GH, del inglés General Hardness) mide la suma de los iones de calcio (Ca²⁺) y magnesio (Mg²⁺) disueltos, sin importar a qué anión estén unidos. Si el calcio está acompañado de sulfatos o cloruros, hablamos de dureza permanente: no precipita fácilmente al hervir el agua en una tetera.",
+        "La dureza temporal o de carbonatos (KH, del alemán Karbonathärte) mide la concentración de iones bicarbonato (HCO₃⁻) y carbonato (CO₃²⁻) capaces de combinarse con el calcio cuando sube la temperatura por encima de 60 °C. Esa reacción es la que forma la costra blanca sólida (sarro) en las calderas de espresso, los hervidores y los intercambiadores de calor. En un descalcificador de intercambio iónico con sal, el GH baja casi a cero, pero el KH permanece intacto porque los bicarbonatos siguen ahí unidos ahora al sodio; por eso un test de KH sigue marcando alto aunque ya no se forme cal dura."
+      ],
+      "bullets": [
+        "Para proteger cafeteras espresso y hervidores, vigila sobre todo el KH (ideal entre 2 y 4 °dH, es decir, 35–70 ppm).",
+        "Para ajustar la sal del lavavajillas o saber si el jabón hace espuma, manda el GH.",
+        "Si usas un equipo de ósmosis inversa sin postfiltro remineralizador, tanto el GH como el KH caerán por debajo de 1 °dH."
+      ]
+    },
+    {
+      "id": "por-que-un-medidor-tds-no-mide-la-dureza",
+      "heading": "Por qué un medidor TDS digital no sustituye a un test de dureza",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los malentendidos más extendidos es comprar un lápiz medidor de TDS (Sólidos Disueltos Totales) esperando obtener los grados franceses o alemanes de la cal. Un medidor TDS estima la conductividad eléctrica del agua y la traduce a ppm totales de todas las sales disueltas: calcio, magnesio, sodio, potasio, cloruros, sulfatos y nitratos.",
+        "En aguas de pozo o zonas costeras con intrusión salina, el TDS puede superar los 600 ppm por exceso de cloruro sódico aunque el agua sea relativamente blanda. Y al revés, tras pasar por un descalcificador doméstico de resinas catiónicas, cada ion de calcio se intercambia por dos iones de sodio: la cal desaparece, pero el TDS apenas varía (incluso sube ligeramente en peso molecular). Por eso, para conocer el GH y el KH reales sin margen de error, debes acudir al informe oficial de tu proveedor o emplear reactivos específicos de dureza."
+      ],
+      "bullets": [
+        "Usa el medidor TDS para comprobar si la membrana de tu ósmosis inversa rechaza correctamente las sales (> 90 % de reducción).",
+        "Usa gotas GH/KH o tiras reactivas para conocer la dureza cálcica y magnésica real."
+      ]
+    },
+    {
+      "id": "como-configurar-electrodomesticos-segun-conversion",
+      "heading": "Cómo aplicar la conversión en cafeteras, lavavajillas y filtros",
+      "level": 2,
+      "paragraphs": [
+        "Una vez convertida tu dureza a la escala que solicita el manual, conviene aplicar un pequeño margen de seguridad si vives en una ciudad abastecida por varios embalses o pozos cuya mezcla cambia entre invierno y verano. Por ejemplo, en Madrid el agua suele oscilar entre 3 y 6 °fH (muy blanda, < 3,5 °dH), mientras que en Valencia, Alicante, Murcia, Mallorca o zonas de Ciudad de México y Monterrey es habitual superar los 30–45 °fH (17–25 °dH).",
+        "En cafeteras superautomáticas con filtro en el depósito (como Philips AquaClean, De'Longhi DLSC002 o Jura Claris), el ajuste correcto de la dureza determina cada cuántos litros te pedirá el equipo ejecutar el ciclo de descalcificación química. En jarras filtrantes estándar, el intercambio iónico tiene una capacidad limitada de miliequivalentes: con agua de 20 °dH (356 ppm), un cartucho que promete 150 litros frente al cloro puede agotar su capacidad antical alrededor de los 80–90 litros."
+      ],
+      "bullets": [
+        "Agua < 8 °dH (140 ppm): filtros de carbón activado bastan para el sabor; descalcificación esporádica.",
+        "Agua de 8 a 15 °dH (140–270 ppm): usa cartuchos con resina intercambiadora o jarra antical para cafetera.",
+        "Agua > 15 °dH (> 270 ppm): recomendable ósmosis inversa para beber/café y descalcificador central para toda la vivienda."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el método de medición adecuado según tu objetivo",
+    "paragraphs": [
+      "Antes de comprar ningún medidor, busca el último análisis físico-químico de tu empresa municipal de agua (disponible en su web por código postal o en el Sistema de Información Nacional de Agua de Consumo). Si el dato figura en mg/L de CaCO₃, divídelo entre 10 para tener °fH o entre 17,84 para tener °dH. Solo si tienes agua de pozo, vives en una comunidad con descalcificador central o quieres comprobar la eficacia real de tu jarra o filtro, necesitarás medir en casa.",
+      "Para verificar un descalcificador o calibrar una cafetera espresso de gama alta, elige siempre un kit de gotas GH/KH: te dará la lectura exacta grado a grado. Si únicamente buscas confirmar de forma rápida cuándo cambiar el cartucho de tu jarra o controlar cloro y pH a la vez, un bote de tiras reactivas multiparámetro es más económico y cómodo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos ppm son 1 grado alemán (°dH) y 1 grado francés (°fH)?",
+      "answer": "Un grado alemán (1 °dH) equivale exactamente a 17,84 ppm (mg/L de CaCO₃) y a 1,78 grados franceses. Por su parte, un grado francés (1 °fH) equivale a 10 ppm (mg/L de CaCO₃) y a 0,56 grados alemanes. Recuerda esta proporción 10:17,84 para cualquier conversión."
+    },
+    {
+      "question": "¿La escala mg/L de CaCO₃ es lo mismo que ppm?",
+      "answer": "Sí, en el análisis de agua potable doméstica 1 mg/L equivale prácticamente a 1 parte por millón (ppm), porque la densidad del agua dulce es 1 kg/L. Si tu informe indica 240 mg/L de CaCO₃, significa 240 ppm, es decir, 24 °fH o 13,45 °dH."
+    },
+    {
+      "question": "¿Por qué mi agua tiene 300 ppm en el medidor TDS pero no deja cal?",
+      "answer": "Esto ocurre cuando la vivienda cuenta con un descalcificador de sal. La resina sustituye el calcio y el magnesio por sodio. El sodio no forma incrustaciones de cal, pero sigue conduciendo la electricidad y sumando en el medidor TDS. Para comprobar un descalcificador debes usar gotas de GH."
+    },
+    {
+      "question": "¿Qué dureza es ideal para una cafetera espresso y para evitar sarro?",
+      "answer": "Para extraer un espresso equilibrado sin atascar la caldera, los baristas y fabricantes recomiendan una dureza total (GH) entre 4 y 7 °dH (70–125 ppm) y una dureza de carbonatos (KH) entre 2 y 4 °dH (35–70 ppm). Por encima de 10 °dH el sarro se acumula rápidamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-tds-ec-ph-calidad-agua",
+    "que-es-tds-agua-tabla-valores-ppm-ideales-beber",
+    "como-medir-calidad-agua-grifo-en-casa-paso-a-paso",
+    "como-calibrar-medidor-tds-y-medidor-ph-agua"
+  ]
+}

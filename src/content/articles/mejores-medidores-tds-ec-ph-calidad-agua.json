@@ -1,0 +1,326 @@
+{
+  "id": 24,
+  "slug": "mejores-medidores-tds-ec-ph-calidad-agua",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "medidores-accesorios-agua",
+  "title": "Mejores Medidores TDS, EC y pH para Comprobar tu Filtro",
+  "metaDescription": "Ranking de medidores digitales fiables para verificar si tu membrana de ósmosis sigue rindiendo: HM Digital TDS-3/EZ, Xiaomi y Apera pH20.",
+  "primaryKeyword": "mejores medidores tds ec y ph calidad del agua",
+  "secondaryKeywords": [
+    "mejores medidores tds ec y ph calidad del agua amazon",
+    "HM Digital TDS-EZ opiniones",
+    "HM Digital TDS-3 compatibilidad"
+  ],
+  "searchIntentSummary": "Intención comercial (top-ranking) orientada a comparar y comprar en Amazon: HM Digital TDS-EZ, HM Digital TDS-3, Xiaomi Mi TDS Tester.",
+  "amazonBrandsModels": [
+    "HM Digital TDS-EZ",
+    "HM Digital TDS-3",
+    "Xiaomi Mi TDS Tester",
+    "Apera Instruments AI209 pH20",
+    "HM Digital COM-100"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "TDS / EC / pH (ATC)",
+    "compatibleSystems": "Ósmosis inversa, agua de grifo, acuarios y jarras",
+    "micronRating": "Precisión ±2 % TDS / ±0.1 pH",
+    "certifications": "Calibración de fábrica NaCl 342 ppm / Buffer pH 4.0-7.0",
+    "serviceLife": "Electrodos reemplazables o larga vida (2-5 años)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "13 min de lectura",
+  "wordCount": 2621,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor medidor para comprobar un equipo de ósmosis inversa doméstico es el HM Digital TDS-3 gracias a su compensación automática de temperatura (ATC), pantalla retroiluminada y calibración de fábrica en NaCl a 342 ppm con un margen de error de ±2 %. Si buscas una opción económica para lecturas rápidas vale el Xiaomi Mi TDS Tester, mientras que para medir acidez real tras remineralizar necesitas un pH-metro calibrable como el Apera Instruments AI209 pH20.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los mejores medidores TDS, EC y pH en Amazon",
+    "headers": [
+      "Modelo",
+      "Parámetros que mide",
+      "Rango y precisión",
+      "Compensación ATC y calibración",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "HM Digital TDS-3",
+        "TDS (ppm) y Temperatura (°C/°F)",
+        "0–9990 ppm (±2 %)",
+        "ATC integrada + calibración digital con botón",
+        "Control semanal de ósmosis inversa y grifo"
+      ],
+      [
+        "HM Digital TDS-EZ",
+        "TDS (ppm)",
+        "0–9990 ppm (±3 %)",
+        "ATC básica (1–50 °C), calibrado de fábrica",
+        "Comprobación puntual de bajo presupuesto"
+      ],
+      [
+        "Xiaomi Mi TDS Tester",
+        "TDS (ppm)",
+        "0–9990 ppm (±2 %)",
+        "ATC integrada, sensores de titanio anticorrosión",
+        "Lecturas rápidas domésticas y viaje"
+      ],
+      [
+        "Apera Instruments AI209 pH20",
+        "pH y Temperatura (°C/°F)",
+        "0.0–14.0 pH (±0.1 pH)",
+        "ATC automática + autocalibración 1-2 puntos",
+        "Verificar etapa remineralizadora alcalina"
+      ],
+      [
+        "HM Digital COM-100",
+        "TDS, EC (µS/mS) y Temp.",
+        "0–8560 ppm / 0–9990 µS (±2 %)",
+        "ATC + 3 factores de conversión (NaCl, 442, KCl)",
+        "Diagnóstico avanzado, hidroponía y laboratorio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "HM Digital TDS-3",
+      "badge": "Mejor Calidad-Precio para Ósmosis",
+      "bestFor": "Usuarios de ósmosis inversa doméstica que quieren verificar el rechazo de membrana con precisión fiable.",
+      "technology": "Conductivímetro con electrodos de acero inoxidable y compensación automática de temperatura (ATC)",
+      "certifications": "Calibrado de fábrica con solución NaCl 342 ppm (norma estándar RO)",
+      "capacityOrLife": "Pilas de botón 2 × LR44 (aprox. 1,000 horas de uso continuo)",
+      "priceRange": "20–28 €/$",
+      "keySpecs": [
+        "Rango de medición: 0–9990 ppm (resolución de 1 ppm entre 0 y 999 ppm)",
+        "Precisión verificada de ±2 % en escala completa",
+        "Función Hold para congelar la lectura fuera del vaso",
+        "Termómetro digital integrado en °C y °F con funda de transporte"
+      ],
+      "pros": [
+        "Permite recalibración digital con destornillador o botón sin perder estabilidad",
+        "Funda protectora con clip y tabla de referencia de TDS impresa detrás",
+        "Lectura casi instantánea (2 a 3 segundos) y muy repetible en agua fría"
+      ],
+      "cons": [
+        "No mide conductividad eléctrica (EC) directa ni pH",
+        "El compartimento de pilas requiere cuidado para no mojar la placa superior"
+      ],
+      "analysis": "El HM Digital TDS-3 es el estándar de facto entre técnicos de tratamiento de agua residencial para comprobar membranas de ósmosis inversa. Su principal ventaja frente a lápices genéricos de bajo coste radica en la estabilidad de sus dos pines de acero inoxidable y su algoritmo de compensación automática de temperatura (ATC), vital porque el agua fría de red (10–14 °C) altera la conductividad real si no se corrige a 25 °C. Al ofrecer una resolución de 1 ppm hasta 999 ppm, te permite detectar de inmediato cuando una membrana empieza a degradarse: si el agua de entrada marca 350 ppm y la permeada sube de 15 ppm a más de 45 ppm, sabes que la tasa de rechazo ha caído por debajo del 87 % y toca mantenimiento.",
+      "queryES": "HM Digital TDS-3 medidor agua",
+      "queryUS": "HM Digital TDS-3 TDS meter"
+    },
+    {
+      "name": "HM Digital TDS-EZ",
+      "badge": "Opción Económica Fiable",
+      "bestFor": "Quienes solo necesitan comprobar periódicamente el agua de su grifo o equipo de ósmosis sin gastar de más.",
+      "technology": "Conductivímetro portátil de carcasa translúcida con factor de conversión NaCl 0.5",
+      "certifications": "Calibrado de fábrica en solución NaCl 342 ppm",
+      "capacityOrLife": "Pilas de botón 2 × LR44 incluidas (hasta 1,000 horas)",
+      "priceRange": "14–19 €/$",
+      "keySpecs": [
+        "Rango 0–9990 ppm con resolución de 1 ppm hasta 999 ppm",
+        "Precisión nominal de ±3 % con compensación térmica básica",
+        "Botón único de encendido/apagado y botón Hold",
+        "Apagado automático tras 10 minutos para preservar batería"
+      ],
+      "pros": [
+        "Precio muy accesible manteniendo la electrónica base de HM Digital",
+        "Extremadamente sencillo de usar, sin menús complejos",
+        "Ideal para llevar en la mochila o comprobar agua embotellada"
+      ],
+      "cons": [
+        "No muestra la temperatura en pantalla ni incluye funda rígida",
+        "Margen de error ligeramente superior (±3 %) frente al TDS-3 (±2 %)"
+      ],
+      "analysis": "El HM Digital TDS-EZ simplifica la fórmula del TDS-3 eliminando el sensor de lectura térmica en pantalla y la funda protectora para bajar el precio final. En la práctica doméstica sigue siendo muy superior a los medidores sin marca que inundan los marketplaces, ya que mantiene el factor de conversión estándar de cloruro de sodio (0.5) calibrado en fábrica. Es perfecto si tienes un sistema de ósmosis inversa con grifo dedicado y únicamente deseas comprobar una vez al mes que el valor se mantiene por debajo de 30–50 ppm. Su carcasa azul translúcida resiste salpicaduras leves, aunque conviene secar bien la punta tras cada medición para evitar depósitos de cal sobre los electrodos.",
+      "queryES": "HM Digital TDS-EZ medidor",
+      "queryUS": "HM Digital TDS-EZ water quality tester"
+    },
+    {
+      "name": "Xiaomi Mi TDS Tester",
+      "badge": "Diseño Minimalista IPX6",
+      "bestFor": "Hogares que buscan un medidor compacto, resistente a salpicaduras y fácil de guardar en el cajón de la cocina.",
+      "technology": "Sonda dual de aleación de titanio anticorrosión con procesador de bajo consumo",
+      "certifications": "Protección impermeable IPX6 y calibración estándar NaCl",
+      "capacityOrLife": "2 pilas de botón AG13 / LR44 reemplazables",
+      "priceRange": "12–18 €/$",
+      "keySpecs": [
+        "Rango de medición: 0–9990 ppm (±2 % de precisión declarada)",
+        "Electrodos de titanio resistentes a la oxidación y a aguas duras",
+        "Resistencia al agua IPX6 (soporta chorro leve y lavado rápido)",
+        "Peso ligero de 27 gramos con tapa protectora ajustada"
+      ],
+      "pros": [
+        "Sonda de titanio que tarda mucho más en ensuciarse o corroerse que el acero básico",
+        "Certificación IPX6 que evita fallos si se moja accidentalmente el cuerpo",
+        "Lectura clara en pantalla LCD monocroma de alto contraste"
+      ],
+      "cons": [
+        "No permite recalibración manual por el usuario",
+        "No mide temperatura ni conductividad EC por separado"
+      ],
+      "analysis": "El Xiaomi Mi TDS Tester destaca por su construcción sellada IPX6 y por incorporar electrodos fabricados en aleación de titanio en lugar de acero convencional. Esto resulta especialmente útil si mides aguas con alta mineralización o cloro residual, donde las sondas baratas tienden a sulfatarse y dar lecturas erráticas al cabo de pocos meses. Su algoritmo compensa automáticamente la temperatura del agua entre 0 y 80 °C, aunque no muestre los grados en pantalla. Eso sí, al no disponer de tornillo ni botón de recalibración, funciona como un instrumento de consumo cerrado: mientras lo mantengas limpio y uses la tapa como vaso de muestra sin sumergir la pantalla, ofrece lecturas consistentes frente a equipos de gama media.",
+      "queryES": "Xiaomi Mi TDS Tester medidor agua",
+      "queryUS": "Xiaomi Mi TDS water quality tester"
+    },
+    {
+      "name": "Apera Instruments AI209 pH20",
+      "badge": "Mejor Medidor de pH Preciso",
+      "bestFor": "Usuarios con filtros alcalinos o remineralizadores que necesitan saber el pH exacto del agua filtrada.",
+      "technology": "Electrodo de vidrio de bulbo de baja impedancia con unión de cerámica y gel KCl",
+      "certifications": "IP67 impermeable y kit de calibración NIST incluido (pH 4.00 y 7.00)",
+      "capacityOrLife": "Hasta 2,000 horas con 4 pilas AAA; sonda con vida útil de 18–24 meses",
+      "priceRange": "48–60 €/$",
+      "keySpecs": [
+        "Rango de 0.0 a 14.0 pH con precisión de ±0.1 pH y resolución 0.1",
+        "Lectura simultánea de pH y temperatura en pantalla retroiluminada",
+        "Reconocimiento automático de tampones de calibración en 1 o 2 puntos",
+        "Estuche rígido con soluciones tampón y correa incluidos"
+      ],
+      "pros": [
+        "Incluye líquidos de calibración reales en la caja, listo para usar con rigor",
+        "Sensor de vidrio mucho más estable en aguas bajas en minerales que los lápices amarillos baratos",
+        "Carcasa estanca IP67 que flota si cae en un depósito"
+      ],
+      "cons": [
+        "Precio notablemente superior a un simple medidor TDS",
+        "Exige guardar el capuchón húmedo o con solución de almacenamiento y recalibrar cada 1–2 meses"
+      ],
+      "analysis": "Medir el pH de un agua de ósmosis inversa (muy baja en sales y sin capacidad tampón) es la prueba de fuego donde fallan los medidores económicos de 10 euros. El Apera Instruments AI209 pH20 resuelve este problema mediante un sensor de vidrio sensible de baja impedancia y calibración automática en dos puntos con soluciones certificadas incluidas en el maletín. Si instalaste un cartucho post-filtro remineralizador de calcita o corosex para subir el pH de 6.2 a un rango equilibrado de 7.2–7.8, este instrumento te dará una lectura estable en unos 15–20 segundos. Además, su cuerpo IP67 resiste inmersiones accidentales y muestra en pantalla el icono de estabilidad (carita sonriente) cuando la medición ha dejado de oscilar.",
+      "queryES": "Apera Instruments AI209 pH20 medidor ph",
+      "queryUS": "Apera Instruments AI209 pH20 pocket pH meter"
+    },
+    {
+      "name": "HM Digital COM-100",
+      "badge": "Gama Profesional TDS + EC",
+      "bestFor": "Quienes necesitan medir conductividad eléctrica pura (µS/cm) además de TDS con máxima exactitud.",
+      "technology": "Sonda reemplazable de platino con 3 escalas seleccionables (NaCl, 442, KCl)",
+      "certifications": "IP67 impermeable, calibración digital con memoria EEPROM",
+      "capacityOrLife": "2 pilas AAA; cabezal sensor SP-C1 reemplazable",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Mide EC (0–9990 µS / 0–9.99 mS), TDS (0–8560 ppm) y Temperatura",
+        "Factor de conversión ajustable entre NaCl (0.5), 442 (0.7) y KCl (0.55)",
+        "Precisión de ±2 % con resolución de 0.1 entre 0 y 99.9 µS/ppm",
+        "Electrodo desmontable y reemplazable sin desechar todo el equipo"
+      ],
+      "pros": [
+        "Resolución decimal (0.1 ppm/µS) clave para aguas ultrabajas tras etapas DI o doble ósmosis",
+        "Permite elegir la escala 442 (más fiel para agua dulce natural) o NaCl (estándar de membranas)",
+        "Sonda sustituible y cuerpo sumergible IP67 de alta durabilidad"
+      ],
+      "cons": [
+        "Curva de aprendizaje ligeramente mayor por sus múltiples modos y escalas",
+        "Inversión innecesaria si solo quieres revisar una jarra o un equipo RO básico"
+      ],
+      "analysis": "El HM Digital COM-100 juega en una liga distinta a los lápices TDS convencionales. Al ofrecer lectura directa en microsiemens por centímetro (µS/cm) y tres curvas de conversión distintas (NaCl, 442 y KCl), evita el error clásico de asumir que todas las sales disueltas conducen igual que la sal común. Su resolución de 0.1 ppm por debajo de 100 ppm resulta indispensable si trabajas con ósmosis más resina desionizadora (RO/DI), cafeteras comerciales con mezcla de bypass o acuarios exigentes. Además, si tras varios años de uso intenso el electrodo sufre desgaste o incrustaciones irreversibles, puedes desenroscar la punta SP-C1 y colocar una nueva en lugar de comprar otro medidor completo.",
+      "queryES": "HM Digital COM-100 medidor EC TDS",
+      "queryUS": "HM Digital COM-100 waterproof EC TDS meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-tds-ec-y-ph",
+      "heading": "Qué mide cada parámetro: TDS, EC y pH explicados sin rodeos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un medidor, conviene tener claro que ningún lápiz digital económico detecta bacterias, cloro, pesticidas ni microplásticos. Un medidor de TDS (Sólidos Disueltos Totales) no cuenta moléculas de forma directa: mide la conductividad eléctrica (EC) entre dos electrodos metálicos sumergidos en el agua y aplica un factor matemático (habitualmente 0.5 para escala NaCl) para estimar cuántos miligramos por litro o partes por millón (ppm) de sales minerales e iones hay disueltos.",
+        "Por su parte, el pH-metro utiliza un electrodo de vidrio muy distinto que mide el potencial eléctrico generado por los iones de hidrógeno (H+). Mientras el TDS y la EC te indican cuánta cal, sodio, magnesio o sulfatos atraviesan tu filtro, el pH te dice si el agua resulta ácida (por debajo de 7.0), neutra o alcalina (por encima de 7.0)."
+      ],
+      "bullets": [
+        "Si tienes ósmosis inversa: necesitas un medidor TDS o EC para calcular el porcentaje de rechazo de la membrana.",
+        "Si tienes jarra de carbón o filtro bajo fregadero de ultrafiltración: el TDS apenas bajará porque esos sistemas dejan pasar los minerales disueltos.",
+        "Si añadiste cartucho remineralizador o filtro alcalino: necesitas un medidor de pH real (no tiras de papel) para confirmar la corrección de acidez."
+      ],
+      "callout": {
+        "label": "Dato Técnico Clave",
+        "text": "Una membrana de ósmosis inversa sana rechaza entre el 90 % y el 98 % del TDS de entrada. Si tu grifo marca 400 ppm, el agua purificada debe situarse entre 8 y 40 ppm."
+      }
+    },
+    {
+      "id": "por-que-importa-atc-y-calibracion",
+      "heading": "Por qué la compensación térmica (ATC) y la calibración definen la compra",
+      "level": 2,
+      "paragraphs": [
+        "La conductividad eléctrica del agua aumenta aproximadamente un 2 % por cada grado centígrado que sube la temperatura. Si mides el agua recién salida de un grifo de red a 12 °C con un medidor sin compensación automática de temperatura (ATC), la lectura será artificialmente baja; si luego mides un vaso que lleva una hora sobre la mesa a 24 °C, parecerá que el agua empeoró aunque sea exactamente la misma.",
+        "Todos los modelos recomendados en este ranking integran ATC referenciada a 25 °C. Además, en el caso del pH, la calibración periódica con soluciones tampón (pH 7.00 y 4.00) es obligatoria: los electrodos de vidrio envejecen de forma natural y se desvían con el tiempo, por lo que un medidor de pH que no incluya sobres o frascos de calibración pierde fiabilidad en pocas semanas."
+      ],
+      "bullets": [
+        "Comprueba que el medidor TDS indique factor 0.5 (NaCl) si lo vas a usar para controlar equipos de ósmosis.",
+        "Enjuaga siempre los electrodos con agua destilada o de ósmosis tras medir aguas muy duras.",
+        "Nunca toques el bulbo de cristal de un pH-metro con los dedos ni lo dejes secar al sol."
+      ],
+      "callout": null
+    },
+    {
+      "id": "como-interpretar-lecturas-en-tu-equipo",
+      "heading": "Cómo usar tu medidor para diagnosticar filtros en 3 minutos",
+      "level": 2,
+      "paragraphs": [
+        "La forma más eficaz de amortizar un medidor TDS es tomar dos muestras seguidas en vasos de cristal limpios: primero agua del grifo sin filtrar (dejando correr 10 segundos) y después agua del grifo de ósmosis (tras desechar el primer vaso si el equipo lleva depósito). Divide el valor del agua filtrada entre el valor del agua de entrada, multiplica por 100 y réstalo de 100: ese es tu porcentaje real de rechazo.",
+        "Si el rechazo cae por debajo del 80–85 % o el TDS supera los 60–80 ppm partiendo de un agua de red normal, revisa primero si los prefiltros de sedimentos y carbón están saturados antes de culpar a la membrana. En ocasiones, una pérdida de presión por prefiltros colmatados reduce el rendimiento de la membrana de forma reversible."
+      ],
+      "bullets": [
+        "0 a 50 ppm: agua muy baja en minerales, típica de ósmosis inversa en perfecto estado.",
+        "50 a 150 ppm: agua blanda o de mineralización débil (excelente para café y té).",
+        "150 a 300 ppm: agua de dureza media, habitual en redes urbanas equilibradas.",
+        "Más de 400–500 ppm: agua dura o muy dura con alta tendencia a generar cal en calderas y cafeteras."
+      ],
+      "callout": {
+        "label": "Consejo Práctico",
+        "text": "Evita medir el TDS metiendo el lápiz directamente bajo el chorro del grifo: las burbujas de aire alteran la conductividad. Llena siempre un vaso limpio."
+      }
+    },
+    {
+      "id": "errores-frecuentes-al-comprar-medidores",
+      "heading": "Errores comunes al comprar medidores baratos en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "El error más extendido es adquirir un kit combinado de lápiz TDS blanco sin marca junto con un pH-metro amarillo genérico por menos de 15 euros. Aunque el medidor TDS básico suele dar una aproximación aceptable durante unos meses, el pH-metro amarillo genérico carece de electrodo estable para aguas de baja conductividad: la cifra en pantalla baila sin parar durante minutos.",
+        "Otro fallo habitual es interpretar una lectura de TDS alta como señal de agua contaminada o insalubre. Muchas aguas minerales embotelladas de excelente calidad superan los 250 o 350 ppm por su riqueza natural en calcio, magnesio y bicarbonatos. El TDS mide cantidad total de sólidos disueltos, no toxicidad microbiológica."
+      ],
+      "bullets": [
+        "Desconfía de los medidores sin marca que prometen precisión de laboratorio sin especificar factor de conversión.",
+        "Si solo necesitas revisar ósmosis, no gastes en un pH-metro: prioriza un TDS fiable como el HM Digital TDS-3.",
+        "Recuerda que las jarras filtrantes estándar no están diseñadas para dejar el TDS a cero."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu medidor TDS, EC o pH sin equivocarte",
+    "paragraphs": [
+      "Define primero qué equipo de filtración tienes en casa. Si utilizas ósmosis inversa doméstica y quieres controlar cuándo cambiar la membrana, el HM Digital TDS-3 ofrece el mejor equilibrio entre precio, precisión repetible y durabilidad. Si buscas gastar lo mínimo o prefieres un cuerpo sellado IPX6 para tenerlo junto al fregadero, tanto el HM Digital TDS-EZ como el Xiaomi Mi TDS Tester cumplen con solvencia.",
+      "Reserva la compra de un pH-metro específico como el Apera Instruments AI209 pH20 únicamente si utilizas filtros remineralizadores alcalinos, acuarios plantados o preparas agua a medida para café de especialidad. Y si trabajas con etapas desionizadoras (RO/DI), hidroponía o necesitas lecturas decimales en microsiemens por centímetro, da el salto directo al HM Digital COM-100 con sonda reemplazable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el nivel ideal de TDS en el agua para beber?",
+      "answer": "La Organización Mundial de la Salud considera excelente por sabor un agua por debajo de 300 ppm y aceptable hasta 500–600 ppm. En sistemas de ósmosis inversa doméstica, lo habitual es obtener entre 10 y 50 ppm, o entre 40 y 90 ppm si el equipo incorpora un cartucho remineralizador posterior."
+    },
+    {
+      "question": "¿Por qué mi medidor TDS marca casi lo mismo antes y después de pasar por una jarra filtrante?",
+      "answer": "Porque las jarras de carbón activo y resina de intercambio iónico eliminan cloro, sabores y parte de la cal temporal (cambiando unos iones por otros), pero no retiran todas las sales disueltas como hace una membrana de ósmosis inversa. Es un comportamiento totalmente normal y no indica que el cartucho esté defectuoso."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que calibrar un medidor TDS o de pH?",
+      "answer": "Un medidor TDS de buena calidad como el HM Digital TDS-3 mantiene su calibración de fábrica entre 12 y 24 meses si enjuagas los pines tras cada uso. En cambio, un medidor de pH requiere calibración cada 4 a 8 semanas con soluciones tampón certificadas para conservar su precisión."
+    },
+    {
+      "question": "¿Un medidor TDS sirve para detectar bacterias, cloro o microplásticos?",
+      "answer": "No. Los medidores TDS y EC solo detectan iones inorgánicos conductores disueltos (sales y minerales). Las bacterias, virus, cloro libre, pesticidas y microplásticos no conducen la electricidad de esa forma, por lo que requieren tiras reactivas específicas o análisis de laboratorio."
+    }
+  ],
+  "relatedSlugs": [
+    "que-es-tds-agua-tabla-valores-ppm-ideales-beber",
+    "como-medir-calidad-agua-grifo-en-casa-paso-a-paso",
+    "mejores-filtros-agua-frigorificos-refrigeradores",
+    "samsung-da29-00020b-haf-cin-analisis-compatibles"
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "id": 46,
+  "slug": "como-cambiar-resetear-filtro-frigorifico-bosch-siemens",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-refrigerador",
+  "title": "Cómo Cambiar y Resetear el Filtro en Neveras Bosch y Siemens",
+  "metaDescription": "Aprende a sustituir UltraClarity / UltraClarity Pro sin fugas, desbloquear un cartucho atascado y reiniciar el indicador en Serie 6 y 8.",
+  "primaryKeyword": "como cambiar y resetear filtro agua frigorifico bosch siemens",
+  "secondaryKeywords": [
+    "como cambiar y resetear filtro agua frigorifico bosch siemens guia",
+    "filtros refrigerador mantenimiento",
+    "Bosch UltraClarity Pro 11032531 solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: como cambiar y resetear filtro agua frigorifico bosch siemens.",
+  "amazonBrandsModels": [
+    "Bosch UltraClarity Pro 11032531",
+    "Bosch 00644845"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "11032531 (Pro) · 00644845 (UltraClarity)",
+    "compatibleSystems": "Bosch Serie 6/8, Siemens iQ500/iQ700, Neff y Gaggenau",
+    "micronRating": "0.5 µm (Carbón bloque de coco)",
+    "certifications": "NSF/ANSI 42, 53 y 401",
+    "serviceLife": "6 meses o 946 litros"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1414,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar el filtro de un frigorífico Bosch o Siemens, gira el cartucho antiguo 90 grados en sentido antihorario hasta liberarlo, retira el capuchón protector del nuevo (UltraClarity 00644845 o UltraClarity Pro 11032531), insértalo y gíralo un cuarto de vuelta en sentido horario hasta el tope. Después purga 10 litros de agua y mantén pulsado el botón 'Filter' o 'Alarm/Filter Reset' durante 3 a 5 segundos en el display para apagar el testigo.",
+  "comparisonTable": {
+    "caption": "Guía rápida de códigos OEM y secuencia de reseteo en frigoríficos Bosch y Siemens",
+    "headers": [
+      "Serie / Modelo",
+      "Cartucho Compatible",
+      "Ubicación del Filtro",
+      "Botón de Reseteo",
+      "Tiempo de Pulsación"
+    ],
+    "rows": [
+      [
+        "Bosch Serie 6 / Serie 8 (recientes)",
+        "UltraClarity Pro (11032531 / BORPLFTR50)",
+        "Interior superior derecho o base",
+        "Botón 'Filter' o icono de gota",
+        "3 a 5 segundos hasta pitido"
+      ],
+      [
+        "Siemens iQ500 / iQ700 (recientes)",
+        "UltraClarity Pro (11032531 / 11025825)",
+        "Compartimento vertical u horizontal interno",
+        "Tecla 'Filter' / 'Setup' -> Reset",
+        "3 a 5 segundos"
+      ],
+      [
+        "Bosch / Siemens Side-by-Side (anteriores)",
+        "UltraClarity (00644845 / 9000194412)",
+        "Techo interior o rejilla inferior",
+        "'Filter Reset' o 'Alarm' + 'Ice'",
+        "3 a 5 segundos"
+      ],
+      [
+        "Modelos con pantalla táctil TFT",
+        "UltraClarity Pro (11032531)",
+        "Lateral derecho interior",
+        "Menú Ajustes > Filtro de agua > Cambiar",
+        "Confirmación en pantalla"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch UltraClarity Pro (11032531 / BORPLFTR50)",
+      "badge": "Estándar Actual BSH",
+      "bestFor": "Frigoríficos Bosch Serie 6/8 y Siemens iQ500/iQ700 fabricados desde 2018",
+      "technology": "Bloque de carbón activado microporoso de coco",
+      "certifications": "NSF/ANSI 42, 53, 372 y 401",
+      "capacityOrLife": "946 litros (250 galones) o 6 meses",
+      "priceRange": "48–62 €/$",
+      "keySpecs": [
+        "Equivalente a los códigos 11032531, 11025825, 12033030 y BORPLFTR50",
+        "Caudal nominal de 2.08 L/min",
+        "Encastre de bayoneta con tope mecánico de cuarto de vuelta",
+        "Reduce cloro, plomo, mercurio, quistes y fármacos emergentes"
+      ],
+      "pros": [
+        "Encaje directo sin adaptadores en las series modernas de Bosch y Siemens",
+        "Doble junta tórica que sella el circuito incluso con presiones de red altas",
+        "Certificación cuádruple NSF verificada"
+      ],
+      "cons": [
+        "No sirve para neveras antiguas que llevan el cartucho 00644845",
+        "Precio elevado frente a compatibles certificados"
+      ],
+      "analysis": "El Bosch UltraClarity Pro (referencia europea 11032531 y americana BORPLFTR50) es el cartucho vigente para la práctica totalidad de frigoríficos French Door y Side-by-Side actuales del grupo BSH (Bosch, Siemens, Neff y Gaggenau). Incorpora un cabezal más estrecho y una válvula de retención mejorada que minimiza el goteo al extraer el filtro viejo. Si tu display muestra el aviso 'Change Water Filter' y tu nevera tiene menos de seis años, casi con total seguridad este es el código que necesitas.",
+      "queryES": "Bosch UltraClarity Pro 11032531 BORPLFTR50",
+      "queryUS": "Bosch UltraClarity Pro BORPLFTR50 water filter"
+    },
+    {
+      "name": "Bosch UltraClarity Original (00644845 / 9000194412)",
+      "badge": "Modelos Anteriores BSH",
+      "bestFor": "Neveras americanas Bosch y Siemens de primera generación (KAN / KA series)",
+      "technology": "Carbón activado en bloque de 0.5 µm",
+      "certifications": "NSF/ANSI 42 y 53",
+      "capacityOrLife": "757 litros (200 galones) o 6 meses",
+      "priceRange": "36–48 €/$",
+      "keySpecs": [
+        "Sustituye a 00644845, 644845, 9000194412, 9000077104 y REPLFLTR10",
+        "Cabezal ancho de bayoneta con dos aletas laterales",
+        "Caudal de 1.9 L/min (0.5 GPM)",
+        "Retención certificada de cloro, sedimentos y metales pesados"
+      ],
+      "pros": [
+        "Ajuste perfecto en modelos veteranos Bosch KAN58 / KAN60 y Siemens KA58 / KA62",
+        "Incluye tapa protectora higiénica para almacenamiento",
+        "Fácil localización bajo múltiples códigos cruzados de BSH"
+      ],
+      "cons": [
+        "Menor capacidad (757 L) que la versión Pro",
+        "Incompatible con los colectores modernos UltraClarity Pro"
+      ],
+      "analysis": "Antes de la llegada del UltraClarity Pro, Bosch y Siemens equiparon durante más de una década sus frigoríficos americanos con el filtro UltraClarity 00644845 (también impreso como 9000194412 o REPLFLTR10). Aunque ambos son cilindros blancos de aspecto similar, la geometría de su cuello es diferente y no son intercambiables. Si tu nevera tiene un compartimento de filtro horizontal en la parte superior derecha con tapa abatible o en el zócalo inferior de series KAN/KA, este es el repuesto exacto para evitar fugas.",
+      "queryES": "Bosch 00644845 UltraClarity filtro agua",
+      "queryUS": "Bosch 00644845 UltraClarity REPLFLTR10 water filter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "identificar-ultraclarity-vs-pro",
+      "heading": "Primero: comprueba si tu nevera usa UltraClarity (00644845) o UltraClarity Pro (11032531)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios intentan forzar un UltraClarity Pro en una nevera antigua o viceversa, lo que puede dañar el colector interno de plástico. Aunque ambos cartuchos tienen una longitud parecida, el UltraClarity 00644845 cuenta con un cuello ligeramente más grueso y pestañas planas, mientras que el UltraClarity Pro (11032531) presenta un diseño de bayoneta más estrecho con muescas escalonadas.",
+        "La forma más rápida de confirmarlo es leer la etiqueta del filtro que ya está instalado o buscar el código E-Nr de tu frigorífico Bosch o Siemens (en la pegatina lateral interior del compartimento de verduras) antes de abrir el precinto del cartucho nuevo."
+      ],
+      "bullets": [
+        "00644845 / 644845 / 9000194412 / REPLFLTR10 = UltraClarity clásico.",
+        "11032531 / 11025825 / 12033030 / BORPLFTR50 = UltraClarity Pro.",
+        "Si tu frigorífico lleva instalado un tapón azul de plástico (bypass), retíralo girando 90° a la izquierda y guárdalo por si algún día necesitas usar la nevera sin filtro."
+      ]
+    },
+    {
+      "id": "paso-a-paso-cambiar-filtro-sin-fugas",
+      "heading": "Cómo sustituir el cartucho paso a paso sin derramar agua",
+      "level": 2,
+      "paragraphs": [
+        "Los frigoríficos Bosch y Siemens cuentan con una válvula automática de cierre en el cabezal del alojamiento, por lo que no es obligatorio cerrar la llave de paso trasera de la pared para hacer el cambio. Aun así, conviene tener un paño de microfibra a mano para recoger las pocas gotas que quedan en la boquilla.",
+        "Ejecuta la sustitución siguiendo este orden:"
+      ],
+      "bullets": [
+        "1. Abre la tapa del compartimento del filtro (en el techo interior o en el lateral superior derecho) y gira el cartucho usado 90 grados en sentido contrario a las agujas del reloj.",
+        "2. Tira suavemente hacia fuera en línea recta sin hacer palanca hacia los lados.",
+        "3. Retira la tapa protectora del filtro nuevo, lubrica ligeramente las juntas tóricas con unas gotas de agua limpia (nunca uses aceites ni vaselina) e introdúcelo hasta el fondo.",
+        "4. Gira el cartucho 90 grados en sentido horario hasta que la flecha de alineación quede vertical y notes un tope firme.",
+        "5. Dispensa entre 8 y 10 litros de agua en intervalos de 30 segundos para purgar el aire y el polvo fino de carbón."
+      ]
+    },
+    {
+      "id": "desbloquear-filtro-atascado-bosch-siemens",
+      "heading": "Qué hacer si el filtro Bosch o Siemens está atascado y no gira",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un cartucho supera los 8 o 12 meses sin cambiarse, las juntas tóricas de goma se resecan contra el plástico del colector y la presión de la red hidráulica mantiene el mecanismo bloqueado. Intentar girarlo con alicates metálicos directamente sobre el cuerpo puede partir la carcasa y dejar el cuello encajado dentro.",
+        "Para desbloquearlo sin romper nada, libera primero la presión del circuito siguiendo este truco técnico:"
+      ],
+      "callout": {
+        "label": "Truco para Filtro Atascado",
+        "text": "Cierra la llave de paso de agua detrás de la nevera, pulsa la palanca del dispensador de agua durante 5 segundos para descargar la presión interna y vuelve a intentar girar el filtro usando un guante de goma o una llave de cinta."
+      }
+    },
+    {
+      "id": "como-resetear-indicador-luz-filtro",
+      "heading": "Cómo resetear el testigo de cambio de filtro en Bosch Serie 6/8 y Siemens",
+      "level": 2,
+      "paragraphs": [
+        "El frigorífico no detecta físicamente que has puesto un cartucho nuevo (salvo en modelos específicos con lectura RFID); utiliza un temporizador interno de 6 meses o un contador de caudal. Por eso el aviso rojo o naranja seguirá encendido hasta que lo reinicies manualmente en el panel de la puerta.",
+        "Si tu panel tiene botón físico 'Filter', mantenlo pulsado entre 3 y 5 segundos hasta escuchar un pitido y ver cómo el icono se apaga o vuelve al 100 %. En modelos Bosch Serie 6 o Serie 8 con botones compartidos, la función de reseteo suele estar vinculada a la tecla 'Alarm' o a la combinación indicada en el serigrafiado inferior del botón (por ejemplo, 'Filter Change / Hold 3 sec'). En gamas altas con pantalla TFT táctil, entra en Menú > Ajustes > Filtro de agua > Confirmar cambio."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Por qué sigue parpadeando la luz del filtro después de cambiarlo en mi Bosch?",
+      "answer": "Porque el temporizador electrónico no se reinicia solo al extraer el cartucho. Debes pulsar y mantener durante 3 a 5 segundos el botón 'Filter' (o 'Filter Reset' / 'Alarm' según la serie) en el display de la puerta hasta oír la señal acústica de confirmación."
+    },
+    {
+      "question": "¿Es normal que gotee un poco al instalar el nuevo UltraClarity Pro?",
+      "answer": "Unas pocas gotas residuales al sacar el viejo son normales. Sin embargo, si gotea de forma continua después de girar el nuevo, significa que no ha llegado al tope de 90 grados, que la junta tórica está pellizcada o que has comprado un código incompatible con tu colector."
+    },
+    {
+      "question": "¿Puedo usar el frigorífico Bosch o Siemens sin filtro de agua?",
+      "answer": "Sí, pero necesitas colocar el tapón de bypass azul que venía con la nevera nueva para cerrar el circuito y permitir que el agua llegue al dispensador y al fabricador de hielo. Sin filtro ni bypass, la válvula interna bloquea el paso de agua."
+    },
+    {
+      "question": "¿Cada cuánto tiempo pide el cambio el indicador de Bosch/Siemens?",
+      "answer": "El contador electrónico salta automáticamente cada 6 meses (180 días) o al registrar el paso aproximado de 946 litros en modelos Pro (757 litros en los UltraClarity clásicos), recomendándose no retrasar la sustitución."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-frigorificos-refrigeradores",
+    "samsung-da29-00020b-haf-cin-analisis-compatibles",
+    "lg-lt1000p-adq74793501-analisis-compatibles",
+    "bosch-ultraclarity-pro-borplftr50-11032531-analisis"
+  ]
+}

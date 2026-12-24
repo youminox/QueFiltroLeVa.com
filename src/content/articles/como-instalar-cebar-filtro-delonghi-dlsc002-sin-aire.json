@@ -1,0 +1,217 @@
+{
+  "id": 37,
+  "slug": "como-instalar-cebar-filtro-delonghi-dlsc002-sin-aire",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-cafeteras-electrodomesticos",
+  "title": "Cómo Instalar y Cebar el Filtro De'Longhi DLSC002 sin Bloquear la Bomba",
+  "metaDescription": "Evita el error de circuito vacío o ruido fuerte en tu Magnifica/Dinamica llenando correctamente el cartucho antes de encajarlo.",
+  "primaryKeyword": "como instalar y cebar filtro delonghi dlsc002 sin aire en bomba",
+  "secondaryKeywords": [
+    "como instalar y cebar filtro delonghi dlsc002 sin aire en bomba guia",
+    "filtros cafeteras electrodomesticos mantenimiento",
+    "De'Longhi DLSC002 solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: como instalar y cebar filtro delonghi dlsc002 sin aire en bomba.",
+  "amazonBrandsModels": [
+    "De'Longhi DLSC002",
+    "De'Longhi EcoDecalk"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "DLSC002 (SER3017)",
+    "compatibleSystems": "De'Longhi Magnifica S/Evo, Dinamica, Eletta, ECAM y Autentica",
+    "micronRating": "Resina intercambio iónico + carbón activado",
+    "certifications": "Certificación alimentaria TÜV / De'Longhi",
+    "serviceLife": "2 meses (aprox. 50 litros)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1550,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar el filtro De'Longhi DLSC002 sin bloquear la bomba, coloca la ruleta del mes, llena el cartucho bajo el chorro del grifo por el orificio superior, sumérgelo boca abajo en el depósito lleno y agítalo suavemente hasta que salgan todas las burbujas; solo entonces encájalo en su alojamiento inferior y dispensa 500 ml de agua caliente.",
+  "comparisonTable": {
+    "caption": "Solución rápida a fallos tras montar el filtro De'Longhi DLSC002",
+    "headers": [
+      "Problema observado",
+      "Motivo habitual",
+      "Cómo resolverlo paso a paso",
+      "Prevención"
+    ],
+    "rows": [
+      [
+        "Mensaje 'Circuito vacío / Llenar circuito'",
+        "Burbujas de aire dentro del cartucho nuevo",
+        "Sacar el filtro, cebar agua caliente sin filtro y volver a purgarlo",
+        "Llenar por el orificio superior bajo el grifo 30 s"
+      ],
+      [
+        "Ruido metálico fuerte en la bomba",
+        "Falta de succión por junta seca o filtro mal encajado",
+        "Presionar el filtro hasta el fondo en el depósito",
+        "Humedecer la punta del cartucho antes de insertar"
+      ],
+      [
+        "El café sale muy lento o a gotas",
+        "Filtro compatible demasiado denso o saturado de cal",
+        "Probar sin filtro; si fluye bien, cambiar el DLSC002",
+        "No estirar el cartucho más de 2 meses"
+      ],
+      [
+        "La pantalla sigue pidiendo cambio de filtro",
+        "No se activó la opción 'Instalar filtro' en el menú",
+        "Entrar en Ajustes > Filtro de agua > Sí y purgar 0.5 L",
+        "Ejecutar el asistente de instalación tras cada cambio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "De'Longhi DLSC002 Filtro Descalcificador Original (Pack de 2 o 3)",
+      "badge": "Original OEM De'Longhi",
+      "bestFor": "Cafeteras De'Longhi Magnifica S, Magnifica Evo, Dinamica, Eletta, Primadonna y Dedica",
+      "technology": "Resina intercambiadora de iones + carbón activado granulado",
+      "certifications": "Recambio oficial certificado por De'Longhi",
+      "capacityOrLife": "2 meses o 50 litros por cartucho",
+      "priceRange": "18–26 €/pack",
+      "keySpecs": [
+        "Anillo selector de mes integrado en la parte superior del cuerpo",
+        "Previene la obstrucción de la caldera y mejora la crema del espresso",
+        "Encaje de presión calibrado para depósitos serie ECAM y ETAM",
+        "Reduce cloro, metales traza y dureza temporal del agua"
+      ],
+      "pros": [
+        "Ajuste perfecto en la cavidad del depósito sin holguras",
+        "Caudal calibrado para no forzar la bomba vibratoria de la cafetera",
+        "Alarga los intervalos entre descalcificaciones químicas"
+      ],
+      "cons": [
+        "Vida útil más corta que otros sistemas (recomendado cambiar cada 2 meses)",
+        "Requiere un cebado manual cuidadoso antes de instalarlo"
+      ],
+      "analysis": "El De'Longhi DLSC002 (también conocido por su código interno SER3017) es el filtro estándar para casi toda la gama superautomática de la marca italiana. Su diseño alargado trabaja por succión directa desde el fondo del depósito, por lo que cualquier bolsa de aire atrapada en su interior pasa directamente a la bomba y dispara el aviso de 'circuito vacío'. Frente a alternativas genéricas excesivamente compactadas, el original ofrece una permeabilidad equilibrada que protege el café contra el sabor a cloro sin estrangular la presión de extracción.",
+      "queryES": "De'Longhi DLSC002 filtro original",
+      "queryUS": "DeLonghi DLSC002 water filter"
+    },
+    {
+      "name": "De'Longhi EcoDecalk DLSC500 Descalcificador Ecológico (500 ml)",
+      "badge": "Complemento Oficial",
+      "bestFor": "Descalcificación periódica segura en todas las cafeteras De'Longhi",
+      "technology": "Ácido láctico de origen vegetal biodegradable",
+      "certifications": "Fórmula oficial homologada por De'Longhi",
+      "capacityOrLife": "5 dosis de 100 ml (hasta 5 ciclos completos)",
+      "priceRange": "12–16 €/$",
+      "keySpecs": [
+        "Botella de 500 ml con marcas dosificadoras laterales cada 100 ml",
+        "Más eficaz y respetuoso con el aluminio interno que el ácido cítrico o vinagre",
+        "Incluye acción antibacteriana suave en los conductos internos"
+      ],
+      "pros": [
+        "Muy económico por ciclo al rendir 5 limpiezas completas",
+        "No daña las juntas tóricas ni el sensor térmico de la caldera"
+      ],
+      "cons": [
+        "Debes recordar retirar el filtro DLSC002 del depósito antes de usarlo",
+        "El ciclo completo de aclarado dura unos 25–30 minutos"
+      ],
+      "analysis": "Incluso usando el filtro DLSC002 religiosamente cada dos meses, las cafeteras De'Longhi requieren descalcificación periódica para eliminar cualquier traza mineral en el termobloque. El líquido EcoDecalk DLSC500 a base de ácido láctico vegetal disuelve el sarro rápidamente sin atacar las soldaduras ni dejar olores residuales. Recuerda siempre sacar el filtro DLSC002 antes de verter el descalcificador en el depósito, o arruinarás la resina del cartucho en segundos.",
+      "queryES": "DeLonghi EcoDecalk DLSC500 descalcificador",
+      "queryUS": "DeLonghi EcoDecalk descaler"
+    }
+  ],
+  "sections": [
+    {
+      "id": "llenado-por-orificio-superior",
+      "heading": "El método correcto para cebar el DLSC002 bajo el grifo",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de otros filtros que se sumergen sin más, el De'Longhi DLSC002 cuenta con un conducto central y un orificio superior específico para su llenado. Si lo metes seco en el depósito, el aire queda atrapado entre los gránulos de resina y la bomba de la cafetera no tiene fuerza suficiente para aspirar el agua.",
+        "Antes de nada, gira el dial numérico superior para marcar la fecha en la que deberás cambiarlo (dos meses después). A continuación, sostén el filtro en posición vertical bajo el chorro de agua fría del grifo, haciendo que el agua entre directamente por el agujero central superior durante unos 30 segundos hasta que salga de forma fluida por las ranuras inferiores."
+      ],
+      "bullets": [
+        "No uses agua caliente del grifo para el cebado inicial porque puede alterar la resina.",
+        "Da unos golpecitos suaves con el dedo mientras entra el agua para liberar burbujas pegadas a la malla.",
+        "En el primer uso es normal ver alguna diminuta mota oscura de carbón suelto; desaparecerá en segundos."
+      ],
+      "callout": {
+        "label": "Paso Crítico",
+        "text": "Después de llenarlo bajo el grifo, sumerge el filtro boca abajo dentro del propio depósito ya lleno de agua y muévelo de lado a lado durante 10 segundos antes de encajarlo."
+      }
+    },
+    {
+      "id": "encaje-deposito-y-purga-500ml",
+      "heading": "Cómo encajarlo en el depósito y activar el ciclo de purga",
+      "level": 2,
+      "paragraphs": [
+        "Con el depósito lleno de agua fría hasta la marca MAX y el filtro ya sumergido y libre de aire, introdúcelo hasta el fondo del alojamiento circular presionando con suavidad hasta notar que asienta firme en la junta de goma inferior. No hace falta girar ni forzar en exceso.",
+        "Coloca un recipiente de al menos 600 ml bajo la lanza de vapor o salida de agua caliente. En modelos con pantalla (Dinamica, Eletta, Primadonna), entra en Menú > Ajustes > Filtro de agua > Instalar/Cambiar y pulsa OK: la máquina purgará automáticamente medio litro de agua caliente. En modelos básicos sin pantalla (como Magnifica S), abre el grifo de vapor manualmente y deja salir unos 500 ml de agua."
+      ],
+      "bullets": [
+        "Si tu cafetera es nueva o no tiene menú de filtro, realiza igualmente la purga manual de medio litro.",
+        "Desecha esa primera agua de purga porque arrastra finos de carbón y aire residual.",
+        "Verifica que el depósito quede bien empujado hasta el fondo del chasis de la máquina."
+      ]
+    },
+    {
+      "id": "error-circuito-vacio-como-desbloquear",
+      "heading": "Cómo quitar el error de 'Circuito vacío' si la bomba se bloqueó",
+      "level": 2,
+      "paragraphs": [
+        "Si cometiste el error de montar el filtro en seco y ahora la cafetera parpadea con el triángulo rojo o muestra el mensaje 'Circuito vacío - Llenar circuito', la bomba tiene una bolsa de aire en la válvula antirretorno que le impide succionar a través de la resistencia del filtro.",
+        "Para desbloquearla en menos de dos minutos: extrae el depósito, saca el filtro DLSC002 y vuelve a introducir el depósito solo con agua limpia. Pulsa el botón de agua caliente (o gira la ruleta de vapor en Magnifica S) para que la bomba empuje el aire sin obstáculo alguno. Cuando salga un chorro continuo de agua, detén la salida, vuelve a cebar el filtro bajo el grifo y colócalo de nuevo."
+      ],
+      "bullets": [
+        "Escucharás cómo el sonido seco y fuerte de la bomba se vuelve grave y suave en cuanto entra agua.",
+        "Si el problema persiste sin filtro puesto, revisa que la junta negra donde encaja el depósito no esté sucia.",
+        "Recuerda que el filtro debe estar siempre sumergido; si queda por encima del nivel mínimo varios días, vuelve a cebarlo."
+      ]
+    },
+    {
+      "id": "cuando-cambiar-y-descalcificar",
+      "heading": "Cuándo cambiar el DLSC002 y compatibilidad con agua de ósmosis",
+      "level": 2,
+      "paragraphs": [
+        "De'Longhi recomienda sustituir el cartucho DLSC002 cada 2 meses o tras filtrar unos 50 litros de agua. A diferencia de otros fabricantes que estiran la vida a 3 meses, un volumen de resina compacto se satura antes en zonas de agua dura, y dejarlo más tiempo favorece que la cal pase a la caldera.",
+        "Si ya cuentas con un sistema de ósmosis inversa en tu cocina que entrega agua por debajo de 40–50 ppm de TDS, no es obligatorio usar el DLSC002: basta con desactivar la opción 'Filtro de agua' en el menú y configurar la dureza de la cafetera en el nivel 1 (agua blanda)."
+      ],
+      "bullets": [
+        "Retira siempre el filtro DLSC002 del depósito antes de ejecutar cualquier descalcificación con EcoDecalk.",
+        "No reutilices el agua del depósito si la cafetera va a estar parada más de una semana en verano.",
+        "Guarda los cartuchos de repuesto en su bolsa sellada lejos de fuentes de calor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir y mantener tu filtro De'Longhi sin sustos",
+    "paragraphs": [
+      "El cartucho original De'Longhi DLSC002 ofrece la densidad exacta de resina y carbón para que la bomba de tu cafetera trabaje sin sobreesfuerzos. Comprar packs de 2 o 3 unidades suele reducir el precio unitario por debajo de los 9 €/$.",
+      "Dedica 45 segundos en cada cambio a cebarlo bajo el grifo por el agujero superior y sumergirlo boca abajo antes de encajarlo: ese pequeño gesto elimina prácticamente el 100 % de los bloqueos de bomba y errores de circuito vacío."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El filtro De'Longhi DLSC002 sirve para la cafetera Dedica EC685?",
+      "answer": "Sí, es compatible con el depósito de la De'Longhi Dedica (EC680/EC685/EC885) y con prácticamente toda la gama Magnifica, Dinamica, Eletta y Autentica. Asegúrate únicamente de empujarlo bien en el alojamiento redondo del fondo."
+    },
+    {
+      "question": "¿Por qué flotan las bolitas o salen puntitos negros al purgar el filtro?",
+      "answer": "Son finos microscópicos de carbón activado que se desprenden del cartucho nuevo durante el transporte. Es completamente normal e inofensivo; por eso la marca indica desechar los primeros 500 ml de agua purgada antes de preparar café."
+    },
+    {
+      "question": "¿Puedo descalcificar la cafetera con el filtro DLSC002 puesto?",
+      "answer": "Nunca. El ácido láctico del descalcificador destruye instantáneamente la resina de intercambio iónico del filtro y deja residuos atrapados dentro. Debes retirarlo siempre antes de iniciar el ciclo de descalcificación y volver a colocarlo tras el aclarado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-cafeteras-superautomaticas-espresso",
+    "philips-saeco-aquaclean-ca6903-analisis",
+    "como-activar-philips-aquaclean-sin-error-8-filtros",
+    "mejores-filtros-agua-frigorificos-refrigeradores"
+  ]
+}

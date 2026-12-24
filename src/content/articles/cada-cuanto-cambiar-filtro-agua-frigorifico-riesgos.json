@@ -1,0 +1,218 @@
+{
+  "id": 80,
+  "slug": "cada-cuanto-cambiar-filtro-agua-frigorifico-riesgos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-refrigerador",
+  "title": "Cada Cuánto Cambiar el Filtro del Frigorífico y Qué Pasa si No lo Haces",
+  "metaDescription": "Riesgos reales de saturación de carbón, caída de presión en la válvula solenoide y proliferación bacteriana al estirar el filtro más de 6 meses.",
+  "primaryKeyword": "cada cuanto cambiar filtro agua frigorifico y que pasa si no se cambia",
+  "secondaryKeywords": [
+    "cada cuanto cambiar filtro agua frigorifico y que pasa si no se cambia guia",
+    "filtros refrigerador mantenimiento",
+    "Waterdrop NSF Compatible solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: cada cuanto cambiar filtro agua frigorifico y que pasa si no se cambia.",
+  "amazonBrandsModels": [
+    "Waterdrop NSF Compatible",
+    "Samsung DA29-00020B"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Intervalo 6 meses / 1,135 L (300 gal)",
+    "compatibleSystems": "Frigoríficos americanos Samsung, LG, Bosch, Whirlpool y GE",
+    "micronRating": "0.5 µm (bloque de carbón activo certificado)",
+    "certifications": "NSF/ANSI 42 y 53",
+    "serviceLife": "Máximo 6 meses independientemente del volumen"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1477,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El filtro de agua del frigorífico debe cambiarse cada 6 meses o al alcanzar su límite de litros (habitualmente 1,135 L), lo que ocurra primero. Si lo estiras más allá de ese plazo, el carbón activo se satura y deja pasar cloro y contaminantes, cae la presión hacia el dispensador y la válvula solenoide, aparecen cubitos de hielo pequeños o turbios y se forma biofilm bacteriano en el cartucho húmedo.",
+  "comparisonTable": {
+    "caption": "Evolución del filtro de frigorífico según el tiempo de uso",
+    "headers": [
+      "Estado del cartucho",
+      "Tiempo de uso",
+      "Calidad de filtración",
+      "Impacto mecánico en nevera"
+    ],
+    "rows": [
+      [
+        "Óptimo",
+        "0 – 4 meses",
+        "Retención >95% de cloro y sedimentos",
+        "Caudal fluido y hielos cristalinos"
+      ],
+      [
+        "Envejecido",
+        "5 – 6 meses",
+        "Capacidad de adsorción al límite",
+        "Ligera pérdida de caudal en dispensador"
+      ],
+      [
+        "Saturado (riesgo)",
+        "7 – 12 meses",
+        "Paso directo de cloro o desorción",
+        "Sobreesfuerzo de válvula solenoide y hielo pequeño"
+      ],
+      [
+        "Crítico (biofilm)",
+        "> 12 meses",
+        "Posible contaminación microbiológica interna",
+        "Riesgo de obstrucción total o fuga por juntas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Waterdrop Filtro Compatible NSF para Frigorífico",
+      "badge": "Alternativa Económica Certificada",
+      "bestFor": "Usuarios que quieren mantener el cambio estricto cada 6 meses sin gastar de más",
+      "technology": "Bloque de carbón activo de cáscara de coco de 0.5 micras",
+      "certifications": "NSF/ANSI 42 y 372",
+      "capacityOrLife": "6 meses o 1,135 litros (300 galones)",
+      "priceRange": "18–28 €/$ (pack 2 o 3 uds)",
+      "keySpecs": [
+        "Disponible para códigos Samsung, LG, Bosch, Whirlpool y Beko",
+        "Encastre de precisión con juntas tóricas dobles",
+        "Incluye pegatinas mensuales para recordar la fecha de relevo",
+        "Coste por cambio hasta un 50% inferior al original"
+      ],
+      "pros": [
+        "Permite cumplir el calendario de 6 meses sin resentir el bolsillo",
+        "Certificación NSF real frente a clones genéricos sin probar",
+        "Caudal estable que no frena el fabricador de hielo"
+      ],
+      "cons": [
+        "Hay que verificar exactamente el código OEM de tu nevera antes de pedir",
+        "Requiere purgar 10–15 litros tras instalar para eliminar polvo de carbón"
+      ],
+      "analysis": "La razón principal por la que muchas familias dejan el filtro del frigorífico puesto durante más de un año es el precio elevado del cartucho original de la marca. Los filtros compatibles Waterdrop con certificación NSF/ANSI 42 resuelven esa barrera económica ofreciendo packs múltiples a un precio muy competitivo por unidad. Emplean carbón bloque de cáscara de coco capaz de retener el cloro, los olores y las partículas en suspensión sin restringir el caudal necesario para que el fabricador automático llene la bandeja de cubitos a tiempo. Siempre que elijas la referencia exacta correspondiente a tu modelo de refrigeradora, obtendrás un ajuste estanco y seguro.",
+      "queryES": "Waterdrop filtro agua frigorifico compatible NSF",
+      "queryUS": "Waterdrop refrigerator water filter NSF certified"
+    },
+    {
+      "name": "Samsung DA29-00020B Original (HAF-CIN)",
+      "badge": "Recambio Original OEM",
+      "bestFor": "Neveras Samsung en garantía oficial o usuarios que solo montan piezas de fábrica",
+      "technology": "Bloque de carbón sinterizado de alta densidad",
+      "certifications": "NSF/ANSI 42 y 53",
+      "capacityOrLife": "6 meses o 1,135 litros",
+      "priceRange": "38–52 €/$",
+      "keySpecs": [
+        "Compatibilidad garantizada con serie HAF-CIN / DA29-00020B",
+        "Reducción certificada de cloro, plomo, mercurio y quistes",
+        "Válvula interna calibrada para la presión exacta de Samsung",
+        "Instalación por giro de un cuarto de vuelta"
+      ],
+      "pros": [
+        "Cero riesgo de incompatibilidad de patillas o fugas en el cabezal",
+        "Certificación NSF 53 más amplia contra metales pesados",
+        "Protege la validez de la garantía en frigoríficos nuevos"
+      ],
+      "cons": [
+        "Precio por unidad sensiblemente superior al compatible",
+        "Existen falsificaciones en internet si no se compra en vendedor oficial"
+      ],
+      "analysis": "El cartucho original Samsung DA29-00020B (HAF-CIN) marca el estándar de calidad en filtración para frigoríficos side-by-side clásicos de la firma coreana. Además de eliminar el sabor a cloro bajo la norma NSF 42, cuenta con certificación NSF 53 para reducir contaminantes relacionados con la salud como plomo y quistes parasitarios. Su válvula interna está calibrada con exactitud para evitar golpes de ariete en el circuito de agua frío de la nevera. Si tu frigorífico es nuevo y está en periodo de garantía, montar el repuesto original evita cualquier discusión con el servicio técnico si surge una avería en el dispensador.",
+      "queryES": "Samsung DA29-00020B filtro original",
+      "queryUS": "Samsung DA29-00020B genuine water filter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-limite-6-meses-aunque-bebas-poco",
+      "heading": "Por qué el límite es de 6 meses aunque consumas poca agua",
+      "level": 2,
+      "paragraphs": [
+        "Una duda frecuente es si hace falta cambiar el filtro cada seis meses cuando en casa viven pocas personas y apenas se usa el dispensador de la nevera. La respuesta técnica es afirmativa: los fabricantes fijan un doble límite —volumen en litros o tiempo máximo de seis meses— por motivos higiénicos, no solo por saturación química.",
+        "Cuando un cartucho de carbón activo pasa meses húmedo y en reposo dentro del frigorífico, el agua estancada en su interior pierde el cloro residual que la protegía de microorganismos. Si apenas circula agua nueva, los poros del carbón pueden convertirse en un refugio para bacterias inofensivas del ambiente que terminan formando una biopelícula (biofilm) viscosa que altera el sabor y el olor del hielo."
+      ],
+      "bullets": [
+        "La regla de los 6 meses protege frente al crecimiento bacteriano por estancamiento.",
+        "La regla de los 1,135 litros protege frente a la saturación física del carbón.",
+        "El testigo LED rojo del frigorífico suele contar solo tiempo transcurrido (180 días), no litros reales."
+      ],
+      "callout": {
+        "label": "Dato Clave de Mantenimiento",
+        "text": "Si te vas de vacaciones más de tres semanas y desconectas o no usas el dispensador, purga al menos 5 litros de agua al regresar antes de consumir hielo."
+      }
+    },
+    {
+      "id": "riesgos-mecanicos-y-de-salud-al-estirar-el-filtro",
+      "heading": "Qué pasa realmente si no cambias el filtro del frigorífico a tiempo",
+      "level": 2,
+      "paragraphs": [
+        "Estirar el cartucho durante un año o más genera consecuencias tanto en la calidad del agua como en la salud mecánica del electrodoméstico. En primer lugar, los sedimentos microscópicos de la red pública (cal, óxido, limos) van taponando la superficie exterior del bloque de carbón. Esto provoca una caída brusca de presión en el conducto.",
+        "Esa pérdida de caudal obliga a la válvula solenoide de entrada a trabajar forzada durante más tiempo para llenar la cubitera. El síntoma más habitual en casa es empezar a ver cubitos huecos, pequeños o deformados, acompañados de un chorro muy débil en el dispensador de la puerta."
+      ],
+      "bullets": [
+        "Desorción: un carbón saturado puede liberar de golpe parte de las impurezas retenidas si cambia la presión o temperatura.",
+        "Fugas en el cabezal: la junta tórica reseca o deformada por exceso de presión diferencial puede empezar a gotear dentro de la nevera.",
+        "Avería en la válvula solenoide o en el tubo congelado del fabricador de hielo por flujo insuficiente."
+      ]
+    },
+    {
+      "id": "como-saber-si-toca-cambio-antes-de-tiempo",
+      "heading": "Señales inequívocas de que tu filtro ya está saturado",
+      "level": 2,
+      "paragraphs": [
+        "No siempre conviene esperar a que la luz del panel frontal cambie a rojo o naranja. Si vives en una zona con tuberías antiguas o agua con mucha cal y turbidez tras obras en la calle, un filtro puede colmatarse en apenas tres o cuatro meses.",
+        "Presta atención a tres pistas cotidianas: el regreso del sabor u olor a cloro en el primer vaso de la mañana, un tiempo de llenado notablemente más lento en el vaso o hielo con aspecto blanquecino y olor extraño al derretirse."
+      ],
+      "bullets": [
+        "Caída superior al 30% en la velocidad del chorro del dispensador.",
+        "Cubitos de hielo más pequeños de lo normal o pegados entre sí en el cajón.",
+        "Sabor metálico o a piscina en el agua fría."
+      ]
+    },
+    {
+      "id": "guia-rapida-sustitucion-y-purga",
+      "heading": "Pasos correctos al instalar el filtro nuevo y reiniciar el aviso",
+      "level": 2,
+      "paragraphs": [
+        "Al sustituir el cartucho, retira el tapón protector del nuevo filtro sin tocar las juntas tóricas con las manos sucias. Insértalo recto y gíralo suavemente hasta el tope (habitualmente un cuarto de vuelta) para que las válvulas internas abran por completo.",
+        "Justo después, purga entre 8 y 12 litros de agua por el dispensador de forma intermitente (dejando reposar un minuto cada par de litros) hasta que salga totalmente transparente y sin burbujas de aire ni polvillo negro de carbón. Por último, mantén pulsado el botón de reset del panel durante 3 segundos para reiniciar el contador de 6 meses."
+      ],
+      "bullets": [
+        "Desecha las dos primeras tandas de cubitos de hielo tras el cambio.",
+        "Comprueba con una servilleta seca alrededor del cabezal que no haya microfugas tras 10 minutos.",
+        "Anota la fecha con rotulador en el lateral del cartucho si tu modelo no tiene testigo digital."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con el recambio de tu frigorífico",
+    "paragraphs": [
+      "Nunca compres un filtro de nevera fijándote únicamente en la marca del electrodoméstico. Extrae el cartucho actual, anota el código exacto impreso en la etiqueta (por ejemplo DA29-00020B, DA97-17376B o LT1000P) y verifica que el recambio —sea original o compatible certificado NSF— coincida exactamente con esa referencia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo quitar el filtro y usar el frigorífico sin cartucho?",
+      "answer": "Depende del modelo. Algunos frigoríficos modernos tienen una válvula automática de bypass que permite el paso de agua sin filtro, mientras que otros requieren un tapón bypass específico de la marca. Sin embargo, usar el equipo sin filtro expone la válvula solenoide y los conductos finos a sedimentos y cal."
+    },
+    {
+      "question": "¿Por qué sale agua negra o gris justo después de cambiar el filtro?",
+      "answer": "Es completamente normal durante los primeros litros. Se trata de finas partículas sueltas de carbón activo que se desprenden durante el transporte y se arrastran en la primera puesta en marcha. Purga 10 litros de agua hasta que salga cristalina."
+    },
+    {
+      "question": "¿Los filtros compatibles dañan la nevera o anulan la garantía?",
+      "answer": "Un filtro compatible certificado NSF con ajuste exacto no daña el frigorífico. No obstante, si el electrodoméstico está dentro de la garantía oficial del fabricante y sufres una avería en el circuito de agua, la marca podría exigir que hubiera montado un recambio original para cubrir la reparación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-frigorificos-refrigeradores",
+    "samsung-da29-00020b-haf-cin-analisis-compatibles",
+    "lg-lt1000p-adq74793501-analisis-compatibles",
+    "bosch-ultraclarity-pro-borplftr50-11032531-analisis"
+  ]
+}

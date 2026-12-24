@@ -1,0 +1,195 @@
+{
+  "id": 68,
+  "slug": "por-que-agua-zerowater-sabe-acida-olor-pescado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "jarras-dispensadores",
+  "title": "Por Qué el Agua ZeroWater Huele a Pescado o Sabe Agria al Agotarse",
+  "metaDescription": "La química detrás de la saturación de resinas de intercambio iónico de lecho mixto y cómo evitarlo vigilando el umbral exacto de 006 ppm.",
+  "primaryKeyword": "por que el agua de zerowater huele a pescado o sabe agria",
+  "secondaryKeywords": [
+    "por que el agua de zerowater huele a pescado o sabe agria guia",
+    "jarras dispensadores mantenimiento",
+    "ZeroWater ZR-001 solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: por que el agua de zerowater huele a pescado o sabe agria.",
+  "amazonBrandsModels": [
+    "ZeroWater ZR-001",
+    "HM Digital TDS-EZ"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "ZeroWater 5-Stage Ion Exchange (ZR-001)",
+    "compatibleSystems": "Todas las jarras y dispensadores ZeroWater",
+    "micronRating": "Resina de lecho mixto (000 ppm TDS)",
+    "certifications": "NSF/ANSI 42 y 53 (reducción de plomo y cromo)",
+    "serviceLife": "Hasta llegar a 006 ppm en el medidor TDS"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1378,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El agua de una jarra ZeroWater adquiere olor a pescado y sabor agrio o ácido cuando su resina de intercambio iónico de lecho mixto se satura por completo. En ese punto, los aniones y aminas retenidos se liberan de golpe al agua filtrada y el pH cae bruscamente. Para evitarlo, mide el agua filtrada semanalmente y sustituye el cartucho ZR-001 en cuanto el medidor TDS alcance exactamente 006 ppm, nunca esperes a notar mal sabor.",
+  "comparisonTable": {
+    "caption": "Guía de interpretación del medidor TDS en jarras ZeroWater y estado del cartucho",
+    "headers": [
+      "Lectura TDS filtrada",
+      "Estado de la resina mixta",
+      "Sabor y pH esperado",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "000 – 001 ppm",
+        "Resina nueva al 100%",
+        "Agua ultrapura neutra (pH ~6.5–7.0)",
+        "Seguir usando con normalidad"
+      ],
+      [
+        "002 – 005 ppm",
+        "Inicio de agotamiento de la etapa final",
+        "Sabor aún limpio y correcto",
+        "Tener recambio ZR-001 listo en casa"
+      ],
+      [
+        "006 ppm (Umbral límite)",
+        "Saturación crítica inminente",
+        "Posible ligero toque ácido",
+        "CAMBIAR EL FILTRO DE INMEDIATO"
+      ],
+      [
+        "010 – 050+ ppm",
+        "Colapso de resina (efecto dumping)",
+        "Olor a pescado (aminas) y sabor agrio",
+        "Desechar agua, lavar jarra y cambiar filtro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ZeroWater ZR-001",
+      "badge": "Recambio Oficial 5 Etapas",
+      "bestFor": "Usuarios de jarras y dispensadores ZeroWater que necesitan reponer cartuchos antes de cruzar los 006 ppm.",
+      "technology": "Filtración de 5 etapas con carbón activado + resina de intercambio iónico de lecho mixto",
+      "certifications": "NSF/ANSI 53 (plomo, cromo y PFOA/PFOS) y NSF/ANSI 42",
+      "capacityOrLife": "Variable según dureza: 60–150 litros (hasta marcar 006 ppm)",
+      "priceRange": "28–42 €/$ (pack de 2 o 3 unidades)",
+      "keySpecs": [
+        "Único filtro de jarra capaz de reducir el TDS a 000 ppm (agua grado laboratorio)",
+        "5 etapas secuenciales: malla gruesa, distribuidor de espuma, carbón/oxidación, resina mixta y membrana final",
+        "Compatible con toda la gama de jarras (6, 10, 12 tazas) y dispensadores ZeroWater",
+        "Rosca estanca inferior que evita fugas de agua sin filtrar al depósito"
+      ],
+      "pros": [
+        "Elimina el 99.6% de los sólidos disueltos totales, incluyendo cal, nitratos y metales pesados",
+        "Ideal para proteger cafeteras espresso, planchas o acuarios si no tienes ósmosis",
+        "Certificación NSF 53 real frente a contaminantes químicos complejos"
+      ],
+      "cons": [
+        "En aguas muy duras (>350 ppm) el cartucho se agota en apenas 2 o 3 semanas",
+        "Exige disciplina midiendo el TDS para no sufrir el sabor ácido al saturarse"
+      ],
+      "analysis": "El cartucho ZeroWater ZR-001 no es un filtro convencional de carbón; es una columna de desionización doméstica. Su secreto está en la cuarta etapa: una mezcla densa de resinas catiónicas y aniónicas (lecho mixto) que intercambia cada ion positivo por hidrógeno (H+) y cada ion negativo por hidroxilo (OH-), formando agua pura (H2O) con lectura 000 ppm. El precio de esa pureza extrema es que, una vez agotada su capacidad de intercambio, no se degrada poco a poco como un filtro Brita: colapsa de forma abrupta. Tener un pack de recambios ZR-001 a mano evita apurar el cartucho hasta el punto del olor a pescado.",
+      "queryES": "ZeroWater ZR-001 filtros recambio",
+      "queryUS": "ZeroWater ZR-001 replacement filter"
+    },
+    {
+      "name": "HM Digital TDS-EZ",
+      "badge": "Medidor TDS de Referencia",
+      "bestFor": "Usuarios que perdieron el medidor incluido con la jarra ZeroWater o desean comprobar también su agua de red y ósmosis.",
+      "technology": "Sensor electrónico de conductividad eléctrica con compensación de temperatura",
+      "certifications": "Calibrado de fábrica a 342 ppm NaCl",
+      "capacityOrLife": "Pilas de botón reemplazables (más de 1,000 horas de uso)",
+      "priceRange": "15–22 €/$",
+      "keySpecs": [
+        "Rango de medición de 0 a 9,990 ppm con resolución de 1 ppm",
+        "Función Hold para congelar la lectura en pantalla al sacar el lápiz del vaso",
+        "Autoapagado tras 10 minutos de inactividad para conservar batería",
+        "Diseño compacto con capuchón protector sumergible"
+      ],
+      "pros": [
+        "Lectura instantánea y precisa para vigilar el umbral exacto de 006 ppm",
+        "Sirve también para medir el agua de entrada de tu grifo y calcular cuánto durará cada filtro",
+        "Mucho más resistente a salpicaduras que los medidores básicos de regalo"
+      ],
+      "cons": [
+        "No mide bacterias ni pesticidas no iónicos (solo sólidos disueltos)",
+        "No incluye retroiluminación de pantalla en el modelo EZ básico"
+      ],
+      "analysis": "Si usas ZeroWater, un medidor TDS fiable no es un accesorio opcional: es el indicador de combustible de tu jarra. El HM Digital TDS-EZ es el estándar de la industria en análisis doméstico por su estabilidad frente a los cambios de temperatura del agua. Además de avisarte al instante cuando el agua filtrada sube de 000 a 006 ppm, te permite medir el agua sin filtrar de tu grifo: si tu red marca 400 ppm, sabrás de antemano que un filtro ZR-001 te durará unos 50–60 litros, mientras que con 100 ppm superará los 150 litros.",
+      "queryES": "HM Digital TDS-EZ medidor",
+      "queryUS": "HM Digital TDS-EZ meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-resina-lecho-mixto-y-olor-pescado",
+      "heading": "La química detrás del olor a pescado y el sabor agrio",
+      "level": 2,
+      "paragraphs": [
+        "El característico olor a pescado o marisco en un filtro ZeroWater agotado no significa que haya entrado nada podrido en tu agua; es una reacción química clásica de las resinas de intercambio aniónico de base fuerte. Estas resinas contienen grupos funcionales de aminas cuaternarias (compuestos nitrogenados derivados del amoníaco) adheridos a microesferas de polímero.",
+        "Cuando la resina llega al 100 % de su capacidad de carga en un entorno ácido o saturado, ocurre un fenómeno conocido como 'dumping' (descarga repentina). Las sales que entran con mayor afinidad desplazan a los ácidos débiles acumulados (como el ácido carbónico o silícico) y liberan trazas de trimetilamina, el compuesto orgánico responsable directo del olor a pescado, junto con un desplome del pH hacia valores ácidos (4.5–5.5) que produce ese sabor agrio en la lengua."
+      ],
+      "bullets": [
+        "El sabor ácido aparece porque la resina catiónica sigue soltando iones H+ mientras la aniónica ya se saturó y dejó de neutralizarlos.",
+        "El olor a pescado proviene de trazas de aminas liberadas por la resina aniónica agotada o por degradación térmica."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Si dejas el filtro ZeroWater expuesto al calor o al sol sobre la encimera, las aminas de la resina se degradan mucho más rápido y el olor a pescado puede aparecer incluso antes de llegar a 006 ppm."
+      }
+    },
+    {
+      "id": "por-que-el-umbral-exacto-es-006-ppm",
+      "heading": "Por qué ZeroWater fija el límite en 006 ppm y no en 050 ppm",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una ósmosis inversa donde 030 o 050 ppm siguen siendo un agua excelente y segura, en ZeroWater la lectura de 006 ppm marca el punto de inflexión de la curva de saturación. Mientras el filtro está sano, entrega 000 ppm constantes. En cuanto la columna de resina se llena hasta el fondo, el TDS empieza a subir rápido: pasa de 001 a 006 ppm en pocos litros, y de 006 a 050 ppm en apenas una o dos jarras.",
+        "Por eso el fabricante establece 006 ppm como señal obligatoria de reemplazo: es la última ventana de seguridad antes de que empiece la liberación ácida y el olor desagradable."
+      ],
+      "bullets": [
+        "Mide el agua cada 4 o 5 días si vives en zona de agua dura (>250 ppm de entrada).",
+        "No midas el primer chorro si la jarra lleva días parada; llena un vaso limpio y sumerge la punta del medidor TDS hasta la marca."
+      ]
+    },
+    {
+      "id": "como-prolongar-vida-filtro-zerowater",
+      "heading": "Cómo alargar la vida de tus filtros ZeroWater y quitar el olor si ya ocurrió",
+      "level": 2,
+      "paragraphs": [
+        "Si el filtro ya se saturó y dejó olor en la jarra, tira el agua acumulada, desecha el cartucho antiguo y lava todo el cuerpo y el embudo con agua tibia, jabón neutro y un chorrito de vinagre o ácido cítrico para eliminar cualquier resto de aminas adheridas al plástico. Nunca intentes 'lavar' o regenerar el cartucho con sal o vinagre en casa."
+      ],
+      "bullets": [
+        "Guarda siempre la jarra dentro del frigorífico: el frío ralentiza la degradación de la resina y mejora el sabor.",
+        "Aprieta el filtro correctamente en su rosca para que el agua sin filtrar no se cuele por los bordes (bypass), lo cual dispararía el TDS aunque el filtro sea nuevo.",
+        "En zonas de agua extremadamente dura (>400 ppm), considera prefiltrar con una jarra de carbón económica o pasar directamente a un equipo de ósmosis inversa, cuyo coste por litro será mucho menor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es peligroso beber por error agua de ZeroWater cuando ya sabe agria?",
+      "answer": "Tomar un sorbo accidental no suele provocar intoxicación grave, pero no debes seguir bebiendo esa agua. Al saturarse, el filtro puede estar liberando concentraciones elevadas de ácidos, nitratos o metales pesados previamente retenidos en la resina. Desecha el agua y cambia el cartucho."
+    },
+    {
+      "question": "¿Por qué mi filtro nuevo de ZeroWater huele raro desde el primer día?",
+      "answer": "Si un cartucho recién abierto huele ligeramente a plástico o resina en las primeras dos jarras, suele deberse a humedad residual de fábrica o falta de purgado. Descarta las dos primeras cargas completas de agua; si tras 3 litros persiste el olor a pescado, el filtro pudo sufrir calor extremo en el transporte y conviene solicitar reemplazo."
+    },
+    {
+      "question": "¿Cuántos litros dura realmente un filtro ZeroWater ZR-001?",
+      "answer": "Depende totalmente del TDS de tu grifo. Con agua blanda (50–100 ppm) puede superar los 150 litros. Con agua media (200 ppm) dura unos 75–95 litros. Con agua muy dura (400+ ppm) puede saturarse en apenas 35–45 litros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-jarras-filtrantes-agua-calidad-precio",
+    "mejores-dispensadores-agua-filtrada-nevera-oficina",
+    "mejores-jarras-filtrantes-cristal-vidrio-borosilicato",
+    "brita-marella-marella-xl-analisis"
+  ]
+}

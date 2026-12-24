@@ -1,0 +1,213 @@
+{
+  "id": 184,
+  "slug": "que-filtro-agua-usar-maquinas-hielo-portatiles-encimera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-cafeteras-electrodomesticos",
+  "title": "Qué Agua Filtrada Usar en Máquinas de Hielo Portátiles de Encimera",
+  "metaDescription": "Cómo evitar cubitos opacos, incrustaciones en los dedos evaporadores metálicos y biofilm usando agua filtrada correctamente.",
+  "primaryKeyword": "que agua y filtro usar en maquinas de hacer hielo portatiles",
+  "secondaryKeywords": [
+    "que agua y filtro usar en maquinas de hacer hielo portatiles guia",
+    "filtros cafeteras electrodomesticos mantenimiento",
+    "Brita Maxtra Pro Limescale solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: que agua y filtro usar en maquinas de hacer hielo portatiles.",
+  "amazonBrandsModels": [
+    "Brita Maxtra Pro Limescale",
+    "Waterdrop Chubby"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Agua baja en CaCO₃ (< 80 ppm) + sin cloro",
+    "compatibleSystems": "Máquinas de hielo tipo bala (bullet) y nuggets (Opal, Cecotec, Kostklip, Govee)",
+    "micronRating": "Carbón activado + resina antical (o ósmosis inversa)",
+    "certifications": "Uso alimentario libre de cloro y metales",
+    "serviceLife": "Cambio de filtro cada 4–8 semanas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "9 min de lectura",
+  "wordCount": 1696,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para una máquina de hielo portátil de encimera debes usar agua filtrada sin cloro y con dureza baja o media-baja (entre 30 y 80 ppm de CaCO₃), obtenida mediante una jarra antical (como Brita Maxtra Pro Limescale o Waterdrop Chubby) o mediante ósmosis inversa remineralizada. Evita el agua del grifo dura (forma sarro en los dedos evaporadores) y evita el agua destilada pura al 100 % si el fabricante usa sensores ópticos o conductivos de nivel.",
+  "comparisonTable": {
+    "caption": "Comportamiento de cada tipo de agua en máquinas de hielo portátiles de encimera",
+    "headers": [
+      "Tipo de Agua",
+      "Claridad del Hielo",
+      "Riesgo de Sarro / Cal",
+      "Compatibilidad con Sensores",
+      "Recomendación"
+    ],
+    "rows": [
+      [
+        "Grifo sin filtrar (> 150 ppm)",
+        "Opaco / centro blanco y polvo al derretirse",
+        "Muy alto (atasca bomba y dedos metálicos)",
+        "Compatible",
+        "No recomendada"
+      ],
+      [
+        "Jarra filtrante antical (50–90 ppm)",
+        "Bastante transparente y sin sabor a cloro",
+        "Bajo (protege el evaporador)",
+        "100 % compatible",
+        "Ideal calidad-precio"
+      ],
+      [
+        "Ósmosis inversa (15–40 ppm)",
+        "Máxima transparencia y dureza estable",
+        "Casi nulo",
+        "Compatible (salvo sensores conductivos extremos)",
+        "Excelente opción"
+      ],
+      [
+        "Agua destilada pura (< 2 ppm)",
+        "Muy transparente, pero congela distinto",
+        "Nulo",
+        "Puede dar falso error de 'depósito vacío'",
+        "Consultar manual antes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Brita Maxtra Pro Limescale Expert (Pack Cartuchos Antical)",
+      "badge": "Mejor Protección Antical",
+      "bestFor": "Zonas de agua dura donde los cubitos salen blancos y con posos",
+      "technology": "Carbón activado de coco + resina de intercambio iónico reforzada (+50 % antical)",
+      "certifications": "Norma alimentaria europea / BPA-Free",
+      "capacityOrLife": "100–150 litros o 4 semanas por cartucho",
+      "priceRange": "24–32 €/$ (pack 4 uds)",
+      "keySpecs": [
+        "Formulación específica Limescale Expert con mayor proporción de resina antical",
+        "Elimina cloro, plomo, cobre y reduce drásticamente la dureza temporal",
+        "Compatible con jarras Brita Marella, Style, Aluna y Flow",
+        "Flujo rápido para rellenar depósitos de 1,5 a 2 litros sin esperas"
+      ],
+      "pros": [
+        "Evita la costra blanca en los dedos de acero inoxidable o cobre niquelado",
+        "Elimina el olor a lejía que se concentra al derretirse el hielo en bebidas",
+        "Muy fácil de encontrar en cualquier supermercado o tienda online"
+      ],
+      "cons": [
+        "En aguas extremadamente duras (> 25 °dH) dura unas 3 semanas antes de saturarse",
+        "Requiere jarra compatible (no incluye la jarra en el pack de recambios)"
+      ],
+      "analysis": "El cartucho Brita Maxtra Pro Limescale Expert es la solución más práctica si no tienes ósmosis inversa en casa y utilizas tu máquina de hielo portátil a diario. Frente al cartucho estándar Pure Performance, esta versión aumenta significativamente la proporción de resina intercambiadora frente al carbón, priorizando la captura de calcio y magnesio. En una máquina de hielo portátil, el agua sobrante que no se congela en la bandeja vuelve a recircular al depósito inferior: ciclo tras ciclo, los minerales que el hielo rechaza al cristalizar se van concentrando en la cubeta. Si partes de agua del grifo a 250 ppm, en pocos ciclos la bandeja supera los 500 ppm y precipita sarro sólido sobre el evaporador.",
+      "queryES": "brita maxtra pro limescale expert pack",
+      "queryUS": "brita maxtra pro limescale expert cartridges"
+    },
+    {
+      "name": "Waterdrop Chubby (Jarra Filtrante 2,3L de Larga Duración)",
+      "badge": "Menor Coste por Litro",
+      "bestFor": "Quienes fabrican hielo a diario en verano y no quieren cambiar filtro cada mes",
+      "technology": "Fibra de carbón activado japonés (ACF) + resina de intercambio iónico",
+      "certifications": "NSF/ANSI 42 y 372 (libre de plomo y materiales seguros)",
+      "capacityOrLife": "757 litros (200 galones) o hasta 3 meses por cartucho",
+      "priceRange": "32–42 €/$ (jarra + 1 filtro)",
+      "keySpecs": [
+        "Capacidad filtrante 5 veces superior a una jarra convencional",
+        "Caudal muy rápido de 0,3 L/min gracias a la fibra de carbón ACF",
+        "Tapa de madera o polipropileno con indicador LED de vida útil",
+        "Reduce cloro, metales pesados, PFOA/PFOS y turbidez"
+      ],
+      "pros": [
+        "Un solo cartucho dura hasta 3 meses preparando hielo y agua fría",
+        "Filtra casi al instante: llenas la máquina de hielo en un par de minutos",
+        "Coste por litro filtrado muy inferior al de los cartuchos mensuales"
+      ],
+      "cons": [
+        "Su reducción de cal (dureza) es moderada frente a un cartucho antical específico o una ósmosis",
+        "Los recambios WD-PF-01A Plus solo se consiguen online"
+      ],
+      "analysis": "La jarra Waterdrop Chubby destaca por su velocidad de filtrado y autonomía. Cuando una máquina de hielo portátil de 2 litros se vacía en mitad de una reunión o barbacoa, esperar 15 minutos a que una jarra lenta filtre suficiente agua resulta desesperante. Gracias a su medio de fibra de carbón activado (ACF), la Chubby entrega agua limpia y sin cloro en apenas un par de minutos y aguanta hasta 757 litros por cartucho. Es ideal para ciudades con agua blanda o media (< 150 ppm) donde el principal problema es el cloro y los sedimentos; si vives en una zona de cal extrema, combínala con descalcificaciones mensuales con ácido cítrico.",
+      "queryES": "waterdrop chubby jarra filtrante 757 litros",
+      "queryUS": "waterdrop chubby water filter pitcher"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-agua-del-grifo-dana-las-maquinas-de-hielo",
+      "heading": "Por qué el agua del grifo sin filtrar arruina el hielo y la bomba de recirculación",
+      "level": 2,
+      "paragraphs": [
+        "Una máquina de hielo portátil de encimera (tanto las de cubitos huecos tipo bala como las de hielo picado tipo nugget) funciona mediante recirculación continua: una pequeña bomba sumergida impulsa agua desde el depósito inferior hacia una bandeja superior donde unos dedos metálicos enfriados por gas refrigerante congelan el agua por capas.",
+        "Cuando el agua se congela, el cristal de hielo puro tiende a expulsar los minerales disueltos hacia el agua líquida restante. Eso significa que el agua que cae de vuelta al depósito se vuelve progresivamente más concentrada en calcio, magnesio y cloro. Si usas agua del grifo sin filtrar, en pocas horas tendrás incrustaciones blancas adheridas a los dedos evaporadores (que actúan como aislante térmico y hacen que los cubitos salgan pequeños o huecos) y sedimentos calcáreos capaces de bloquear el rotor magnético de la minibomba."
+      ],
+      "bullets": [
+        "El cloro concentrado aporta un sabor químico muy desagradable al combinarse con refrescos o cócteles.",
+        "La cal incrustada reduce la eficiencia del compresor y alarga cada ciclo de congelación de 7 minutos a más de 12 minutos.",
+        "El aire y los gases disueltos en agua sin reposar generan cubitos lechosos y opacos que se derriten más rápido."
+      ],
+      "callout": {
+        "label": "Truco para Hielo Cristalino",
+        "text": "Además de usar agua filtrada, deja reposar el agua 15 minutos en la jarra antes de verterla en la máquina para que escape el microaire disuelto; conseguirás cubitos mucho más transparentes y densos."
+      }
+    },
+    {
+      "id": "cuidado-con-el-agua-destilada-y-sensores",
+      "heading": "El peligro oculto de usar agua destilada pura al 100 %",
+      "level": 2,
+      "paragraphs": [
+        "Ante el miedo a la cal, muchos usuarios deciden comprar garrafas de agua destilada de supermercado o usar agua desionizada de plancha. Sin embargo, antes de hacerlo conviene leer el manual de tu máquina de hielo: varios modelos portátiles detectan si hay agua en la bandeja superior mediante dos electrodos metálicos que cierran un circuito por conductividad eléctrica.",
+        "El agua destilada pura tiene una conductividad casi nula (< 2 µS/cm), por lo que el sensor no 've' el agua y detiene la máquina encendiendo el testigo rojo de 'Añadir agua' aunque el depósito esté lleno hasta el borde. Además, algunos fabricantes advierten que el agua ultrapura resulta ligeramente más agresiva con ciertas soldaduras de cobre o latón internas. El punto dulce está entre 20 y 80 ppm: suficiente mineralización para que los sensores funcionen sin fallos y lo bastante baja para no dejar rastro de cal."
+      ],
+      "bullets": [
+        "Si tienes ósmosis inversa sin remineralizador y tu máquina da error de 'sin agua', mezcla 90 % agua de ósmosis con 10 % agua filtrada de jarra.",
+        "Si tu máquina usa flotador mecánico o sensor óptico infrarrojo, funcionará sin problema con agua de ósmosis."
+      ]
+    },
+    {
+      "id": "higiene-biofilm-y-descalcificacion-preventiva",
+      "heading": "Cómo evitar el biofilm (baba rosa) y limpiar el circuito cada mes",
+      "level": 2,
+      "paragraphs": [
+        "El segundo enemigo de las máquinas de hielo de encimera no es la cal, sino el biofilm: una película viscosa transparente o rosada formada por bacterias ambientales (como Serratia marcescens) y mohos que proliferan cuando el agua filtrada —a la que le hemos quitado el cloro desinfectante— permanece estancada varios días a temperatura ambiente dentro del depósito.",
+        "Por eso, si usas agua filtrada sin cloro, nunca dejes agua sobrante en la máquina cuando termines de hacer hielo. Vacía el tapón de drenaje inferior, seca la cubeta con papel de cocina limpio y deja la tapa entreabierta hasta que se evapore la humedad. Una vez al mes (o cada 15 días en verano), ejecuta el ciclo de autolimpieza usando una cucharada de ácido cítrico alimentario disuelto en agua tibia para disolver cualquier traza de cal sin dejar olor a vinagre."
+      ],
+      "bullets": [
+        "Vacía y seca el depósito siempre que no vayas a usar la máquina durante más de 24 horas.",
+        "Prefiere ácido cítrico alimentario (15 g por litro) frente al vinagre blanco para descalcificar sin olores residuales.",
+        "Limpia el filtro de rejilla plástico del fondo del depósito con un cepillo suave cada semana."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué filtro elegir según la dureza del agua de tu ciudad",
+    "paragraphs": [
+      "Si vives en una zona de agua dura o muy dura (por encima de 150 ppm o 15 °fH, como en gran parte del arco mediterráneo, Baleares o el norte de México), la prioridad absoluta es reducir el calcio antes de que entre en la máquina. Usa cartuchos específicos antical como Brita Maxtra Pro Limescale Expert o un equipo de ósmosis inversa.",
+      "En cambio, si tu agua de grifo ya es blanda (menos de 80 ppm, como en Madrid, Bogotá o Santiago de Chile en ciertas zonas), te basta con un filtro de carbón activado rápido como la jarra Waterdrop Chubby o un filtro de grifo para eliminar el cloro, los sedimentos de las tuberías y mejorar el sabor del hielo sin gastar de más."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar agua mineral embotellada en la máquina de hielo portátil?",
+      "answer": "Sí, pero fíjate en la etiqueta del residuo seco. Elige aguas de mineralización muy débil o débil (< 100 mg/L de residuo seco). Si usas agua mineral fuerte con mucho calcio y bicarbonatos, acabarás generando tanta cal en los evaporadores como con el agua del grifo."
+    },
+    {
+      "question": "¿Por qué mis cubitos salen blancos y opacos si ya uso jarra filtrante?",
+      "answer": "La opacidad se debe principalmente a las burbujas de aire microscópicas atrapadas al congelarse rápido el agua, no solo a la cal. Si además ves polvo blanco flotando cuando el hielo se derrite en el vaso, entonces el cartucho de tu jarra ya está agotado y deja pasar calcio."
+    },
+    {
+      "question": "¿Las máquinas de hielo portátiles traen filtro de agua incorporado?",
+      "answer": "La gran mayoría de modelos portátiles de encimera solo incluyen una pequeña rejilla plástica en la toma de la bomba para retener pelusas o escamas grandes, pero no filtran cloro ni cal. Algunos modelos de gama alta (como GE Profile Opal 2.0) permiten añadir un filtro interno opcional."
+    },
+    {
+      "question": "¿Puedo dejar el depósito lleno de agua filtrada toda la semana?",
+      "answer": "No es recomendable. Al eliminar el cloro con el filtro, el agua pierde su protección desinfectante y, a temperatura ambiente dentro de la cocina, puede desarrollar algas o biofilm en 48–72 horas. Llena solo lo que vayas a consumir en el día y vacía el resto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-cafeteras-superautomaticas-espresso",
+    "philips-saeco-aquaclean-ca6903-analisis",
+    "como-activar-philips-aquaclean-sin-error-8-filtros",
+    "como-instalar-cebar-filtro-delonghi-dlsc002-sin-aire"
+  ]
+}

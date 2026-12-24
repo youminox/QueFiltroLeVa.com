@@ -1,0 +1,244 @@
+{
+  "id": 204,
+  "slug": "ispring-wsp-50sl-prefiltro-sedimentos-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "filtros-ducha-hogar",
+  "title": "iSpring WSP-50SL Prefiltro de Sedimentos 50 µm: Análisis",
+  "metaDescription": "Evaluamos el prefiltro reutilizable de malla acero inoxidable con válvula de purga para eliminar arena, óxido y barro antes de tu red.",
+  "primaryKeyword": "ispring wsp-50sl prefiltro sedimentos autolimpiable analisis",
+  "secondaryKeywords": [
+    "ispring wsp-50sl prefiltro sedimentos autolimpiable analisis amazon",
+    "iSpring WSP-50SL opiniones",
+    "iSpring WSP50ARB compatibilidad"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y comprar en Amazon: iSpring WSP-50SL, iSpring WSP50ARB, Rusco Spin-Down 1\".",
+  "amazonBrandsModels": [
+    "iSpring WSP-50SL",
+    "iSpring WSP50ARB",
+    "Rusco Spin-Down 1\""
+  ],
+  "filterSpecBadge": {
+    "filterCode": "WSP-50SL (50 µm)",
+    "compatibleSystems": "Red general de entrada 1\" MNPT / 3/4\" FNPT",
+    "micronRating": "50 µm (malla acero inoxidable 316L)",
+    "certifications": "Latón sin plomo (NSF/ANSI 372), cuerpo libre de BPA",
+    "serviceLife": "Reutilizable (purga periódica cada 15–30 días)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "10 min de lectura",
+  "wordCount": 2078,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El iSpring WSP-50SL es un prefiltro de sedimentos autolimpiable tipo spin-down de 50 micras diseñado para proteger toda la instalación hidráulica del hogar frente a arena, óxido y partículas gruesas. Destaca por incorporar un rascador giratorio de silicona que limpia la malla de acero inoxidable 316L sin desmontar el vaso, y una doble rosca (1\" macho y 3/4\" hembra) que simplifica la adaptación en acometidas domésticas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: iSpring WSP-50SL frente a sus alternativas spin-down en Amazon",
+    "headers": [
+      "Modelo",
+      "Micraje de malla",
+      "Mecanismo de limpieza",
+      "Conexiones de tubería",
+      "Caudal máximo aprox."
+    ],
+    "rows": [
+      [
+        "iSpring WSP-50SL",
+        "50 µm (Acero 316L)",
+        "Válvula de purga + rascador giratorio",
+        "1\" MNPT + 3/4\" FNPT latón",
+        "75 L/min (20 GPM)"
+      ],
+      [
+        "iSpring WSP50ARB",
+        "50 µm (Acero 316L)",
+        "Purga automática programable + manual",
+        "1\" MNPT + 3/4\" FNPT latón",
+        "75 L/min (20 GPM)"
+      ],
+      [
+        "Rusco Spin-Down 1\"",
+        "100 / 60 / 150 µm (Poliéster)",
+        "Válvula de bola inferior por gravedad",
+        "1\" PVC deslizante (slip)",
+        "95 L/min (25 GPM)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "iSpring WSP-50SL",
+      "badge": "Protagonista / Mejor Equilibrio",
+      "bestFor": "Viviendas con agua de pozo o red municipal con arrastre frecuente de arena y óxido",
+      "technology": "Filtración centrífuga spin-down con malla de acero inoxidable 316L y rascador mecánico",
+      "certifications": "Latón libre de plomo conforme a NSF/ANSI 372",
+      "capacityOrLife": "Malla reutilizable (vida útil superior a 3–5 años con purgas regulares)",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Retención nominal de 50 micras",
+        "Doble rosca integrada: 1\" macho y 3/4\" hembra",
+        "Anillo rascador superior con doble labio de silicona",
+        "Manómetro opcional o puerto lateral según lote"
+      ],
+      "pros": [
+        "El rascador giratorio desprende limo y óxido adherido sin abrir la carcasa",
+        "Vaso transparente de alta resistencia para inspección visual inmediata",
+        "Elimina la compra recurrente de cartuchos de polipropileno de 50 micras"
+      ],
+      "cons": [
+        "No retiene sedimentos finos menores de 50 µm ni elimina cloro o cal disuelta",
+        "Debe protegerse de la luz solar directa para evitar proliferación de algas en el vaso"
+      ],
+      "analysis": "El iSpring WSP-50SL resuelve el punto débil habitual de los prefiltros spin-down convencionales: la película pegajosa de arcilla o hierro oxidado que no se desprende solo abriendo la válvula inferior. Su cabezal integra una perilla superior que hace girar unas escobillas alrededor de la malla cilíndrica de 50 micras mientras se purga el agua hacia un desagüe o cubo. Gracias a su doble mecanizado en latón sin plomo (1\" MNPT exterior y 3/4\" FNPT interior), encaja en la mayoría de acometidas residenciales de España y Latinoamérica mediante adaptadores estándar de rosca BSP/NPT con cinta de PTFE. Trabaja con una pérdida de carga mínima incluso con dos duchas y la lavadora funcionando simultáneamente, protegiendo las electroválvulas, los aireadores de los grifos, el calentador y las membranas de ósmosis inversa aguas abajo.",
+      "queryES": "iSpring WSP-50SL prefiltro sedimentos",
+      "queryUS": "iSpring WSP-50SL spin down sediment filter"
+    },
+    {
+      "name": "iSpring WSP50ARB",
+      "badge": "Automatización Total",
+      "bestFor": "Instalaciones en cuartos técnicos o segundas residencias con mucha carga de sólidos",
+      "technology": "Spin-down de 50 µm con actuador motorizado programable de retrolavado",
+      "certifications": "Latón sin plomo, electrónica sellada IP65",
+      "capacityOrLife": "Malla 316L permanente + módulo de purga programable (batería o 110–240V)",
+      "priceRange": "150–190 €/$",
+      "keySpecs": [
+        "Intervalos de purga configurables (días) y duración en segundos",
+        "Misma malla de acero inoxidable 316L de 50 µm",
+        "Incluye batería de respaldo frente a cortes eléctricos",
+        "Caudal nominal de hasta 20 GPM (75 L/min)"
+      ],
+      "pros": [
+        "Evita que el prefiltro se sature por olvido del usuario",
+        "Permite instalación conectada directamente a un desagüe cercano",
+        "Conserva la facilidad de purga manual de emergencia"
+      ],
+      "cons": [
+        "Cuesta prácticamente el doble que el modelo manual WSP-50SL",
+        "Requiere un punto de desagüe fijo debajo de la válvula motorizada"
+      ],
+      "analysis": "El iSpring WSP50ARB parte de exactamente el mismo cuerpo hidráulico y malla de 50 micras que la serie WSP50, pero sustituye la llave de bola manual inferior por un temporizador motorizado con pantalla digital. Resulta muy práctico si tienes agua de pozo con picos de turbidez tras lluvias intensas o si el filtro queda instalado en un sótano poco accesible. Al programar descargas automáticas de 15 segundos cada 7 o 15 días, se previene el apelmazamiento de la arena en el fondo del vaso. Eso sí, exige canalizar la salida inferior con manguera hacia un sumidero; si prefieres vaciar en un cubo de forma puntual, el WSP-50SL manual con rascador sigue siendo más versátil y económico.",
+      "queryES": "iSpring WSP50ARB filtro automatico",
+      "queryUS": "iSpring WSP50ARB automatic spin down filter"
+    },
+    {
+      "name": "Rusco Spin-Down 1\"",
+      "badge": "Alternativa Clásica PVC",
+      "bestFor": "Riego agrícola, pozos con arena gruesa y tuberías de PVC en exteriores",
+      "technology": "Separador centrífugo spin-down con malla de poliéster intercambiable",
+      "certifications": "Materiales aptos para agua potable NSF",
+      "capacityOrLife": "Malla reemplazable de poliéster (disponible en varios micrajes)",
+      "priceRange": "65–85 €/$",
+      "keySpecs": [
+        "Cuerpo completo en polímero de alta resistencia sin piezas metálicas",
+        "Conexión de 1 pulgada tipo slip para encolar PVC",
+        "Amplia gama de mallas de repuesto (desde 60 hasta 250+ µm)",
+        "Caudal elevado de hasta 95 L/min"
+      ],
+      "pros": [
+        "Cero riesgo de corrosión galvánica en tuberías de PVC o polietileno",
+        "Fácil cambio de micraje sustituyendo únicamente el cartucho interno",
+        "Gran capacidad de retención en la zona inferior de decantación"
+      ],
+      "cons": [
+        "No incorpora rascador mecánico para limpiar la malla sin desmontar",
+        "Las conexiones slip exigen pegamento de PVC o racores adaptadores a rosca"
+      ],
+      "analysis": "Rusco es el referente tradicional en separadores centrífugos de PVC para pozos y sistemas de riego. A diferencia del iSpring WSP-50SL, su cabezal no es de latón sino de polímero técnico con bocas lisas de 1 pulgada para encolar directamente sobre tubería de PVC cédula 40. Su principal ventaja es la variedad de mallas de poliéster disponibles, permitiendo elegir 100 o 150 micras si el agua trae grava muy gruesa que colapsaría rápido una malla de 50 µm. Sin embargo, para uso doméstico interior antes de una caldera o un equipo de ósmosis, el iSpring WSP-50SL ofrece una rosca metálica más robusta, un tamiz de acero 316L más resistente a golpes de ariete y la comodidad del rascador giratorio.",
+      "queryES": "Rusco filtro sedimentos spin down 1 pulgada",
+      "queryUS": "Rusco 1 inch spin down sediment filter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-hidraulico-y-rascador",
+      "heading": "Diseño hidráulico del iSpring WSP-50SL y función del rascador",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia operativa del iSpring WSP-50SL respecto a un prefiltro de malla básico radica en cómo gestiona la suciedad adherida. Cuando el agua entra por el cabezal de latón sin plomo, es guiada hacia la cámara exterior del vaso transparente para atravesar de fuera hacia dentro el cilindro de acero inoxidable 316L de 50 micras. Los granos de arena más pesados caen por gravedad al fondo del vaso, pero el limo fino y las partículas ferrosas tienden a pegarse a los orificios de la malla.",
+        "En un filtro spin-down sin rascador, abrir la válvula de purga solo evacua el sedimento suelto del fondo, obligando a desenroscar la carcasa cada pocos meses para cepillar el tamiz a mano. El WSP-50SL soluciona esto con una perilla superior que acciona dos labios de silicona pegados a la cara externa de la malla. Al girar la perilla mientras la válvula inferior está abierta, los labios barren la superficie del acero y el flujo descendente expulsa el lodo al instante."
+      ],
+      "bullets": [
+        "Malla de acero inoxidable grado 316L resistente a la corrosión y a presiones de trabajo de hasta 8 bar (115 PSI) en uso continuo.",
+        "Vaso transparente de polímero técnico para comprobar de un vistazo cuánta arena se ha acumulado.",
+        "Rosca combinada 1\" MNPT en el exterior y 3/4\" FNPT en el interior de cada boca, reduciendo la cantidad de manguitos necesarios."
+      ],
+      "callout": {
+        "label": "Nota de Compatibilidad de Roscas",
+        "text": "iSpring utiliza rosca americana NPT. En instalaciones de España o Latinoamérica con rosca BSP (Gas), las primeras vueltas entran sin problema, pero es imprescindible aplicar de 6 a 8 vueltas de cinta de teflón (PTFE) o hilo sellador para garantizar estanqueidad total sin forzar el latón."
+      }
+    },
+    {
+      "id": "rendimiento-real-50-micras",
+      "heading": "Qué filtra realmente una malla de 50 micras y qué deja pasar",
+      "level": 2,
+      "paragraphs": [
+        "Conviene ajustar expectativas antes de instalar cualquier prefiltro de 50 micras. Cincuenta micras equivalen aproximadamente a la mitad del grosor de un cabello humano. Ese tamaño de poro es excelente para detener arena de sílice, escamas de óxido de tuberías viejas, restos de obra, insectos diminutos y materia orgánica en suspensión que atascarían los perlizadores de los grifos, las válvulas de la lavadora o el intercambiador de la caldera.",
+        "Sin embargo, 50 µm no sustituyen a una etapa de filtración fina ni a un equipo de carbón activo. Las arcillas coloidales muy finas (de 1 a 10 micras), los minerales disueltos responsables de la cal o sarro (calcio y magnesio), el cloro libre, los metales pesados disueltos y las bacterias atraviesan libremente la malla. Por eso el iSpring WSP-50SL actúa como primera línea de defensa (etapa 0), alargando drásticamente la vida de cartuchos posteriores de 5 µm, descalcificadores o filtros de ducha."
+      ],
+      "bullets": [
+        "Retiene eficazmente: arena, óxido en escamas, gravilla, partículas de soldadura y sedimentos visibles.",
+        "Deja pasar: cloro, sabor metálico disuelto, dureza cálcica (cal/sarro) y turbidez coloidal submicrónica.",
+        "Pérdida de presión despreciable gracias a un caudal nominal de hasta 75 litros por minuto."
+      ]
+    },
+    {
+      "id": "instalacion-purga-y-ubicacion",
+      "heading": "Instalación, purga y precauciones contra la luz solar",
+      "level": 2,
+      "paragraphs": [
+        "El iSpring WSP-50SL debe colocarse justo después de la llave de corte general de la vivienda y del contador, siempre en posición vertical con el vaso apuntando hacia abajo. Si se instala en una línea de agua caliente, el polímero transparente podría deformarse; está pensado exclusivamente para agua fría (entre 4 °C y 38 °C). Es recomendable dejar al menos 20 centímetros libres por debajo de la válvula de purga para conectar una manguera hacia un desagüe o colocar un cubo.",
+        "Un detalle crítico en climas soleados es la ubicación: si el cuarto de contadores o la entrada de agua queda al aire libre bajo sol directo, la luz que atraviesa el vaso transparente fomentará el crecimiento de algas verdes en la malla en cuestión de semanas. En instalaciones exteriores es obligatorio cubrir el vaso con una funda opaca o alojarlo dentro de un armario ventilado."
+      ],
+      "bullets": [
+        "Instalar siempre en la acometida de agua fría respetando la flecha de dirección de flujo grabada en el cabezal.",
+        "Colocar llaves de paso antes y después (o aprovechar la llave general) para facilitar el mantenimiento futuro de las juntas tóricas.",
+        "Purgar abriendo la válvula inferior entre 10 y 15 segundos mientras se gira la perilla rascadora 3 o 4 vueltas completas."
+      ]
+    },
+    {
+      "id": "coste-mantenimiento-y-cuando-compensa",
+      "heading": "Coste de mantenimiento anual y para quién compensa",
+      "level": 2,
+      "paragraphs": [
+        "El gran argumento económico del iSpring WSP-50SL frente a un portafiltros convencional con cartucho desechable de polipropileno es que el coste en consumibles durante los primeros años es prácticamente cero. Un cartucho de sedimentos estándar de 10 pulgadas cuesta entre 4 y 10 euros y, en zonas con mucho arrastre tras cortes de suministro, puede saturarse en apenas un mes, obligando a gastar más de 60 euros al año y a cerrar el agua de toda la casa para cambiarlo.",
+        "Con el WSP-50SL recuperas la inversión en menos de un año y medio, además de evitar la incomodidad de desmontar carcasas húmedas. Compensa especialmente en casas con suministro de pozo, urbanizaciones antiguas con tuberías de hierro galvanizado y pisos donde cada corte de agua municipal llena de arena los filtros de la ducha y la lavadora."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu prefiltro spin-down sin equivocarte",
+    "paragraphs": [
+      "Antes de comprar el iSpring WSP-50SL, mide el diámetro real de tu tubería de entrada: si es de 3/4\" o 1\", podrás conectarlo directamente con racores adaptadores adecuados; si es de 1/2\", necesitarás reducciones simples de latón. Verifica también la presión de red: en viviendas con más de 6 bar (87 PSI) o golpes de ariete frecuentes, es aconsejable instalar primero una válvula reductora de presión para proteger el vaso transparente.",
+      "Por último, decide si necesitas purga manual o automática. Si pasas semanas fuera de casa y el agua trae mucho barro, el modelo WSP50ARB evita obstrucciones; si puedes dedicar 15 segundos al mes a girar la perilla y abrir la llave inferior, el iSpring WSP-50SL ofrece la misma capacidad de filtración por casi la mitad de precio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El iSpring WSP-50SL elimina la cal o reduce el sarro de la ducha?",
+      "answer": "No. La cal está formada por iones de calcio y magnesio disueltos en el agua a nivel molecular, mucho más pequeños que los 50 micrones de la malla. El WSP-50SL solo detiene partículas sólidas en suspensión como arena y óxido; para tratar la cal necesitas un descalcificador de intercambio iónico o un filtro antical específico."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que purgar la válvula y girar el rascador?",
+      "answer": "En agua municipal limpia suele bastar una purga de 10 segundos cada 3 o 4 semanas. Si utilizas agua de pozo o vives en una zona con obras frecuentes en la red pública, conviene purgar cada 7 a 15 días o en cuanto observes sedimento acumulado en el fondo del vaso transparente."
+    },
+    {
+      "question": "¿Se puede instalar en posición horizontal o en agua caliente?",
+      "answer": "No se recomienda ninguna de las dos opciones. El diseño spin-down depende de la gravedad para que la arena decante hacia la válvula inferior, por lo que debe ir siempre en vertical con el vaso hacia abajo. Además, su límite térmico máximo es de unos 38 °C, exclusivo para la línea de agua fría."
+    },
+    {
+      "question": "¿Sirve para proteger un filtro de ducha o un equipo de ósmosis inversa?",
+      "answer": "Sí, es uno de sus mejores usos. Al retener las partículas de 50 µm en la entrada general de la vivienda, evita que la arena sature prematuramente los cartuchos de carbón y las mallas finas de los filtros de ducha, grifos de cocina y etapas de prefiltración de la ósmosis inversa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-ducha-anticloro-piel-cabello",
+    "sirven-realmente-filtros-ducha-piel-atopica-caida-cabello",
+    "kdf-55-vs-sulfito-calcio-vs-carbon-filtros-ducha",
+    "agua-dura-cal-ciudades-espana-latinoamerica-efectos"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "id": 202,
+  "slug": "filtro-agua-para-autocaravana-camper-furgoneta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "gravedad-portatiles-outdoor",
+  "title": "Qué Filtro de Agua Elegir para Autocaravana o Furgoneta Camper",
+  "metaDescription": "Prefiltro de llenado de manguera + carbón de 0.5 µm o sistema de gravedad compacto para beber seguro en ruta por Europa y América.",
+  "primaryKeyword": "que filtro de agua instalar en autocaravana o furgoneta camper",
+  "secondaryKeywords": [
+    "que filtro de agua instalar en autocaravana o furgoneta camper guia",
+    "gravedad portatiles outdoor mantenimiento",
+    "Waterdrop King Tank solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: que filtro de agua instalar en autocaravana o furgoneta camper.",
+  "amazonBrandsModels": [
+    "Waterdrop King Tank",
+    "Waterdrop WD-10UA",
+    "Grayl GeoPress"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Doble Barrera: Llenado (20 µm) + Grifo (0.5 µm)",
+    "compatibleSystems": "Depósitos camper 12V, mangueras de llenado y gravedad portátil",
+    "micronRating": "0.5 µm (bajo fregadero) / 0.1 µm (gravedad/prensa)",
+    "certifications": "NSF/ANSI 42, 53 y EPA P231 (portátiles)",
+    "serviceLife": "6–12 meses o 3,000–30,000 L"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1393,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En una autocaravana o furgoneta camper no basta con un solo filtro: el esquema más seguro combina un prefiltro en línea en la manguera de llenado (para frenar arena, óxido y exceso de cloro al cargar en campings o gasolineras) con un punto de consumo específico, ya sea un filtro bajo fregadero de 0.5 µm conectado a la bomba de 12V o un depósito portátil por gravedad si cambias de país con frecuencia y dudas de la potabilidad del agua.",
+  "comparisonTable": {
+    "caption": "Opciones de filtración para autocaravana y camper según tipo de ruta",
+    "headers": [
+      "Configuración",
+      "Dónde se instala",
+      "Qué elimina",
+      "Impacto en bomba 12V",
+      "Ideal para..."
+    ],
+    "rows": [
+      [
+        "Prefiltro de manguera (carbón + KDF)",
+        "Exterior, al llenar el depósito",
+        "Sedimentos, óxido, cloro y olor",
+        "Ninguno (llena por presión de red)",
+        "Todas las campers (imprescindible)"
+      ],
+      [
+        "Cartucho bajo fregadero (ej. Waterdrop WD-10UA)",
+        "Bajo el fregadero en línea fría",
+        "Cloro, sabores, partículas 0.5 µm",
+        "Bajo (caudal ~2.5 L/min)",
+        "Rutas por Europa/EE. UU. con agua clorada"
+      ],
+      [
+        "Filtro por gravedad compacto (ej. King Tank)",
+        "Sobre encimera (se guarda en marcha)",
+        "Cloro, metales y turbidez",
+        "Cero (independiente del tanque)",
+        "No tocar tuberías de la furgoneta"
+      ],
+      [
+        "Purificador de prensa (Grayl GeoPress)",
+        "Portátil en mochila o armario",
+        "Virus, bacterias, protozoos y químicos",
+        "Cero",
+        "Rutas remotas, Marruecos o Latinoamérica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Waterdrop WD-10UA Filtro Directo Bajo Fregadero",
+      "badge": "Mejor Fijo para Grifo Camper",
+      "bestFor": "Furgonetas y autocaravanas con bomba de presión o sumergible que quieren beber directo del grifo",
+      "technology": "Bloque de carbón activado sinterizado de 0.5 µm",
+      "certifications": "NSF/ANSI 42 y 372",
+      "capacityOrLife": "30,000 litros (8,000 galones) o 12 meses",
+      "priceRange": "38–48 €/$",
+      "keySpecs": [
+        "Tamaño compacto ideal para muebles estrechos de camper",
+        "No requiere desagüe ni corriente eléctrica extra",
+        "Elimina el gusto a plástico del depósito y el cloro de áreas de servicio",
+        "Desmontaje rápido en invierno para evitar daños por heladas"
+      ],
+      "pros": [
+        "Ahorra espacio valioso en la encimera al ir oculto bajo la tarja",
+        "Caudal fluido compatible con bombas camper estándar de 1.5–2.5 bar",
+        "Un solo cartucho cubre toda la temporada de viajes"
+      ],
+      "cons": [
+        "No inactiva virus si cargas agua no potable de río o pozo sin clorar",
+        "Debe vaciarse si aparcas en zonas bajo cero para que no reviente"
+      ],
+      "analysis": "Uno de los mayores quebraderos de cabeza al viajar en furgoneta camper es el sabor a plástico recalentado o a lejía del depósito principal. Instalar un cartucho directo como el Waterdrop WD-10UA en la línea de agua fría del fregadero resuelve este problema de raíz sin ocupar espacio en la encimera ni generar agua residual. Su formato estrecho cabe en casi cualquier arcón bajo cocina y su sistema de giro rápido permite extraer el filtro en diez segundos antes de vaciar el circuito en invierno.",
+      "queryES": "Waterdrop WD-10UA filtro bajo fregadero",
+      "queryUS": "Waterdrop WD-10UA under sink water filter"
+    },
+    {
+      "name": "Waterdrop King Tank Sistema de Gravedad Compacto",
+      "badge": "Autónomo sin Fontanería",
+      "bestFor": "Viajeros que no quieren modificar la instalación de su camper y buscan autonomía total",
+      "technology": "Doble filtro compuesto de carbón activado de coco + medio de intercambio",
+      "certifications": "NSF/ANSI 42 y 372",
+      "capacityOrLife": "8.5 litros / hasta 22,000 litros por pareja de elementos",
+      "priceRange": "150–190 €/$",
+      "keySpecs": [
+        "Cuerpo apilable de acero inoxidable 304 resistente a vibraciones",
+        "Indicador de nivel exterior para no desbordar al rellenar",
+        "Funciona rellenándolo desde cualquier garrafa o grifo",
+        "Compatible con cartuchos de gravedad estándar tipo Berkey/King Tank"
+      ],
+      "pros": [
+        "Cero instalación en la furgoneta (ideal para campers de alquiler)",
+        "Los dos tanques encajan uno dentro del otro para ahorrar espacio al conducir",
+        "Gran capacidad para cocinar y beber varios días seguidos"
+      ],
+      "cons": [
+        "Necesita sujeción segura o guardarse en un arcón durante la marcha",
+        "No está certificado como purificador de virus en aguas residuales"
+      ],
+      "analysis": "Para quienes prefieren mantener el depósito principal de la autocaravana exclusivamente para ducha y fregado —donde el agua puede estancarse varios días— un sistema de gravedad en acero inoxidable como el Waterdrop King Tank ofrece agua fresca de bebida totalmente aislada del circuito del vehículo. Al llegar al área de pernocta se despliega sobre la mesa o encimera, y al reanudar la marcha la cámara superior se introduce dentro de la inferior ocupando la mitad de altura en el armario.",
+      "queryES": "Waterdrop King Tank filtro agua gravedad",
+      "queryUS": "Waterdrop King Tank gravity water filter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-es-clave-prefiltro-llenado",
+      "heading": "El primer escudo: por qué necesitas un prefiltro en la manguera de llenado",
+      "level": 2,
+      "paragraphs": [
+        "Cuando rellenas el depósito de tu autocaravana en un área de servicio, una gasolinera o una fuente rural, nunca sabes qué arrastra la manguera o la tubería local. Cargar arena, óxido o limo directamente dentro del tanque principal crea un sedimento en el fondo imposible de limpiar sin desmontar la tapa de registro.",
+        "Enroscar un prefiltro desechable en línea al extremo de tu manguera de llenado frena las partículas sólidas (>20 micras) y reduce el exceso de cloro antes de que el agua entre al vehículo. Conviene usar una manguera de uso exclusivo alimentario (azul o blanca certificada) y nunca la manguera común de la zona de vaciado de aguas negras."
+      ],
+      "bullets": [
+        "Protege la bomba de 12V y el calentador Truma frente a partículas abrasivas.",
+        "Reduce la formación de biopelícula en las paredes internas del depósito principal.",
+        "No uses carbón de forma permanente en el tanque si vas a dejar el agua parada semanas: sin cloro residual crecerán algas."
+      ],
+      "callout": {
+        "label": "Regla Camper",
+        "text": "Deja el cloro protector dentro del depósito principal para evitar que el agua se estropee con el calor, y coloca el filtro de carbón justo antes del grifo donde vas a beber."
+      }
+    },
+    {
+      "id": "agua-europa-vs-rutas-remotas",
+      "heading": "Rutas por Europa/EE. UU. frente a viajes internacionales o fuera de pista",
+      "level": 2,
+      "paragraphs": [
+        "La elección del filtro de bebida depende por completo de dónde vayas a viajar. Si recorres España, Francia, Alemania o campings de Norteamérica cargando siempre en tomas de agua potable municipal, tu principal enemigo es el sabor a cloro, el gusto a plástico de las tuberías y los sedimentos ocasionales; en ese escenario un filtro bajo fregadero de 0.5 micras como el WD-10UA es más que suficiente.",
+        "En cambio, si cruzas hacia Marruecos, zonas rurales de Latinoamérica o cargas en fuentes de montaña sin control sanitario, el carbón estándar no basta. En esas rutas necesitas añadir desinfección UV (lámpara de 12V tras el carbón), pastillas de dióxido de cloro en el tanque o llevar a mano un purificador de prensa como el Grayl GeoPress para el agua de bebida directa."
+      ],
+      "bullets": [
+        "Europa / EE. UU. red potable: prefiltro de manguera + carbón 0.5 µm bajo tarja.",
+        "Rutas remotas o países sin potabilización garantizada: añadir LED UV 12V o purificador prensa.",
+        "Conservación del tanque: usa iones de plata o desinfección semestral con oxígeno activo."
+      ]
+    },
+    {
+      "id": "heladas-y-mantenimiento-estacional",
+      "heading": "Cuidados en invierno y prevención de biopelícula al aparcar la furgoneta",
+      "level": 2,
+      "paragraphs": [
+        "Dos amenazas acortan la vida de cualquier filtro camper: el estancamiento veraniego y las heladas invernales. Si vas a dejar la autocaravana parada más de tres semanas, vacía por completo el depósito de aguas limpias y desconecta el cartucho de carbón bajo fregadero para guardarlo en una bolsa hermética dentro de la nevera de casa (si es reciente) o sustitúyelo al volver a viajar.",
+        "En invierno, si la temperatura exterior baja de 0 °C, el agua retenida dentro de un filtro de bloque de carbón o cerámica se expande al congelarse y fisura internamente el medio filtrante o la carcasa plástica. Purga siempre el circuito con aire o retira el cartucho antes de estacionar en montaña."
+      ],
+      "bullets": [
+        "Desinfecta el depósito principal al menos dos veces al año con pastillas específicas o lejía alimentaria diluida.",
+        "Revisa las juntas tóricas de los conectores rápidos antes de cada viaje largo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo montar el sistema ideal según tu vehículo",
+    "paragraphs": [
+      "Si tienes una furgoneta gran volumen o autocaravana propia, la combinación más práctica es un prefiltro de manguera en el kit exterior y un Waterdrop WD-10UA (o filtro equivalente de 0.5 µm con conectores rápidos) bajo el fregadero conectado a la toma fría.",
+      "Si viajas en camper pequeña sin instalación fija o alquilas autocaravana cada verano, evita complicaciones y lleva un filtro portátil compacto o un depósito de gravedad como el Waterdrop King Tank junto a un juego de pastillas potabilizadoras de respaldo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El filtro bajo fregadero quita mucha presión a la bomba de 12V de la camper?",
+      "answer": "Un filtro de carbón de alta capacidad como el WD-10UA con conexión directa de 3/8'' provoca una pérdida de carga mínima, manteniendo un chorro cómodo en bombas de presión estándar (1.5 a 2.8 bar). En bombas sumergibles muy pequeñas (<0.6 bar), el caudal será algo más lento pero funcional."
+    },
+    {
+      "question": "¿Puedo beber el agua del depósito de la autocaravana si lleva meses parada?",
+      "answer": "No es aconsejable sin vaciar, desinfectar el depósito y renovar el agua. Incluso con filtro, el agua estancada a temperatura ambiente durante semanas desarrolla biopelícula y olor a humedad."
+    },
+    {
+      "question": "¿Sirve una jarra Brita en una furgoneta camper?",
+      "answer": "Funciona para quitar el sabor a cloro si cargas agua potable de red, pero resulta incómoda en marcha porque el agua sin filtrar del embudo superior se derrama en las curvas si no la vacías antes de arrancar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-gravedad-acero-inoxidable",
+    "diferencia-filtrar-vs-purificar-agua-bacterias-virus",
+    "como-mantener-limpiar-velas-ceramicas-doulton-berkefeld",
+    "que-paso-con-berkey-alternativas-certificadas-nsf"
+  ]
+}

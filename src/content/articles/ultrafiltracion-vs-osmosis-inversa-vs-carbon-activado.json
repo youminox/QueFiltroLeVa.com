@@ -1,0 +1,241 @@
+{
+  "id": 34,
+  "slug": "ultrafiltracion-vs-osmosis-inversa-vs-carbon-activado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-grifo-bajo-fregadero",
+  "title": "Ultrafiltración (0.01 µm) vs Ósmosis Inversa vs Carbón Activado",
+  "metaDescription": "Tabla maestra de micras: qué retiene cada tecnología (bacterias, cal, PFAS, minerales, cloro) para elegir sin gastar de más.",
+  "primaryKeyword": "ultrafiltracion vs osmosis inversa vs carbon activado diferencias",
+  "secondaryKeywords": [
+    "ultrafiltracion vs osmosis inversa vs carbon activado diferencias guia",
+    "filtros grifo bajo fregadero mantenimiento",
+    "Waterdrop WD-TSU-B UF solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: ultrafiltracion vs osmosis inversa vs carbon activado diferencias.",
+  "amazonBrandsModels": [
+    "Waterdrop WD-TSU-B UF",
+    "Waterdrop G3P600",
+    "Waterdrop WD-10UA"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "0.5 µm (CTO) / 0.01 µm (UF) / 0.0001 µm (RO)",
+    "compatibleSystems": "Equipos bajo fregadero y grifo",
+    "micronRating": "De 0.5 µm a 0.0001 µm",
+    "certifications": "NSF/ANSI 42, 53 y 58",
+    "serviceLife": "6–24 meses según etapa"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1586,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El carbón activado (0.5–5 µm) elimina cloro, malos sabores y químicos orgánicos pero deja pasar bacterias y cal; la ultrafiltración (0.01 µm) añade barrera física contra bacterias, quistes y microplásticos conservando minerales sin desagüe; la ósmosis inversa (0.0001 µm) es la única que elimina cal disuelta (TDS), nitratos, arsénico, fluoruro y virus.",
+  "comparisonTable": {
+    "caption": "Tabla maestra de micras: Qué retiene cada tecnología de filtración doméstica",
+    "headers": [
+      "Contaminante o parámetro",
+      "Carbón Activado (0.5–5 µm)",
+      "Ultrafiltración UF (0.01 µm)",
+      "Ósmosis Inversa RO (0.0001 µm)",
+      "Mecanismo principal"
+    ],
+    "rows": [
+      [
+        "Cloro, sabor y olor",
+        "Sí (95–99 %)",
+        "Sí (si lleva etapa de carbón)",
+        "Sí (en prefiltros + posfiltro)",
+        "Adsorción química"
+      ],
+      [
+        "Microplásticos y sedimentos",
+        "Parcial (según micraje)",
+        "Sí (99.9 % > 0.01 µm)",
+        "Sí (99.99 %)",
+        "Tamizado físico"
+      ],
+      [
+        "Bacterias (E. coli) y quistes",
+        "Solo quistes si es <= 0.5 µm",
+        "Sí (99.99 % bacterias)",
+        "Sí (99.99 % bacterias y virus)",
+        "Exclusión por poro"
+      ],
+      [
+        "Cal / Dureza (Ca y Mg)",
+        "No",
+        "No (conserva minerales)",
+        "Sí (90–98 % reducción TDS)",
+        "Membrana semipermeable"
+      ],
+      [
+        "Nitratos, fluoruro y metales disueltos",
+        "Solo plomo/mercurio si NSF 53",
+        "No (salvo carbón especial)",
+        "Sí (92–99 % rechazo iónico)",
+        "Rechazo osmótico"
+      ],
+      [
+        "Agua al desagüe / Electricidad",
+        "0 % rechazo / Sin luz",
+        "0 % rechazo / Sin luz",
+        "20–70 % rechazo / Con o sin luz",
+        "Presión de red vs bomba"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Waterdrop WD-TSU-B Sistema de Ultrafiltración 3 Etapas (0.01 µm)",
+      "badge": "Mejor Ultrafiltración",
+      "bestFor": "Aguas municipales blandas o medias donde buscas barrera antibacteriana sin desagüe",
+      "technology": "Polipropileno (PP) + Membrana de fibra hueca UF 0.01 µm + Bloque de carbón activado",
+      "certifications": "Materiales libres de BPA y pruebas independientes de retención 0.01 µm",
+      "capacityOrLife": "8,000 litros / Cambio rápido cada 6–12 meses según etapa",
+      "priceRange": "110–145 €/$",
+      "keySpecs": [
+        "No necesita conexión a desagüe ni toma de corriente eléctrica",
+        "Conserva calcio, magnesio y potasio naturales del agua",
+        "Caudal directo elevado sin tanque de almacenamiento",
+        "Incluye grifo dedicado de acero inoxidable sin plomo"
+      ],
+      "pros": [
+        "Cero desperdicio de agua: aprovecha el 100 % del agua que entra",
+        "Elimina bacterias, sedimentos finos, cloro y compuestos orgánicos",
+        "Instalación limpia bajo fregadero en menos de 20 minutos"
+      ],
+      "cons": [
+        "No reduce la cal ni el TDS en zonas de agua muy dura",
+        "No elimina nitratos ni fluoruro disueltos",
+        "Requiere recambios propietarios tipo twist-lock"
+      ],
+      "analysis": "El Waterdrop WD-TSU-B ocupa el punto intermedio ideal entre un simple filtro de carbón y una ósmosis inversa. Su segunda etapa integra una membrana de fibra hueca de 0.01 micras capaz de bloquear físicamente bacterias, quistes como Giardia y microplásticos diminutos sin necesidad de electricidad ni tubo de rechazo al desagüe. Si vives en una ciudad con agua de dureza baja o media (como Madrid, Bogotá o Santiago centro) y solo te preocupa el cloro, las tuberías viejas y la seguridad microbiológica manteniendo los minerales, este sistema evita el gasto y desperdicio de una ósmosis.",
+      "queryES": "Waterdrop WD-TSU-B filtro ultrafiltracion",
+      "queryUS": "Waterdrop WD-TSU-B ultrafiltration under sink"
+    },
+    {
+      "name": "Waterdrop WD-10UA Filtro de Carbón Activado Bajo Fregadero",
+      "badge": "Carbón Puro Alto Caudal",
+      "bestFor": "Quienes solo quieren quitar cloro, mal sabor y plomo del grifo principal sin obras",
+      "technology": "Bloque de carbón activado de cáscara de coco sinterizado (0.5 µm)",
+      "certifications": "NSF/ANSI 42 y 372",
+      "capacityOrLife": "30,000 litros o 12 meses",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "Conexión directa al grifo existente sin taladrar la encimera",
+        "Flujo de hasta 2.8 L/min sin pérdida apreciable de presión",
+        "Adsorción de cloro, trihalometanos, sabores y metales pesados",
+        "Coste anual muy contenido con un solo cartucho"
+      ],
+      "pros": [
+        "Instalación más sencilla y económica del mercado bajo tarja",
+        "No desperdicia ni una gota de agua ni requiere enchufe",
+        "Mantiene intactos los minerales beneficiosos del agua potable"
+      ],
+      "cons": [
+        "No detiene bacterias ni virus (poro de 0.5 micras frente a 0.01 o 0.0001)",
+        "No ablanda el agua ni reduce la cal en la cafetera",
+        "Ineficaz contra nitratos agrícolas o exceso de sales disueltas"
+      ],
+      "analysis": "El Waterdrop WD-10UA demuestra lo que hace bien —y lo que no— el carbón activado en bloque. Con un poro de 0.5 micras y una gran densidad de carbón de coco, mejora radicalmente el sabor del agua del grifo eliminando el cloro y subproductos de desinfección, además de reducir plomo y sedimentos finos. Es la compra más racional cuando el agua municipal ya es segura bacteriológicamente y tiene poca cal, porque ofrece un caudal excelente directamente desde tu grifo actual por menos de 50 €/$ al año.",
+      "queryES": "Waterdrop WD-10UA filtro carbon activado",
+      "queryUS": "Waterdrop WD-10UA under sink filter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "escala-micras-entender-poros",
+      "heading": "La escala de micras: por qué 0.5, 0.01 y 0.0001 µm cambian todo",
+      "level": 2,
+      "paragraphs": [
+        "Una micra (µm) equivale a la milésima parte de un milímetro; para ponerlo en perspectiva, un cabello humano mide entre 50 y 70 micras de grosor. En filtración de agua, el tamaño del poro marca qué partículas quedan atrapadas físicamente como en un colador y qué sustancias atraviesan el filtro disueltas en el líquido.",
+        "Mientras un cartucho de carbón bloque estándar oscila entre 0.5 y 5 micras (suficiente para óxido, arena fina y quistes grandes como Cryptosporidium), la ultrafiltración baja a 0.01 micras, bloqueando bacterias como E. coli y Salmonella. Solo la ósmosis inversa desciende hasta 0.0001 micras, un nivel subnanométrico que frena incluso iones de calcio, magnesio, nitratos y virus."
+      ],
+      "bullets": [
+        "Arena y óxido de tuberías: 5 a 50 micras (lo retienen las tres tecnologías).",
+        "Bacterias comunes: 0.2 a 2 micras (requieren ultrafiltración 0.01 µm u ósmosis).",
+        "Sales minerales (cal/TDS) e iones: < 0.001 micras (solo las retiene la ósmosis inversa)."
+      ],
+      "callout": {
+        "label": "Mito Frecuente",
+        "text": "Ni el carbón activado ni la ultrafiltración bajan la lectura de un medidor TDS. Si ves que el TDS no cambia tras instalar un filtro UF, es totalmente normal: los minerales disueltos siguen pasando."
+      }
+    },
+    {
+      "id": "diferencia-adsorcion-vs-exclusion",
+      "heading": "Adsorción química vs exclusión física: el papel real del carbón",
+      "level": 2,
+      "paragraphs": [
+        "Si el carbón activado tiene poros mucho más grandes que los de una membrana RO, ¿cómo logra eliminar moléculas diminutas de cloro, pesticidas o PFAS? La respuesta no está en el colado mecánico, sino en la adsorción química: la superficie interna del carbón de coco está cargada de millones de microporos que atraen y fijan moléculas orgánicas y halógenos por fuerzas electrostáticas.",
+        "De hecho, una membrana de ósmosis inversa por sí sola deja pasar ciertos gases disueltos y cloro libre (que además degrada la poliamida de la membrana). Por eso todo sistema de ultrafiltración y de ósmosis inversa incorpora obligatoriamente etapas de carbón activado antes y después de la membrana principal."
+      ],
+      "bullets": [
+        "El carbón activado de calidad NSF 53 reduce eficazmente PFAS (PFOA/PFOS), benceno y plomo.",
+        "La ultrafiltración aporta seguridad biológica sin quitar minerales alcalinos naturales.",
+        "La ósmosis inversa combina adsorción previa en carbón con rechazo iónico en la membrana."
+      ]
+    },
+    {
+      "id": "cal-sarro-minerales-en-casa",
+      "heading": "Cal, sarro y minerales: qué pasa en la cafetera y al beber",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más costosos al comprar un filtro es adquirir un equipo de carbón o de ultrafiltración esperando que deje de aparecer cal blanca en el hervidor o en la cafetera espresso. Tanto el carbón como la membrana UF de 0.01 µm dejan pasar los iones de calcio y magnesio disueltos porque son miles de veces más pequeños que sus poros.",
+        "Si vives en una zona de agua muy dura (costa mediterránea española, México DF, Monterrey o zonas calcáreas de Argentina) con TDS superior a 300–400 ppm, solo la ósmosis inversa reducirá la dureza real y protegerá tus electrodomésticos. En cambio, si tu agua ya es blanda, conservar esos minerales aporta mejor sabor y equilibrio electrolítico."
+      ],
+      "bullets": [
+        "Agua blanda (< 120 ppm): carbón activado o ultrafiltración son ideales y conservan el perfil mineral.",
+        "Agua media (120–250 ppm): ultrafiltración para beber; jarra o resina si te preocupa la cafetera.",
+        "Agua dura (> 250–300 ppm): ósmosis inversa si buscas agua baja en cal y TDS."
+      ]
+    },
+    {
+      "id": "instalacion-desperdicio-mantenimiento",
+      "heading": "Instalación, desperdicio de agua y coste de mantenimiento",
+      "level": 2,
+      "paragraphs": [
+        "En términos de obra y consumo hídrico, el carbón activado y la ultrafiltración juegan en la misma liga: se conectan únicamente a la toma de agua fría, no necesitan desagüe y no desperdician ni una gota de agua. Su instalación lleva entre 10 y 25 minutos y no requiere electricidad.",
+        "La ósmosis inversa exige conectar un collarín de desagüe para evacuar el agua concentrada con las sales rechazadas y, en modelos sin tanque, necesita enchufe eléctrico. Además, al contar con más etapas (3 a 6 filtros), su mantenimiento anual es superior, aunque a cambio garantiza agua de mineralización muy débil independientemente de la calidad del agua de entrada."
+      ],
+      "bullets": [
+        "Carbón activado bajo fregadero: desde 40–60 €/USD al año.",
+        "Ultrafiltración multietapa: entre 60–95 €/USD al año.",
+        "Ósmosis inversa completa: entre 45 €/USD (estándar) y 130 €/USD (tankless) al año."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre carbón, ultrafiltración y ósmosis sin gastar de más",
+    "paragraphs": [
+      "Empieza midiendo o consultando la dureza y el TDS de tu ciudad. Si el agua de red es blanda y potable, pero sabe fuerte a cloro o pasa por tuberías antiguas, un filtro de carbón bloque de 0.5 µm (o uno de ultrafiltración de 0.01 µm si quieres protección extra frente a bacterias) te dará un agua excelente sin desperdiciar agua ni ocupar el desagüe.",
+      "Reserva la ósmosis inversa (0.0001 µm) para zonas con agua muy dura cargada de cal, presencia de nitratos agrícolas, exceso de sodio/arsénico en pozo o para quienes prefieren explícitamente un agua de mineralización muy débil."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La ultrafiltración de 0.01 micras elimina los virus?",
+      "answer": "No de forma garantizada al 100 %. Aunque retiene prácticamente el 99.99 % de bacterias (0.2–2 µm) y quistes, muchos virus miden entre 0.02 y 0.1 micras, por lo que algunos podrían atravesar un poro de 0.01 µm. Para retención viral completa se necesita ósmosis inversa o desinfección UV."
+    },
+    {
+      "question": "¿Puedo beber agua de pozo con un filtro de ultrafiltración y carbón?",
+      "answer": "Depende del análisis químico previo del pozo. La UF frena bacterias y turbidez, pero si el pozo tiene nitratos, arsénico, exceso de sales o metales disueltos, la ultrafiltración los dejará pasar. En pozos sin analítica completa es más segura una ósmosis inversa con etapa UV."
+    },
+    {
+      "question": "¿Por qué algunos filtros de carbón dicen eliminar la cal si no tienen ósmosis?",
+      "answer": "Porque añaden resinas de intercambio iónico o polifosfatos de grado alimentario junto al carbón. Los polifosfatos no eliminan el calcio, sino que lo secuestran temporalmente para que no se pegue como sarro al calentar el agua, pero no bajan el TDS."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-grifo-cocina",
+    "mejores-filtros-bajo-fregadero-sin-desague",
+    "brita-on-tap-pro-v-mf-analisis",
+    "brita-on-tap-pro-vs-tapp-ecopro-vs-philips-x-guard"
+  ]
+}

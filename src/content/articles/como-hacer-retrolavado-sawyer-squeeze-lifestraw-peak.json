@@ -1,0 +1,202 @@
+{
+  "id": 140,
+  "slug": "como-hacer-retrolavado-sawyer-squeeze-lifestraw-peak",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "gravedad-portatiles-outdoor",
+  "title": "Cómo Hacer Retrolavado (Backflush) a tu Sawyer Squeeze o LifeStraw",
+  "metaDescription": "Mantenimiento correcto con jeringa, por qué nunca debes dejar congelar un filtro de fibra hueca mojado y cómo guardarlo entre viajes.",
+  "primaryKeyword": "como limpiar retrolavado sawyer squeeze y lifestraw peak",
+  "secondaryKeywords": [
+    "como limpiar retrolavado sawyer squeeze y lifestraw peak guia",
+    "gravedad portatiles outdoor mantenimiento",
+    "Sawyer Squeeze solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: como limpiar retrolavado sawyer squeeze y lifestraw peak.",
+  "amazonBrandsModels": [
+    "Sawyer Squeeze",
+    "LifeStraw Peak"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Fibra Hueca 0.1–0.2 µm (Retrolavado)",
+    "compatibleSystems": "Sawyer Squeeze / Mini / Micro y LifeStraw Peak Series",
+    "micronRating": "0.1 µm (Sawyer) / 0.2 µm (LifeStraw Peak)",
+    "certifications": "EPA / NSF P231 (bacterias 99,99999 % y protozoos 99,999 %)",
+    "serviceLife": "Hasta 378,000 L (Sawyer) / 2,000 L (LifeStraw) con retrolavado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1471,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer el retrolavado (backflush) de un Sawyer Squeeze o LifeStraw Peak, llena la jeringa incluida con agua limpia y potable, acóplala en la salida de agua limpia (punta de beber) y presiona con firmeza para empujar el agua en sentido contrario hasta que salga clara por la entrada sucia. Nunca lo hagas con agua contaminada ni permitas que el filtro húmedo se congele, ya que el hielo rompe las fibras huecas de forma invisible.",
+  "comparisonTable": {
+    "caption": "Protocolo de mantenimiento: Sawyer Squeeze vs. LifeStraw Peak Series",
+    "headers": [
+      "Parámetro",
+      "Sawyer Squeeze (SP129)",
+      "LifeStraw Peak Squeeze / Straw"
+    ],
+    "rows": [
+      [
+        "Micraje de fibra hueca",
+        "0.1 micras absolutas",
+        "0.2 micras"
+      ],
+      [
+        "Herramienta de retrolavado",
+        "Jeringa 60 ml incluida (o acoplador roscado CNOC/botella)",
+        "Jeringa de retrolavado incluida (rosca/boquilla específica)"
+      ],
+      [
+        "Agua permitida para retrolavar",
+        "Solo agua limpia/filtrada (nunca agua sucia)",
+        "Solo agua limpia/filtrada"
+      ],
+      [
+        "Desinfección antes de guardar",
+        "1 tapón de lejía sin aroma en 1 L de agua limpia",
+        "Solución suave de lejía diluida o secado completo"
+      ],
+      [
+        "Tolerancia a la congelación",
+        "Cero (desechar si se congela mojado)",
+        "Cero (desechar si se congela mojado)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sawyer Squeeze Filtro de Agua Portátil (SP129)",
+      "badge": "Estándar de Senderismo",
+      "bestFor": "Senderistas de larga distancia (thru-hikers) que buscan máximo caudal y recuperabilidad con retrolavado",
+      "technology": "Membrana de fibra hueca absoluta de 0.1 micras",
+      "certifications": "Supera estándares EPA para bacterias (99,99999 %) y protozoos (99,9999 %)",
+      "capacityOrLife": "Hasta 378,500 litros (100,000 galones) con limpieza periódica",
+      "priceRange": "42–58 €/$",
+      "keySpecs": [
+        "Rosca estándar de 28 mm compatible con botellas de agua minerales convencionales y bolsas CNOC",
+        "Incluye jeringa de retrolavado de 60 ml, bolsa flexible y adaptador",
+        "Peso ultraligero (~85 g) con caudal superior al Sawyer Mini"
+      ],
+      "pros": [
+        "Se recupera casi al 100 % de su caudal original tras cada retrolavado",
+        "Rosca universal de 28 mm para enroscar directamente en botellas de plástico en ruta",
+        "Vida útil prácticamente ilimitada si se protege del hielo"
+      ],
+      "cons": [
+        "Las bolsas blandas originales incluidas son algo frágiles frente a una CNOC Vecto",
+        "No filtra virus ni metales pesados (requiere pastillas potabilizadoras adicionales en zonas de riesgo viral)"
+      ],
+      "analysis": "El Sawyer Squeeze sigue siendo el rey indiscutible del senderismo ligero gracias a la facilidad con la que sus fibras huecas de 0.1 micras recuperan el flujo tras un retrolavado. A diferencia de los filtros de carbón que se saturan y tiran, en el Sawyer basta con inyectar dos o tres jeringazos de agua limpia en sentido inverso para expulsar el barro, los taninos y las algas atrapadas en el exterior de los capilares. Su rosca estándar de 28 mm permite incluso retrolavarlo en medio de la montaña usando una botella llena de agua ya filtrada con tapón deportivo o acoplador azul, ahorrando cargar la jeringa en travesías de varios días.",
+      "queryES": "Sawyer Squeeze filtro agua",
+      "queryUS": "Sawyer Squeeze water filter"
+    },
+    {
+      "name": "LifeStraw Peak Series Squeeze / Filtro Personal",
+      "badge": "Diseño Compacto Anti-Obstrucciones",
+      "bestFor": "Rutas de fin de semana, mochileros y kits de emergencia que valoran una bolsa resistente y membrana optimizada",
+      "technology": "Microfiltro de membrana de fibra hueca de 0.2 micras rediseñado",
+      "certifications": "Cumple estándares US EPA y NSF P231 para bacterias, parásitos y microplásticos",
+      "capacityOrLife": "Hasta 2,000 litros (500 galones)",
+      "priceRange": "35–48 €/$",
+      "keySpecs": [
+        "Nueva densidad de membrana diseñada para reducir obstrucciones rápidas por sedimentos",
+        "Incluye jeringa de retrolavado y tapón de rosca estanco",
+        "Bolsa flexible de TPU mucho más gruesa y resistente que las de generaciones anteriores"
+      ],
+      "pros": [
+        "Bolsa blanda muy duradera con tapón y asa de transporte",
+        "Retrolavado sencillo con la jeringa incluida",
+        "Menor tendencia a perder caudal en aguas ligeramente turbias"
+      ],
+      "cons": [
+        "Capacidad total nominal menor (2,000 L) que el Sawyer Squeeze",
+        "Menos compatible con accesorios genéricos de rosca 28 mm en algunos modelos antiguos"
+      ],
+      "analysis": "La serie LifeStraw Peak corrigió las dos críticas históricas de la marca: la falta de retrolavado sencillo en el clásico tubo azul y la fragilidad de las bolsas flexibles. El Peak Squeeze incorpora una membrana de 0.2 micras más resistente a los atascos por limo fino y trae su propia jeringa para limpiar los capilares en sentido inverso. Aunque su vida útil nominal es de 2,000 litros frente a los 378,000 L teóricos de Sawyer, para el 99 % de los excursionistas representa años de uso seguro si se realiza el retrolavado tras cada salida.",
+      "queryES": "LifeStraw Peak Series filtro agua",
+      "queryUS": "LifeStraw Peak Series squeeze filter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paso-a-paso-retrolavado-jeringa",
+      "heading": "Cómo hacer el retrolavado paso a paso con la jeringa",
+      "level": 2,
+      "paragraphs": [
+        "Cuando notes que tienes que apretar la bolsa con demasiada fuerza o que el chorro cae en gotas débiles, es momento de hacer un retrolavado (backflush). El principio físico es simple: durante el filtrado normal, la suciedad queda pegada en la pared de los microcapilares de fibra hueca; al empujar agua limpia a presión desde la salida hacia la entrada, despegas esa película de sedimentos y la expulsas fuera.",
+        "Llena la jeringa de 60 ml exclusivamente con agua limpia (ya filtrada o del grifo potable). Nunca uses agua de río sin filtrar en el retrolavado, o contaminarías el lado limpio del filtro. Retira la boquilla superior de tu Sawyer o LifeStraw, encaja firmemente la punta de la jeringa en la salida de agua limpia y empuja el émbolo con fuerza constante sobre un lavabo o el suelo. Repite el proceso 3 o 4 veces hasta que el agua que sale por el extremo inferior salga completamente transparente."
+      ],
+      "bullets": [
+        "Usa siempre agua limpia y potable (preferiblemente tibia, nunca hirviendo >60 °C) para retrolavar.",
+        "Si el filtro llevaba semanas guardado y se atascó por cal o minerales secos, remójalo 1 hora en agua tibia o una solución muy suave de vinagre blanco antes de usar la jeringa.",
+        "Para rutas sin jeringa, puedes usar un acoplador roscado de 28 mm conectado a una botella llena de agua ya filtrada."
+      ],
+      "callout": {
+        "label": "Peligro Invisible: La Congelación",
+        "text": "Si tu Sawyer Squeeze o LifeStraw Peak se congela mientras está mojado por dentro, el agua al expandirse en hielo puede microfracturar las fibras huecas. El filtro seguirá dejando pasar el agua (incluso más rápido), pero habrá perdido la barrera contra bacterias sin que se vea por fuera. Duerme con el filtro dentro del saco de dormir si hace menos de 0 °C."
+      }
+    },
+    {
+      "id": "limpieza-profunda-almacenamiento-largo-plazo",
+      "heading": "Desinfección y almacenamiento correcto entre viajes",
+      "level": 2,
+      "paragraphs": [
+        "Antes de guardar tu filtro en el armario hasta la próxima temporada, no basta con pasarle agua. Si queda humedad orgánica atrapada durante meses, pueden crecer hongos o algas inofensivas que darán sabor a tierra en tu siguiente ruta.",
+        "Tras realizar el retrolavado normal, prepara una solución desinfectante muy suave mezclando un tapón pequeño de lejía doméstica sin perfume (hipoclorito sódico al 5 %) en 1 litro de agua limpia. Haz pasar esa mezcla por el filtro (o inyéctala con la jeringa), sacude suavemente el exceso de agua sin golpearlo y déjalo secar en un lugar ventilado y a la sombra durante varios días antes de cerrar la bolsa."
+      ],
+      "bullets": [
+        "No metas nunca un filtro de fibra hueca en el microondas ni en agua hirviendo.",
+        "No uses lejía perfumada ni detergentes jabonosos.",
+        "Anota la fecha del último retrolavado y desinfección en una etiqueta."
+      ]
+    },
+    {
+      "id": "como-saber-si-el-filtro-murio",
+      "heading": "Señales de que debes jubilar tu filtro de fibra hueca",
+      "level": 2,
+      "paragraphs": [
+        "Existen dos motivos para desechar inmediatamente un Sawyer o LifeStraw: que se haya congelado estando húmedo (por mínima sospecha que tengas) o que haya sufrido una caída fuerte sobre roca que pueda haber agrietado el sellado interno de resina epoxi.",
+        "Por el contrario, si el problema es simplemente que el agua no pasa incluso tras cinco retrolavados con jeringa, prueba primero el remojo en agua tibia (unos 40–45 °C) con un poco de vinagre blanco al 10 % para disolver posibles depósitos calcáreos. Si tras eso sigue bloqueado, es señal de colmatación irreversible por arcilla coloidal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Accesorios que facilitan el mantenimiento en ruta",
+    "paragraphs": [
+      "Si haces travesías de varios días con un Sawyer Squeeze, sustituir la bolsa original por una bolsa de TPU de boca ancha (tipo CNOC Vecto) y llevar un pequeño acoplador azul de 28 mm te ahorrará cargar la jeringa y te permitirá rellenar el agua en arroyos poco profundos en segundos.",
+      "Para salidas cortas de fin de semana, el LifeStraw Peak Squeeze ya incluye una bolsa más resistente y jeringa lista para usar nada más volver a casa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo hacer el retrolavado del Sawyer con agua del río sin filtrar?",
+      "answer": "Nunca. Si metes agua sin filtrar en la jeringa y la inyectas por la boquilla de salida, estarás introduciendo bacterias y protozoos directamente en la cara limpia de las fibras huecas, anulando la seguridad del filtro en los siguientes usos."
+    },
+    {
+      "question": "¿Cada cuánto tiempo debo hacer backflush en ruta?",
+      "answer": "Depende de la turbidez del agua. En arroyos cristalinos de alta montaña puede bastar con hacerlo al terminar el viaje en casa; en aguas con barro, hojas o taninos, conviene hacerlo cada 1 o 2 días o en cuanto notes que el caudal disminuye a la mitad."
+    },
+    {
+      "question": "¿Sirve el vinagre para limpiar un filtro de fibra hueca atascado?",
+      "answer": "Sí, si se ha endurecido cal o minerales tras secarse. Un remojo breve (30–60 minutos) en agua tibia con un 10 % de vinagre blanco, seguido de un retrolavado abundante con agua limpia, suele recuperar el flujo sin dañar la membrana."
+    },
+    {
+      "question": "¿Cómo sé con seguridad si mi filtro se congeló y se rompió?",
+      "answer": "No hay una prueba visual fiable en casa que garantice la integridad de poros de 0.1 micras. Si el filtro estuvo mojado a temperaturas bajo cero sin protección dentro de tu saco o chaqueta, los fabricantes recomiendan desecharlo y comprar uno nuevo por seguridad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-gravedad-acero-inoxidable",
+    "diferencia-filtrar-vs-purificar-agua-bacterias-virus",
+    "como-mantener-limpiar-velas-ceramicas-doulton-berkefeld",
+    "que-paso-con-berkey-alternativas-certificadas-nsf"
+  ]
+}

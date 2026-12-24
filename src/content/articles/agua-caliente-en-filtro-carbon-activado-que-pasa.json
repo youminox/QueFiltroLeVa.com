@@ -1,0 +1,199 @@
+{
+  "id": 176,
+  "slug": "agua-caliente-en-filtro-carbon-activado-que-pasa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-grifo-bajo-fregadero",
+  "title": "Qué Pasa si Pasas Agua Caliente por un Filtro de Grifo o Bajo Tarja",
+  "metaDescription": "Por qué temperaturas superiores a 38°C liberan contaminantes adsorbidos, deforman membranas de fibra hueca y arruinan el cartucho.",
+  "primaryKeyword": "que pasa si paso agua caliente por un filtro de grifo de carbon",
+  "secondaryKeywords": [
+    "que pasa si paso agua caliente por un filtro de grifo de carbon guia",
+    "filtros grifo bajo fregadero mantenimiento",
+    "Brita On Tap Pro V-MF solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: que pasa si paso agua caliente por un filtro de grifo de carbon.",
+  "amazonBrandsModels": [
+    "Brita On Tap Pro V-MF",
+    "Philips AWP3754"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Carbón Activado (CTO/GAC) + Fibra Hueca (UF)",
+    "compatibleSystems": "Filtros de grifo (On Tap) y sistemas bajo fregadero",
+    "micronRating": "0.1 µm (UF) / 0.5 µm (carbón bloque)",
+    "certifications": "Temperatura máxima de operación: 35°C – 38°C (100°F)",
+    "serviceLife": "3 a 12 meses (si se respeta el uso exclusivo en agua fría)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1437,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Pasar agua caliente (por encima de 38 °C) a través de un filtro de carbón activado provoca la desorción térmica: los poros del carbón se dilatan y liberan de golpe al vaso contaminantes orgánicos, cloro y metales previamente retenidos. Además, el calor deforma las fibras huecas de ultrafiltración, derrite los adhesivos internos del cartucho y favorece la proliferación bacteriana.",
+  "comparisonTable": {
+    "caption": "Efectos físicos y químicos según la temperatura del agua en el cartucho",
+    "headers": [
+      "Rango de temperatura",
+      "Efecto en carbón activado",
+      "Efecto en fibra hueca / juntas",
+      "Estado del cartucho"
+    ],
+    "rows": [
+      [
+        "4 °C – 25 °C (Agua fría)",
+        "Adsorción óptima y estable",
+        "Sellado hermético intacto",
+        "Óptimo (vida útil completa)"
+      ],
+      [
+        "26 °C – 38 °C (Templada)",
+        "Reducción ligera de capacidad de retención",
+        "Sin daños estructurales inmediatos",
+        "Aceptable de forma puntual"
+      ],
+      [
+        "40 °C – 55 °C (Caliente)",
+        "Desorción térmica: libera compuestos retenidos",
+        "Ablanda adhesivos y deforma fibras UF",
+        "Dañado / riesgo de fuga o bypass"
+      ],
+      [
+        "> 60 °C (Muy caliente)",
+        "Colapso de aglutinantes y finos de carbón",
+        "Deformación de carcasa ABS y juntas EPDM",
+        "Inservible: sustituir de inmediato"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Brita On Tap Pro V-MF (Con Selector de 3 Modos)",
+      "badge": "Protección Mecánica Antigolpe Térmico",
+      "bestFor": "Quienes lavan platos con agua caliente en el mismo grifo de la cocina y quieren evitar errores.",
+      "technology": "Carbón activado + fibra hueca de 0.1 micras + válvula desviadora",
+      "certifications": "Norma alimentaria europea / Filtración de 99.99% bacterias",
+      "capacityOrLife": "600 litros o 4 meses",
+      "priceRange": "42–55 €/$",
+      "keySpecs": [
+        "Palanca lateral de 3 posiciones: filtrada, chorro normal y ducha sin filtrar",
+        "Pantalla LCD con cuenta atrás de litros reales",
+        "Desvía el agua caliente fuera del cartucho cuando está en modo ducha/normal",
+        "Incluye adaptadores para la mayoría de grifos estándar"
+      ],
+      "pros": [
+        "Al usar el modo normal o ducha para fregar, el agua caliente nunca toca el filtro",
+        "Retiene microplásticos, bacterias (99.99%), cloro y pesticidas a 0.1 micras",
+        "Instalación en 2 minutos sin herramientas"
+      ],
+      "cons": [
+        "Si olvidas cambiar la palanca de 'filtrada' a 'normal' antes de abrir el agua caliente, dañarás la membrana UF",
+        "No compatible con grifos de caño extraíble o cuadrado"
+      ],
+      "analysis": "El Brita On Tap Pro V-MF es uno de los filtros de grifo más vendidos precisamente porque incorpora una válvula desviadora mecánica robusta que permite usar el agua caliente del fregadero sin pasar por el cartucho. Cuando colocas la palanca en posición de chorro normal o ducha, el agua caliente circula directamente por el cuerpo exterior hacia el aireador inferior sin entrar en contacto con la fibra hueca ni con el bloque de carbón. Eso sí, requiere un hábito claro: devolver siempre la palanca a modo sin filtrar tras llenar la jarra o el vaso, para que la siguiente persona que abra el grifo en caliente no fría la membrana de 0.1 micras.",
+      "queryES": "Brita On Tap Pro V-MF filtro grifo",
+      "queryUS": "Brita On Tap faucet water filter system"
+    },
+    {
+      "name": "Philips AWP3754 (Sistema X-Guard Ultra para Grifo)",
+      "badge": "Alternativa Compacta con Selector",
+      "bestFor": "Cocinas con poco espacio bajo el caño que buscan filtración de fibra hueca y carbón.",
+      "technology": "Carbón activado natural + membrana de fibra hueca",
+      "certifications": "Materiales libres de BPA / Pruebas de laboratorio independientes",
+      "capacityOrLife": "1,200 litros o 5–6 meses",
+      "priceRange": "35–48 €/$",
+      "keySpecs": [
+        "Capacidad de hasta 1,200 litros por cartucho AWP315",
+        "Selector giratorio entre agua filtrada (fría) y agua de red",
+        "Temperatura de entrada admitida de 5 a 38 °C",
+        "Temporizador manual integrado en el cabezal"
+      ],
+      "pros": [
+        "Doble de capacidad nominal por cartucho frente a modelos de 600 L",
+        "Diseño discreto que no bloquea ollas grandes en el fregadero",
+        "Cambia de modo filtrado a sin filtrar con un cuarto de vuelta"
+      ],
+      "cons": [
+        "También exige recordar desactivar el modo filtrado antes de abrir el agua caliente",
+        "No reduce la cal (dureza total)"
+      ],
+      "analysis": "El Philips X-Guard Ultra (AWP3754) comparte la misma arquitectura de protección por válvula selectora, pero destaca por ofrecer cartuchos con una capacidad de hasta 1,200 litros. Su manual especifica de forma tajante un límite térmico de 38 °C en modo filtrado. Si alguna vez abres el agua caliente durante unos segundos por descuido, notarás que el agua sale turbia o con un olor metálico-químico: en ese caso, conviene purgar con agua fría durante 2 minutos si el contacto fue breve, o reemplazar el cartucho si el agua superó los 50 °C durante más de medio minuto.",
+      "queryES": "Philips AWP3754 X-Guard Ultra filtro grifo",
+      "queryUS": "Philips X-Guard Ultra faucet filter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-la-desorcion-termica-en-el-carbon",
+      "heading": "El fenómeno de la desorción térmica: por qué el carbón 'escupe' lo retenido",
+      "level": 2,
+      "paragraphs": [
+        "El carbón activado no destruye los contaminantes: los atrapa en su red microscópica de poros mediante fuerzas de atracción física llamadas fuerzas de Van der Waals. Este proceso, conocido como adsorción, depende estrechamente de la energía cinética de las moléculas. Cuando el agua está fría (entre 5 °C y 22 °C), las moléculas contaminantes quedan firmemente fijadas en la superficie interna del carbón.",
+        "Al introducir agua caliente por encima de 38–45 °C, el aumento de energía térmica rompe ese equilibrio débil y dilata la estructura porosa. Como consecuencia, se produce una desorción repentina: compuestos orgánicos volátiles, trihalometanos, restos de pesticidas y trazas químicas que el filtro había acumulado durante semanas se desprenden de golpe y pasan concentrados al agua de tu vaso."
+      ],
+      "bullets": [
+        "Nunca uses agua caliente filtrada de un filtro de grifo para acelerar la cocción de pasta o infusiones: filtra agua fría y caliéntala después en olla o hervidor.",
+        "El agua caliente de la caldera o termo también arrastra más metales pesados (cobre, plomo o zinc) disueltos de las propias tuberías domésticas.",
+        "Un filtro bajo fregadero debe conectarse siempre y exclusivamente al latiguillo de agua fría (llave azul)."
+      ]
+    },
+    {
+      "id": "danos-mecanicos-en-membranas-y-juntas",
+      "heading": "Daños físicos irreversibles en fibra hueca, resinas y pegamentos",
+      "level": 2,
+      "paragraphs": [
+        "Los cartuchos modernos de grifo y bajo tarja rara vez contienen solo carbón suelto. Modelos como el Brita On Tap Pro o el Philips X-Guard combinan carbón con haces de membrana de fibra hueca (ultrafiltración a 0.1 micras) sellados en sus extremos con resinas epoxi o poliuretano.",
+        "El agua a 50–65 °C ablanda las resinas de sellado y contrae o deforma los capilares poliméricos de la fibra hueca. Aunque por fuera el cartucho parezca intacto, internamente se crean microfisuras o canales de bypass por donde el agua pasa sin filtrarse. Si el equipo lleva además resina de intercambio iónico para cal, el calor degrada su matriz y libera un olor desagradable a aminas."
+      ],
+      "callout": {
+        "label": "Alerta de Seguridad",
+        "text": "Si pasaste agua hirviendo o muy caliente (>55 °C) durante más de 30 segundos por un filtro de grifo, deséchalo: aunque vuelva a salir agua fría, el bloque interno puede haber perdido su integridad."
+      }
+    },
+    {
+      "id": "que-hacer-si-fue-un-descuido-de-unos-segundos",
+      "heading": "Qué hacer si abriste el agua caliente por descuido durante unos segundos",
+      "level": 2,
+      "paragraphs": [
+        "No todos los despistes obligan a tirar el filtro a la basura. Si la palanca del grifo estaba en posición filtrada, abriste el monomando en caliente y te diste cuenta en los primeros 3 a 5 segundos (antes de que el agua llegara caliente desde la caldera o termo), lo más probable es que el agua que entró al cartucho estuviera aún templada en la tubería.",
+        "En ese caso, cambia inmediatamente el monomando a agua fría al máximo y deja correr el agua en modo filtrado durante 2 o 3 minutos para enfriar el carbón y arrastrar cualquier molécula desorbida. Si el agua llegó a salir humeante a través del filtro, notas olor plástico o ves polvo negro continuo tras purgar, sustituye el cartucho por uno nuevo."
+      ],
+      "bullets": [
+        "En sistemas bajo fregadero, instala siempre la T de derivación exclusivamente en la llave de escuadra del agua fría.",
+        "Si tienes niños o invitados en casa, coloca una pequeña etiqueta junto al selector del filtro de grifo recordando 'Solo agua fría'."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo proteger tu filtro frente al agua caliente en la cocina",
+    "paragraphs": [
+      "La forma más segura de eliminar para siempre el riesgo de choque térmico es instalar un filtro bajo fregadero conectado directamente a la toma de agua fría con su propio grifo auxiliar, o un grifo de 3 vías donde la palanca de agua filtrada es independiente de la palanca mezcladora.",
+      "Si prefieres la comodidad y el bajo precio de un filtro enroscable en el grifo como el Brita On Tap Pro V-MF o el Philips AWP3754, acostúmbrate a dejar siempre el selector en posición de chorro normal después de llenar la jarra."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no existen filtros de carbón para agua caliente de beber?",
+      "answer": "Porque la adsorción física en carbón activado pierde eficacia conforme sube la temperatura y porque el agua caliente sanitaria (ACS) procedente de calderas o termos no está clasificada para consumo directo al disolver más metales de las tuberías y acumular sedimentos del depósito."
+    },
+    {
+      "question": "¿Puedo lavar el filtro de carbón con agua caliente para limpiarlo o desinfectarlo?",
+      "answer": "No, jamás lo hagas. El agua caliente del grifo no esteriliza el cartucho (necesitaría ebullición prolongada, lo que destruiría el plástico y los adhesivos), pero sí dilata los poros, despega el bloque aglutinado y arruina su capacidad de filtración."
+    },
+    {
+      "question": "¿Existen filtros que sí soporten agua caliente en la ducha?",
+      "answer": "Sí, pero no usan solo carbón activado convencional. Los filtros de ducha anticloro emplean medios KDF-55 (aleación de cobre y zinc) y sulfito de calcio, diseñados específicamente para reaccionar con el cloro libre a temperaturas de ducha de entre 35 °C y 45 °C sin desorción."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-grifo-cocina",
+    "mejores-filtros-bajo-fregadero-sin-desague",
+    "brita-on-tap-pro-v-mf-analisis",
+    "brita-on-tap-pro-vs-tapp-ecopro-vs-philips-x-guard"
+  ]
+}

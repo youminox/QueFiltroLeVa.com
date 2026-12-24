@@ -1,0 +1,247 @@
+{
+  "id": 198,
+  "slug": "cada-cuanto-cambiar-filtros-agua-tabla-maestra-mantenimiento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-grifo-bajo-fregadero",
+  "title": "Cada Cuánto Cambiar Cada Filtro de Agua (Tabla Maestra de Litros y Meses)",
+  "metaDescription": "Calendario unificado de reemplazo para jarras, grifos, frigoríficos, sedimentos, carbón, membranas RO, cafeteras y duchas.",
+  "primaryKeyword": "cada cuanto cambiar cada filtro de agua tabla mantenimiento",
+  "secondaryKeywords": [
+    "cada cuanto cambiar cada filtro de agua tabla mantenimiento guia",
+    "filtros grifo bajo fregadero mantenimiento",
+    "Brita Maxtra Pro solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: cada cuanto cambiar cada filtro de agua tabla mantenimiento.",
+  "amazonBrandsModels": [
+    "Brita Maxtra Pro",
+    "Waterdrop WD-10UA",
+    "Samsung DA29-00020B"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Calendario Maestro (1 a 36 meses)",
+    "compatibleSystems": "Jarras, grifos, bajo tarja, neveras, RO, cafeteras y duchas",
+    "micronRating": "0.0001 µm (RO) a 20 µm (sedimentos)",
+    "certifications": "NSF/ANSI 42, 53, 58 y WQA",
+    "serviceLife": "Según volumen (L) y tiempo máximo húmedo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1567,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cada tecnología de filtración tiene un doble límite de caducidad: los litros procesados y el tiempo máximo que el medio puede permanecer húmedo sin desarrollar biopelícula. Las jarras se cambian cada 4 semanas (100–150 L), los filtros de cafetera cada 2 meses, los de grifo cada 3–4 meses, los de frigorífico y ducha cada 6 meses, los cartuchos bajo fregadero cada 12 meses y las membranas de ósmosis inversa cada 24–36 meses.",
+  "comparisonTable": {
+    "caption": "Tabla maestra de mantenimiento: frecuencia por tipo de filtro de agua",
+    "headers": [
+      "Tipo de filtro",
+      "Tiempo máximo",
+      "Capacidad en litros",
+      "Señal de saturación",
+      "Riesgo si se retrasa"
+    ],
+    "rows": [
+      [
+        "Jarra filtrante (ej. Brita Maxtra Pro)",
+        "4 semanas (1 mes)",
+        "100 – 150 L",
+        "Vuelve sabor a cloro o telilla en el té",
+        "Proliferación bacteriana y pérdida antical"
+      ],
+      [
+        "Cafetera superautomática (AquaClean / Intenza)",
+        "2 a 3 meses",
+        "50 – 150 L (según dureza)",
+        "Aviso en pantalla de la máquina",
+        "Obstrucción de caldera y electroválvulas por cal"
+      ],
+      [
+        "Filtro de grifo / llave de cocina",
+        "3 a 4 meses",
+        "600 – 1,200 L",
+        "Caída brusca de caudal o gusto metálico",
+        "Paso de cloro y sedimentos por saturación"
+      ],
+      [
+        "Filtro de frigorífico / nevera",
+        "6 meses",
+        "750 – 1,135 L",
+        "Testigo rojo, chorro débil o hielo turbio",
+        "Fugas por presión interna o mal sabor"
+      ],
+      [
+        "Filtro de ducha (KDF-55 + sulfito)",
+        "6 meses",
+        "30,000 – 45,000 L",
+        "Olor a cloro en vapor y piel tirante",
+        "Apelmazamiento del medio por cal"
+      ],
+      [
+        "Prefiltros RO (sedimentos PP y carbón GAC/CTO)",
+        "6 a 12 meses",
+        "3,000 – 6,000 L",
+        "Subida de TDS y menor producción",
+        "El cloro libre quema la membrana RO"
+      ],
+      [
+        "Bajo fregadero alta capacidad (ej. WD-10UA)",
+        "12 meses",
+        "30,000 L (8,000 gal)",
+        "Pérdida de presión en el grifo auxiliar",
+        "Saturación del carbón y paso de compuestos"
+      ],
+      [
+        "Membrana de ósmosis inversa (RO)",
+        "24 a 36 meses",
+        "10,000 – 15,000 L",
+        "El TDS sube >20–25 % respecto al inicio",
+        "Rechazo excesivo al desagüe y agua dura"
+      ],
+      [
+        "Lámpara ultravioleta (UV)",
+        "12 meses",
+        "9,000 horas continuas",
+        "Alarma de balastro o contador anual",
+        "El tubo brilla pero pierde radiación germicida"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Brita Maxtra Pro Pure Performance (Pack 6)",
+      "badge": "Estándar en Jarras (1 Mes)",
+      "bestFor": "Hogares con jarra filtrante que cumplen el ciclo mensual de 150 litros",
+      "technology": "Carbón activado de cáscara de coco + perlas de intercambio iónico",
+      "certifications": "TÜV SÜD grado alimentario",
+      "capacityOrLife": "150 litros o 4 semanas por cartucho",
+      "priceRange": "32–42 €/$ (pack de 6)",
+      "keySpecs": [
+        "Malla fina adicional para retener micropartículas desde tuberías viejas",
+        "Capacidad ampliada un 50 % frente a los antiguos Maxtra+ (150 L)",
+        "Compatible con todas las jarras Brita estilo Maxtra",
+        "Pack semestral listo para 6 meses continuos"
+      ],
+      "pros": [
+        "Fácil control mensual mediante indicador de tapa",
+        "Reduce eficazmente cloro, cal blanda y trazas de metales",
+        "Disponible en cualquier supermercado o tienda online"
+      ],
+      "cons": [
+        "Coste por litro alto comparado con sistemas bajo fregadero",
+        "No debe estirarse más de 30 días aunque se filtre poca agua"
+      ],
+      "analysis": "Las jarras filtrantes son el sistema con menor margen de error en cuanto a caducidad. El cartucho Brita Maxtra Pro eleva su capacidad química hasta los 150 litros en condiciones de dureza media, pero el límite higiénico sigue marcado en cuatro semanas. Al estar sumergido de forma intermitente en agua declorada a temperatura ambiente, sobrepasar el mes favorece la multiplicación de bacterias heterótrofas inofensivas al principio pero que alteran el sabor y el olor del agua. Comprar packs de seis unidades permite cubrir medio año de consumo con un coste predecible.",
+      "queryES": "Brita Maxtra Pro pack 6 cartuchos",
+      "queryUS": "Brita Maxtra Pro water filter cartridges 6 pack"
+    },
+    {
+      "name": "Waterdrop WD-10UA Bajo Fregadero Alta Capacidad",
+      "badge": "Larga Duración (12 Meses)",
+      "bestFor": "Quienes prefieren olvidarse del mantenimiento durante un año entero bajo la tarja",
+      "technology": "Bloque de carbón sinterizado de alta capacidad (0.5 µm)",
+      "certifications": "NSF/ANSI 42 y 372",
+      "capacityOrLife": "30,000 litros (8,000 galones) o 12 meses",
+      "priceRange": "38–48 €/$ (kit inicial)",
+      "keySpecs": [
+        "Caudal directo de hasta 2.8 L/min conectado a la llave fría",
+        "Cambio rápido por giro de un cuarto de vuelta sin cortar el agua",
+        "Elimina cloro, sedimentos, sabor metálico y óxido",
+        "Cero rechazo de agua al desagüe"
+      ],
+      "pros": [
+        "Un solo recambio al año frente a 12 cartuchos de jarra",
+        "Instalación en 5 minutos sin taladrar la encimera",
+        "Coste anual por litro mínimo"
+      ],
+      "cons": [
+        "No reduce la dureza ni los sólidos disueltos (TDS)",
+        "Requiere espacio libre vertical bajo el fregadero"
+      ],
+      "analysis": "Si estás cansado de cambiar cartuchos cada cuatro semanas o cada trimestre, dar el salto a un filtro bajo fregadero de conexión directa como el Waterdrop WD-10UA simplifica el mantenimiento a una sola intervención anual. Su volumen de carbón comprimido soporta hasta 30,000 litros manteniendo la presión original de tu grifo de cocina. Para familias de tres o cuatro personas supone un ahorro sustancial frente a jarras y botellas, con la ventaja de disponer de agua filtrada al instante al abrir la llave fría.",
+      "queryES": "Waterdrop WD-10UA filtro agua bajo fregadero",
+      "queryUS": "Waterdrop WD-10UA under sink water filter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-doble-litros-o-meses",
+      "heading": "La regla de oro: por qué importa lo que ocurra primero (litros o meses)",
+      "level": 2,
+      "paragraphs": [
+        "Todo fabricante expresa la vida útil de sus cartuchos con dos cifras unidas por una conjunción clave: por ejemplo, '757 litros o 6 meses, lo que suceda antes'. Muchos usuarios creen que si viven solos y apenas gastan la mitad de los litros, pueden estirar el filtro el doble de tiempo. Ese error compromete tanto la calidad del agua como la salud del propio equipo.",
+        "El límite en litros mide la saturación química del medio filtrante: cuando los poros del carbón activado se llenan de cloro y compuestos orgánicos, dejan de adsorber contaminantes y pueden incluso liberarlos de golpe (efecto de desorción). En cambio, el límite en meses responde a la higiene microbiológica: una vez mojado, un filtro retiene materia orgánica y elimina el cloro que protegía el agua, creando un ambiente húmedo ideal para el crecimiento de biopelícula."
+      ],
+      "bullets": [
+        "Familias numerosas o agua muy clorada/turbia: se agota antes por litros o por colmatación física.",
+        "Segundas residencias o personas solas: caduca antes por tiempo en húmedo.",
+        "Nunca reutilices un filtro que haya permanecido seco o estancado durante varias semanas de vacaciones sin purgarlo o cambiarlo."
+      ]
+    },
+    {
+      "id": "como-saber-si-filtro-saturado",
+      "heading": "Cinco señales prácticas de que tu filtro ya pasó su fecha útil",
+      "level": 2,
+      "paragraphs": [
+        "No siempre hace falta llevar una hoja de cálculo para detectar un cartucho agotado. Tu propio paladar y el comportamiento hidráulico del sistema ofrecen pistas inmediatas cuando la capacidad de retención llega a su fin.",
+        "En filtros de grifo, frigorífico y sedimentos, la señal más temprana es la caída de presión. Si el chorro tarda el doble en llenar un vaso o la fábrica de hielo produce cubitos huecos y pequeños, los poros mecánicos están bloqueados por limo y óxido. En ósmosis inversa, en cambio, la membrana puede seguir dando agua pero con un medidor TDS que sube progresivamente desde 15–25 ppm hasta superar los 60–80 ppm."
+      ],
+      "bullets": [
+        "Regreso del olor a piscina (cloro libre) o gusto terroso al beber.",
+        "Aparición de película iridiscente o posos blancos en infusiones y café.",
+        "Disminución notable del caudal en grifo auxiliar o dispensador de nevera.",
+        "Subida superior al 25 % en la lectura de TDS de un equipo de ósmosis.",
+        "Aviso de contador de flujo o testigo luminoso en electrodomésticos."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "En sistemas de ósmosis inversa, cambiar puntualmente los prefiltros de sedimentos y carbón cada 6–12 meses protege la membrana de poliamida frente al cloro libre, alargando su vida útil hasta los 3 años."
+      }
+    },
+    {
+      "id": "caso-especial-duchas-y-uv",
+      "heading": "Casos especiales que suelen olvidarse: filtros de ducha y lámparas UV",
+      "level": 2,
+      "paragraphs": [
+        "Los filtros de ducha basados en KDF-55 (aleación cobre-zinc) y sulfito de calcio trabajan con agua caliente a gran caudal, consumiendo decenas de miles de litros en pocos meses. Aunque el agua siga saliendo con fuerza por los orificios de la alcachofa, los gránulos internos se recubren de carbonato cálcico en zonas de agua dura y dejan de neutralizar el cloro en el vapor a partir del sexto mes.",
+        "Por su parte, las lámparas ultravioleta (UV) utilizadas en pozos o equipos avanzados tienen una trampa visual muy común: el tubo sigue emitiendo luz azul visible después de 12 meses de uso continuo, pero la emisión en la longitud de onda germicida (254 nm) cae por debajo del umbral necesario para inactivar bacterias y virus. Cambiar el bulbo una vez al año y limpiar la funda de cuarzo es obligatorio."
+      ],
+      "bullets": [
+        "Duchas: gira o agita el cartucho si notas apelmazamiento antes del cambio semestral.",
+        "Lámparas UV: sustituye la bombilla cada 9,000 horas (1 año) aunque siga encendida."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo organizar los recambios sin pagar de más ni olvidarte",
+    "paragraphs": [
+      "La forma más práctica de no perder la cuenta es anotar con rotulador permanente la fecha de instalación y la fecha límite directamente sobre la carcasa del filtro o en una etiqueta pegada dentro de la puerta del mueble bajo fregadero.",
+      "Además, comprar packs multipack (de 3 o 6 unidades para jarras y frigoríficos, o kits anuales completos para ósmosis) reduce el precio por cambio entre un 25 % y un 40 % y te asegura tener el repuesto a mano el día que salta el indicador."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo estirar un filtro de jarra 2 meses si solo lo uso para el café?",
+      "answer": "No es recomendable. Aunque hayas filtrado menos de 100 litros, el cartucho permanece húmedo y sin cloro protector en su interior durante 60 días, lo que favorece el crecimiento de bacterias heterótrofas. El límite higiénico máximo en jarras es de 4 a 5 semanas."
+    },
+    {
+      "question": "¿Qué pasa si no cambio los prefiltros de mi ósmosis inversa a tiempo?",
+      "answer": "Si el prefiltro de carbón activado se satura, el cloro libre del agua de red llegará directamente a la membrana de ósmosis inversa y oxidará su capa de poliamida, perforándola de forma irreversible y obligándote a comprar una membrana nueva mucho más cara."
+    },
+    {
+      "question": "¿Cuándo caducan los filtros nuevos sin abrir guardados en el armario?",
+      "answer": "Un filtro de carbón activado o membrana seca sellada herméticamente en su plástico de fábrica no caduca químicamente y puede almacenarse entre 3 y 5 años en un lugar fresco, seco y sin olores fuertes de productos de limpieza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-grifo-cocina",
+    "mejores-filtros-bajo-fregadero-sin-desague",
+    "brita-on-tap-pro-v-mf-analisis",
+    "brita-on-tap-pro-vs-tapp-ecopro-vs-philips-x-guard"
+  ]
+}

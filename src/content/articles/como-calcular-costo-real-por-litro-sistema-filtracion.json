@@ -1,0 +1,225 @@
+{
+  "id": 164,
+  "slug": "como-calcular-costo-real-por-litro-sistema-filtracion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-accesorios-agua",
+  "title": "Cómo Calcular el Costo Real por Litro de Cualquier Sistema de Filtración",
+  "metaDescription": "Fórmula práctica incluyendo precio del equipo amortizado, packs de recambios, límite higiénico mensual y comparación contra agua embotellada.",
+  "primaryKeyword": "como calcular el costo por litro de un filtro de agua",
+  "secondaryKeywords": [
+    "como calcular el costo por litro de un filtro de agua guia",
+    "medidores accesorios agua mantenimiento",
+    "Waterdrop WD-10UA solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: como calcular el costo por litro de un filtro de agua.",
+  "amazonBrandsModels": [
+    "Waterdrop WD-10UA",
+    "Waterdrop Chubby",
+    "Brita Maxtra Pro"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Fórmula TCO / Litro",
+    "compatibleSystems": "Jarras, filtros bajo fregadero y ósmosis inversa",
+    "micronRating": "0.0001 µm a 5 µm según tecnología",
+    "certifications": "Cálculo basado en NSF/ANSI 42, 53 y 58",
+    "serviceLife": "Amortización a 12–36 meses"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "9 min de lectura",
+  "wordCount": 1758,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular el costo real por litro de un filtro de agua divide la inversión del equipo amortizada (por ejemplo a 24 meses) más el gasto total en recambios durante ese periodo entre los litros que realmente consumes, no entre la capacidad máxima teórica del fabricante. Si un cartucho dura 150 litros o 30 días por higiene, manda el límite que llegue primero.",
+  "comparisonTable": {
+    "caption": "Comparativa de costo real por litro (hogar de 3 personas, ~2,200 L/año para beber y cocinar)",
+    "headers": [
+      "Sistema",
+      "Inversión inicial",
+      "Recambios / año",
+      "Litros útiles / año",
+      "Costo real por litro"
+    ],
+    "rows": [
+      [
+        "Agua embotellada (garrafa 5-8 L)",
+        "0 €/$",
+        "440 garrafas",
+        "2,200 L",
+        "0.16 – 0.30 €/L"
+      ],
+      [
+        "Jarra Brita / Waterdrop Chubby",
+        "28 – 40 €/$",
+        "6 – 12 cartuchos",
+        "1,200 – 1,800 L",
+        "0.035 – 0.065 €/L"
+      ],
+      [
+        "Filtro bajo fregadero (Waterdrop WD-10UA)",
+        "45 – 60 €/$",
+        "1 cartucho cada 12 meses",
+        "2,200 L (hasta 30,000 L)",
+        "0.018 – 0.025 €/L"
+      ],
+      [
+        "Ósmosis inversa sin tanque (400-600 GPD)",
+        "280 – 380 €/$",
+        "Prefiltros anuales + membrana cada 2-3 años",
+        "2,200 L (+ rechazo agua)",
+        "0.06 – 0.09 €/L"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Waterdrop WD-10UA Sistema Bajo Fregadero",
+      "badge": "Menor Costo por Litro",
+      "bestFor": "Hogares con agua de red clorada que buscan bajar el gasto anual sin desperdicio de rechazo",
+      "technology": "Bloque de carbón activo de cáscara de coco + KDF",
+      "certifications": "NSF/ANSI 42 y 372 (libre de plomo)",
+      "capacityOrLife": "30,000 litros o 12 meses",
+      "priceRange": "45–60 €/$ (recambio ~30 €/$)",
+      "keySpecs": [
+        "Conexión directa a llave fría existente",
+        "Caudal de 2.8 litros por minuto",
+        "Instalación en 3 minutos sin taladrar",
+        "No reduce minerales disueltos (TDS)"
+      ],
+      "pros": [
+        "Costo operativo inferior a 2 céntimos por litro",
+        "Mantiene el caudal original del grifo de cocina",
+        "Solo requiere un cambio de cartucho al año"
+      ],
+      "cons": [
+        "No elimina cal ni reduce la dureza total",
+        "Requiere espacio libre vertical bajo la tarja o fregadero"
+      ],
+      "analysis": "Cuando se evalúa el costo real por litro en hogares con agua municipal aceptable en dureza, los sistemas bajo fregadero de alta capacidad como el Waterdrop WD-10UA superan ampliamente a las jarras filtrantes. Aunque el cartucho cuesta más por unidad que un recambio de jarra, su capacidad nominal de 30,000 litros permite aprovechar los 12 meses completos de vida higiénica sin saturarse a las cuatro semanas. En una familia de tres o cuatro personas que consume 2,200 litros anuales entre bebida, café y cocción, la amortización del cabezal en dos años más un recambio anual sitúa el litro filtrado por debajo de los 0.025 €/$, menos de una décima parte que el agua embotellada económica.",
+      "queryES": "Waterdrop WD-10UA filtro bajo fregadero",
+      "queryUS": "Waterdrop 10UA under sink water filter"
+    },
+    {
+      "name": "Brita Maxtra Pro Pure Performance (Pack 6)",
+      "badge": "Referencia en Jarras",
+      "bestFor": "Pisos de alquiler o consumo individual de hasta 150 litros mensuales",
+      "technology": "Carbón activo de coco + resina de intercambio iónico",
+      "certifications": "TÜV SÜD grado alimentario",
+      "capacityOrLife": "150 litros o 4 semanas por cartucho",
+      "priceRange": "32–42 €/$ el pack de 6",
+      "keySpecs": [
+        "Compatible con jarras Brita Marella, Style y Aluna",
+        "Malla fina de retención de micropartículas",
+        "Reduce cloro, cal temporal y metales traza",
+        "Pack ahorro reduce un 25% el precio unitario"
+      ],
+      "pros": [
+        "Sin instalación ni herramientas necesarias",
+        "Disponibilidad inmediata en packs multipack",
+        "Mejora rápida del sabor en agua dura"
+      ],
+      "cons": [
+        "El límite higiénico de 4 semanas dispara el costo en hogares grandes",
+        "Capacidad limitada por llenado (1.4 a 2 litros)"
+      ],
+      "analysis": "El error más habitual al presupuestar una jarra filtrante con cartuchos Brita Maxtra Pro es dividir el precio del filtro entre 150 litros suponiendo que durará dos o tres meses en casa de una persona sola. Por seguridad microbiológica, el carbón húmedo a temperatura ambiente o en nevera debe sustituirse a las cuatro semanas aunque solo hayas filtrado 60 litros. En ese escenario, un cartucho comprado en pack de seis a 6 €/$ eleva el costo real a 0.10 €/$ por litro. En cambio, si una pareja consume los 150 litros exactos en 28 días, el costo baja a 0.04 €/$, resultando muy competitivo frente a las garrafas del supermercado.",
+      "queryES": "Brita Maxtra Pro pack 6 filtros",
+      "queryUS": "Brita Maxtra Pro water filter cartridges"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-exacta-costo-litro",
+      "heading": "La fórmula exacta para calcular el costo real por litro",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de fabricantes promocionan sus equipos dividiendo el precio del cartucho entre la capacidad máxima de laboratorio, una cifra que rara vez coincide con el uso doméstico. Para obtener el costo real por litro (TCO o Costo Total de Propiedad), debes aplicar una fórmula que contemple la amortización del equipo, los recambios obligatorios por tiempo y cualquier consumo auxiliar como el agua de rechazo en ósmosis inversa.",
+        "La ecuación recomendada para un horizonte de 24 meses es: Costo por litro = (Precio del equipo + Gasto de recambios en 2 años + Costo del agua desperdiciada) ÷ Litros reales consumidos en 2 años. Este cálculo evita sorpresas cuando un sistema barato de entrada exige cartuchos propietarios costosos cada tres meses."
+      ],
+      "bullets": [
+        "Estima tu consumo real: calcula unos 2 litros por persona al día para beber y otros 1.5 litros diarios en cocina (café, té, caldos).",
+        "Aplica el criterio restrictivo: si el fabricante indica '150 litros o 1 mes', usa siempre el límite que se cumpla primero en tu hogar.",
+        "Incluye los packs de recambio: comprar filtros sueltos suele encarecer el litro entre un 20% y un 35% respecto a los packs de 4, 6 o 12 unidades."
+      ],
+      "callout": {
+        "label": "Regla del Límite Higiénico",
+        "text": "Un cartucho de carbón activo retiene materia orgánica y elimina el cloro residual que desinfecta el agua. Si alargas su uso más allá del plazo mensual o semestral recomendado para ahorrar dinero, el lecho filtrante pierde eficacia y puede favorecer la proliferación bacteriana."
+      }
+    },
+    {
+      "id": "trampa-capacidad-teorica-vs-uso",
+      "heading": "Por qué la capacidad máxima del envase engaña en jarras y grifos",
+      "level": 2,
+      "paragraphs": [
+        "En sistemas pequeños como jarras filtrantes o filtros de rosca para grifo/llave, el volumen de carbón y resina es reducido. Cuando el agua de tu ciudad tiene una dureza elevada (por encima de 250 ppm de TDS o más de 25 grados franceses), la resina de intercambio iónico se satura mucho antes de alcanzar los 150 litros nominales, devolviendo el sabor a cal a las dos o tres semanas.",
+        "En el extremo opuesto, si vives solo y bebes 1.5 litros diarios, consumirás apenas 45 litros al mes. Aunque el cartucho siga teniendo capacidad química, tendrás que desecharlo al día 30 por higiene. Por eso una jarra es económica para parejas o familias de tres personas que exprimen los 150 litros mensuales, mientras que un equipo bajo fregadero de cambio anual compensa muchísimo más en hogares de una sola persona o familias numerosas."
+      ],
+      "bullets": [
+        "Agua muy dura (>300 ppm): reduce la vida útil efectiva de la resina antical entre un 30% y un 40%.",
+        "Hogares unipersonales: sufren el mayor desperdicio de capacidad en jarras por el límite de 28 días.",
+        "Filtros de carbón bajo tarja: suelen tener límite de 6 a 12 meses, adaptándose mejor al consumo bajo."
+      ]
+    },
+    {
+      "id": "costos-ocultos-osmosis-inversa",
+      "heading": "Costos ocultos en ósmosis inversa: rechazo, electricidad y membranas",
+      "level": 2,
+      "paragraphs": [
+        "Al evaluar un equipo de ósmosis inversa (RO), el cálculo no termina en los prefiltros de sedimentos y carbón. Los modelos tradicionales con depósito presurizado presentan una relación de rechazo de 1:3 o 1:4, lo que implica tirar por el desagüe hasta 4 litros de agua de red por cada litro purificado. Aunque el metro cúbico de agua municipal es económico (entre 1.5 y 3.5 €/$ según la región), en un consumo de 2,500 litros anuales supone añadir entre 12 y 30 €/$ extra en la factura.",
+        "Los equipos modernos sin tanque (tankless) de 400 a 600 GPD mejoran este ratio hasta 2:1 (dos litros puros por uno de rechazo), pero incorporan una bomba eléctrica de refuerzo y cartuchos tipo bayoneta propietarios. Para calcular su costo real por litro, amortiza el equipo a 36 meses, suma dos juegos anuales de prefiltros y añade un tercio del valor de la membrana RO cada año."
+      ],
+      "bullets": [
+        "Ósmosis tradicional 5 etapas: recambios universales muy baratos (25–35 €/año), pero mayor gasto de agua por rechazo.",
+        "Ósmosis tankless: menor desperdicio de agua y cero riesgo de estancamiento, pero cartuchos propietarios de 60–110 €/año.",
+        "Electricidad de bomba booster: consumo marginal (~2–4 €/$ al año en uso doméstico normal)."
+      ]
+    },
+    {
+      "id": "comparacion-agua-embotellada",
+      "heading": "Punto de equilibrio frente al agua embotellada",
+      "level": 2,
+      "paragraphs": [
+        "Una familia que compra garrafas de 5 o 6 litros de marca blanca gasta de media entre 0.16 y 0.25 €/$ por litro. Si prefiere marcas de mineralización muy débil en botellas de 1.5 litros, el desembolso sube fácilmente a 0.45–0.65 €/L. Frente a estas cifras, cualquier sistema de filtración doméstico resulta rentable a partir del segundo o tercer mes.",
+        "Incluso un equipo de ósmosis inversa sin tanque de gama media-alta, cuya inversión inicial ronda los 320 €/$, alcanza el punto de equilibrio en unos 8 a 10 meses frente al agua embotellada en garrafa. A partir del segundo año, el ahorro neto supera los 350 €/$ anuales, sin contar la eliminación de residuos plásticos y el esfuerzo físico de cargar peso desde el supermercado."
+      ],
+      "bullets": [
+        "Jarra filtrante: amortizada en menos de 4 semanas frente a botellas de 1.5 L.",
+        "Filtro bajo fregadero: amortizado en 2 meses frente a garrafas de 5 L.",
+        "Ósmosis inversa sin tanque: amortizada entre el mes 8 y el mes 12 en hogares de 3–4 personas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el sistema más rentable según tu consumo real",
+    "paragraphs": [
+      "Antes de decidirte por un filtro, mide tu consumo diario real durante una semana y verifica la dureza del agua de tu municipio. Si tu agua es blanda o media y solo quieres eliminar el sabor a cloro y microplásticos, un sistema bajo fregadero de carbón en bloque como el Waterdrop WD-10UA te ofrecerá el costo por litro más bajo del mercado (en torno a 0.02 €/$) sin mantenimiento mensual.",
+      "Si el agua de tu zona tiene cal abundante o un nivel de TDS superior a 400 ppm y buscas la pureza equivalente al agua embotellada de mineralización muy débil, invierte en una ósmosis inversa de bajo rechazo. Aunque el costo por litro suba a 0.07–0.09 €/$, seguirá costando menos de la mitad que las garrafas económicas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El costo por litro incluye el agua que se usa para cocinar?",
+      "answer": "Sí, debes incluirla si filtras el agua para lavar verduras, cocer pasta, preparar arroces o hacer café. Si solo contabilizas el agua de bebida directa, el volumen anual baja a la mitad y el costo unitario por litro sube proporcionalmente, aunque sigue siendo muy inferior al agua embotellada."
+    },
+    {
+      "question": "¿Por qué no conviene comprar el filtro más barato si sus recambios son caros?",
+      "answer": "Muchos fabricantes venden la jarra o el cabezal de grifo a precio de saldo para fidelizarte con cartuchos propietarios costosos. En 24 meses, el 80% del gasto total corresponde a los recambios, por lo que siempre debes calcular el precio del paquete de filtros anuales antes de comprar el equipo."
+    },
+    {
+      "question": "¿Cuánto ahorra comprar los cartuchos en packs de 6 o 12 unidades?",
+      "answer": "Adquirir recambios en multipacks reduce el precio por unidad entre un 20% y un 35% frente a la compra individual. Como los cartuchos sellados al vacío no caducan mientras permanezcan secos y en un lugar fresco, almacenar suministro para un año es la forma más rápida de bajar tu costo por litro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-tds-ec-ph-calidad-agua",
+    "que-es-tds-agua-tabla-valores-ppm-ideales-beber",
+    "como-medir-calidad-agua-grifo-en-casa-paso-a-paso",
+    "como-calibrar-medidor-tds-y-medidor-ph-agua"
+  ]
+}

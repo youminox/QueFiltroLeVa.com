@@ -1,0 +1,217 @@
+{
+  "id": 76,
+  "slug": "por-que-sale-hielo-sabor-raro-olor-frigorifico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-refrigerador",
+  "title": "Por Qué el Hielo del Frigorífico Sabe Raro o Huele a Plástico",
+  "metaDescription": "Cómo eliminar olores absorbidos en el congelador, limpiar la cubitera, purgar el filtro nuevo y cada cuánto cambiarlo para hielo cristalino.",
+  "primaryKeyword": "por que el hielo del frigorifico sabe raro o huele mal",
+  "secondaryKeywords": [
+    "por que el hielo del frigorifico sabe raro o huele mal guia",
+    "filtros refrigerador mantenimiento",
+    "Samsung DA97-17376B solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: por que el hielo del frigorifico sabe raro o huele mal.",
+  "amazonBrandsModels": [
+    "Samsung DA97-17376B",
+    "LG LT1000P"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Diagnóstico Sabor/Olor en Cubitera",
+    "compatibleSystems": "Frigoríficos americanos Samsung, LG, Bosch, Whirlpool, Haier",
+    "micronRating": "0.5 µm (carbón bloque NSF 42/53)",
+    "certifications": "NSF/ANSI 42 y 53",
+    "serviceLife": "Cambio de filtro cada 6 meses / limpieza cubitera cada 3 meses"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "8 min de lectura",
+  "wordCount": 1607,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sabor raro o a plástico en el hielo del frigorífico suele deberse a cuatro causas: olores de alimentos absorbidos por el hielo viejo en el congelador (sublimación), un filtro de carbón saturado con más de 6 meses de uso, falta de purgado tras instalar un cartucho nuevo o una manguera trasera económica sin certificación alimentaria. Limpiar la cubitera con bicarbonato y renovar el filtro cada 6 meses resuelve el 90 % de los casos.",
+  "comparisonTable": {
+    "caption": "Guía rápida de diagnóstico: qué provoca cada olor o sabor en el hielo del frigorífico",
+    "headers": [
+      "Síntoma en el hielo",
+      "Causa más probable",
+      "¿El agua fría también sabe mal?",
+      "Solución inmediata",
+      "Prevención"
+    ],
+    "rows": [
+      [
+        "Sabor a 'congelador' o comida",
+        "Hielo antiguo que absorbió olores de alimentos mal cerrados",
+        "No, el agua del dispensador sabe bien",
+        "Vaciar y lavar la cubitera con bicarbonato",
+        "Usar recipientes herméticos y vaciar hielo cada 2 semanas"
+      ],
+      [
+        "Sabor a cloro o tierra",
+        "Filtro de carbón interno agotado (>6 meses) o biofilm",
+        "Sí, tanto agua como hielo saben igual",
+        "Sustituir cartucho NSF y purgar 12–15 litros",
+        "Cambiar el filtro cada 6 meses puntualmente"
+      ],
+      [
+        "Sabor a plástico o goma nuevo",
+        "Nevera recién instalada sin purga o tubo trasero no alimentario",
+        "Sí, especialmente en el primer vaso",
+        "Purgar 20 L y revisar si el tubo es LLDPE/PEX NSF",
+        "Usar tubería alimentaria de 1/4\" certificada NSF"
+      ],
+      [
+        "Motas negras o sabor metálico",
+        "Cartucho nuevo sin purgar o filtro genérico de baja calidad",
+        "Sí, al principio",
+        "Desechar 3–4 jarras de agua y 2 tandas de hielo",
+        "Elegir filtros originales o compatibles certificados NSF 42"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung DA97-17376B (HAF-QIN/EXP) Filtro Original de Agua para Frigorífico",
+      "badge": "Original Samsung NSF",
+      "bestFor": "Frigoríficos Samsung Side-by-Side modernos (series RS68, RS67, RF23, RF28) con filtro vertical inferior",
+      "technology": "Bloque de carbón activado de alta densidad (0.5 micras)",
+      "certifications": "NSF/ANSI 42, 53 y 401",
+      "capacityOrLife": "1,135 litros (300 galones) o 6 meses",
+      "priceRange": "38–52 €/$",
+      "keySpecs": [
+        "Elimina más del 99 % de cloro, olores, plomo y quistes",
+        "Encaje de cuarto de vuelta hermético antifugas",
+        "No libera exceso de polvo negro tras la purga inicial",
+        "Compatible exacto con referencia HAF-QIN/EXP"
+      ],
+      "pros": [
+        "Garantiza caudal óptimo para la máquina de hielo sin taponamientos",
+        "Carbón de coco de alta pureza que elimina sabores químicos al instante",
+        "Ajuste perfecto en el cabezal sin forzar la junta"
+      ],
+      "cons": [
+        "Precio elevado frente a compatibles de marca blanca",
+        "No reduce la cal disuelta (ningún filtro de nevera estándar lo hace)"
+      ],
+      "analysis": "Cuando un frigorífico Samsung moderno empieza a producir hielo con sabor amargo o a cloro, la causa más frecuente es haber alargado el cartucho DA97-17376B más allá de los 6 meses o haber montado un compatible demasiado económico con carbón de baja calidad. El bloque de carbón original HAF-QIN está certificado bajo las normas NSF 42, 53 y 401, asegurando una retención homogénea de olores y compuestos orgánicos volátiles sin restringir la presión que necesita la electroválvula de la cubitera.",
+      "queryES": "samsung da97-17376b filtro original",
+      "queryUS": "samsung haf-qin da97-17376b water filter"
+    },
+    {
+      "name": "LG LT1000P (ADQ74793501) Filtro Original para Frigorífico LG",
+      "badge": "Original LG NSF",
+      "bestFor": "Frigoríficos LG InstaView, Door-in-Door y Side-by-Side actuales",
+      "technology": "Carbón activado en bloque de cáscara de coco (0.5 micras)",
+      "certifications": "NSF/ANSI 42, 53 y 401",
+      "capacityOrLife": "757 litros (200 galones) o 6 meses",
+      "priceRange": "36–49 €/$",
+      "keySpecs": [
+        "Referencia oficial ADQ74793501 / MDJ64844601",
+        "Reduce cloro, pesticidas, metales pesados y sabores extraños",
+        "Instalación rápida en el interior superior o puerta",
+        "Diseñado para mantener presión estable en dispensadores Craft Ice"
+      ],
+      "pros": [
+        "Sabor neutro limpio tanto en agua fría como en cubitos",
+        "Cabezal robusto sin riesgo de rotura de pestañas",
+        "Amplia disponibilidad en packs individuales o dobles"
+      ],
+      "cons": [
+        "Capacidad de 757 litros algo menor que generaciones anteriores (cámbialo cada 6 meses sin falta)",
+        "Si hay hielo viejo en el cajón, cambiar el filtro por sí solo no quitará el olor ya absorbido"
+      ],
+      "analysis": "En los frigoríficos LG con sistema InstaView o fábrica de hielo en puerta, el agua recorre conductos estrechos antes de llegar al molde de la cubitera. Un cartucho LG LT1000P original en buen estado mantiene el agua libre de cloro y compuestos orgánicos que, al congelarse, se concentran en el centro del cubito y acentúan los malos sabores. Tras instalarlo, es fundamental purgar al menos 10 litros por el dispensador para arrastrar el aire y el polvo fino de carbón.",
+      "queryES": "lg lt1000p filtro agua original",
+      "queryUS": "lg lt1000p adq74793501 water filter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-del-vaso-agua-vs-hielo",
+      "heading": "La prueba definitiva: ¿sabe mal el hielo o también el agua fría?",
+      "level": 2,
+      "paragraphs": [
+        "Antes de gastar dinero en recambios, haz una prueba de 30 segundos en tu cocina: llena un vaso con agua del dispensador del frigorífico (sin hielo) y pruébala; luego coge un cubito de la cubitera, déjalo derretir un poco en otro vaso limpio y huélelo. Esta comparación te dará el diagnóstico exacto al instante.",
+        "Si el agua fría del dispensador sabe limpia y neutra pero el hielo huele a ajo, pescado o 'a congelador', el problema no tiene nada que ver con el filtro ni con la tubería. El hielo es un material poroso que, mediante sublimación y condensación en el aire circulante del congelador (especialmente en modelos No Frost que comparten flujo de aire), actúa como una esponja absorbiendo los olores de cualquier alimento que no esté herméticamente cerrado."
+      ],
+      "bullets": [
+        "Solo sabe mal el hielo -> Problema de olores en el congelador, cubitera sucia o hielo almacenado demasiadas semanas.",
+        "Saben mal tanto el agua fría como el hielo -> Problema en el filtro de carbón agotado, falta de purga o manguera trasera de mala calidad.",
+        "Solo sabe mal el primer vaso de la mañana -> Agua estancada en el serpentín interno o tubo plástico de baja calidad."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si casi no gastas hielo en invierno, los cubitos de la parte inferior del cajón pueden llevar ahí dos meses encogiéndose y absorbiendo olores. Vacía la cubitera por completo cada 15 días aunque no la hayas gastado."
+      }
+    },
+    {
+      "id": "limpiar-cubitera-eliminar-olores",
+      "heading": "Cómo limpiar la cubitera y eliminar el olor a plástico del congelador",
+      "level": 2,
+      "paragraphs": [
+        "En un frigorífico nuevo recién estrenado, es muy habitual notar un olor químico o a plástico en las primeras tandas de hielo debido a los restos de fabricación de las bandejas de ABS y las siliconas de sellado. Lo mismo ocurre si algún alimento derramó líquido o dejó olor persistente en el cajón.",
+        "Para resetear el sabor, apaga el interruptor de la fábrica de hielo, extrae el cajón contenedor de cubitos y tira todo el hielo acumulado. Lávalo a mano con agua tibia y dos cucharadas de bicarbonato sódico (evita detergentes muy perfumados o lejía concentrada, porque el plástico absorbe el perfume a limón y luego lo pasa al hielo). Aclara bien y sécalo al 100 % antes de volver a encajarlo."
+      ],
+      "bullets": [
+        "Coloca una caja abierta de bicarbonato sódico o un filtro desodorizante de carbón activo en una esquina del congelador.",
+        "Revisa que carnes, pescados, guisos o helados abiertos estén en tápers herméticos o bolsas zip.",
+        "Tras limpiar la cubitera, desecha siempre la primera tanda completa de cubitos nuevos."
+      ],
+      "callout": {
+        "label": "Atención",
+        "text": "Nunca metas la cubitera automática con motor o sinfín metálico en el lavavajillas a alta temperatura: puede deformar el plástico y dañar los engranajes."
+      }
+    },
+    {
+      "id": "purga-filtro-y-manguera-trasera",
+      "heading": "Purga correcta del filtro y revisión de la manguera de 1/4\"",
+      "level": 2,
+      "paragraphs": [
+        "Si el sabor extraño aparece tanto en el agua como en el hielo, revisa cuándo cambiaste el filtro por última vez. Pasados 6 meses (o el volumen indicado por el fabricante), el carbón activo se satura, deja de retener el cloro y puede desarrollar biofilm en su interior.",
+        "Al instalar un filtro nuevo, el error clásico es purgar solo un par de vasos. Los fabricantes recomiendan dejar correr entre 10 y 15 litros de agua por el dispensador (unos 3–4 minutos en intervalos de 30 segundos) para expulsar todo el aire comprimido y el polvo de carbón. Y si tu nevera es nueva y el sabor a manguera persiste tras purgar 20 litros, comprueba el tubo trasero de 1/4\": sustituye cualquier manguera de PVC transparente blando por tubería LLDPE o PEX certificada NSF."
+      ],
+      "bullets": [
+        "Si tienes la nevera conectada a una ósmosis inversa y aún conservas el filtro interno puesto, retíralo o pon un tapón bypass: un filtro húmedo con agua sin cloro se contamina antes.",
+        "Verifica la fecha de caducidad de filtros compatibles almacenados durante años en trasteros húmedos."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Un hielo completamente opaco o blanquecino con sabor salado suele indicar agua muy dura sin descalcificar; aunque el filtro de carbón quita el olor a cloro, solo una ósmosis inversa elimina la cal disuelta."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué recambio elegir para recuperar el hielo cristalino",
+    "paragraphs": [
+      "Si confirmas que el problema viene del filtro agotado o de un compatible económico que deja sabor químico, vuelve al cartucho original de tu marca (Samsung DA97-17376B, LG LT1000P, Bosch UltraClarity) o elige un compatible que exhiba certificación verificable NSF/ANSI 42 y 53.",
+      "Si por el contrario el agua del dispensador ya sale perfecta pero el problema es la dureza extrema de tu ciudad (cubitos blancos que dejan poso al derretirse en el whisky o el café), ningún cartucho de nevera lo resolverá por sí solo: la solución definitiva es conectar el frigorífico a un equipo de ósmosis inversa mediante un kit de derivación de 1/4\"."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué el hielo nuevo sabe a plástico después de cambiar el filtro?",
+      "answer": "Porque falta purgar el circuito. Un filtro de carbón nuevo contiene aire atrapado y micropartículas de fabricación; si no dejas correr entre 10 y 15 litros por el dispensador de agua antes de activar la fábrica de hielo, los primeros cubitos congelarán ese agua con sabor residual."
+    },
+    {
+      "question": "¿El filtro del frigorífico quita el sabor a cal del hielo?",
+      "answer": "No. Los filtros internos de frigoríficos son de carbón activado en bloque y están diseñados para eliminar cloro, olores, sedimentos y metales pesados como el plomo, pero dejan pasar los minerales disueltos (calcio y magnesio). Para eliminar la cal del hielo necesitas conectar la nevera a una ósmosis inversa."
+    },
+    {
+      "question": "¿Cada cuánto tiempo debo vaciar la cubitera si apenas uso hielo?",
+      "answer": "Aunque la máquina de hielo esté llena, es recomendable vaciar y renovar el hielo cada 2 o 3 semanas. Con el paso del tiempo, los cubitos viejos se subliman (se encogen y se pegan entre sí) y absorben olores de otros alimentos guardados en el congelador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-frigorificos-refrigeradores",
+    "samsung-da29-00020b-haf-cin-analisis-compatibles",
+    "lg-lt1000p-adq74793501-analisis-compatibles",
+    "bosch-ultraclarity-pro-borplftr50-11032531-analisis"
+  ]
+}

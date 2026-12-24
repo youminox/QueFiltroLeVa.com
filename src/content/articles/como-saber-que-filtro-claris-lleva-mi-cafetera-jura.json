@@ -1,0 +1,206 @@
+{
+  "id": 101,
+  "slug": "como-saber-que-filtro-claris-lleva-mi-cafetera-jura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-cafeteras-electrodomesticos",
+  "title": "Cómo Saber Qué Filtro Claris Lleva tu Cafetera Jura (Smart+, Blue o White)",
+  "metaDescription": "Identifica por color y forma del soporte del depósito (hexagonal gris RFID, azul o redondo blanco) el cartucho exacto de tu Jura.",
+  "primaryKeyword": "como saber que filtro claris lleva mi cafetera jura smart blue white",
+  "secondaryKeywords": [
+    "como saber que filtro claris lleva mi cafetera jura smart blue white guia",
+    "filtros cafeteras electrodomesticos mantenimiento",
+    "Jura Claris Smart+ solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: como saber que filtro claris lleva mi cafetera jura smart blue white.",
+  "amazonBrandsModels": [
+    "Jura Claris Smart+",
+    "Jura Claris Blue"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Claris Smart+ (24232) / Blue (71312) / White (60209)",
+    "compatibleSystems": "Cafeteras superautomáticas Jura (series E, ENA, J, S, Z, X, Impressa)",
+    "micronRating": "Filtración granular ascendente (resina + carbón)",
+    "certifications": "TÜV Rheinland higiene y calidad alimentaria",
+    "serviceLife": "2 meses o 50 L (según dureza del agua)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1576,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber qué filtro Claris lleva tu cafetera Jura, retira el depósito de agua y mira el color y la forma del soporte situado en el fondo: si el soporte es gris claro de forma hexagonal, lleva Claris Smart+; si el soporte es azul hexagonal, lleva Claris Blue; y si el soporte es blanco o negro redondo con pestañas, lleva Claris White.",
+  "comparisonTable": {
+    "caption": "Guía visual de identificación de filtros Jura Claris según soporte del depósito",
+    "headers": [
+      "Modelo de filtro",
+      "Color y forma del soporte en el depósito",
+      "Tecnología / Chip",
+      "Series Jura habituales",
+      "Referencia OEM"
+    ],
+    "rows": [
+      [
+        "Jura Claris Smart+",
+        "Gris claro hexagonal (con sensor en base)",
+        "RFID (I.W.S. Intelligent Water System)",
+        "E6, E8, S8, J6, Z6, Z8, Z10, ENA 4, ENA 8, D6",
+        "24232 / 71794"
+      ],
+      [
+        "Jura Claris Blue",
+        "Azul hexagonal (sin chip RFID)",
+        "Mecánico sin chip",
+        "ENA 3/5/7/9, F50/F70/F85/F9, Impressa C/E/F/J/S/Z (2009–2015)",
+        "71312 / 67007"
+      ],
+      [
+        "Jura Claris White",
+        "Blanco o negro redondo (clip de 2 pestañas)",
+        "Mecánico sin chip",
+        "Impressa anteriores a 2009 (S9, X7, X9, C5 antiguo, E10–E85)",
+        "60209 / 7520"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jura Claris Smart+ Cartucho de Filtro Original (Pack 3)",
+      "badge": "Original RFID (Modelos Actuales)",
+      "bestFor": "Cafeteras Jura modernas con Sistema Inteligente de Agua (I.W.S.)",
+      "technology": "Resina de intercambio iónico + carbón activado + depósito inferior estabilizador",
+      "certifications": "TÜV Rheinland Certificado Higiénico",
+      "capacityOrLife": "50 litros o máximo 2 meses",
+      "priceRange": "42–55 €/$ (pack de 3)",
+      "keySpecs": [
+        "Chip RFID integrado en la base que comunica con la cafetera",
+        "La máquina detecta automáticamente cuándo se inserta y cuándo caduca",
+        "Incorpora cápsula inferior con minerales naturales que estabilizan el pH",
+        "Compatible con todas las Jura con soporte gris hexagonal"
+      ],
+      "pros": [
+        "Elimina la configuración manual del filtro en el menú",
+        "El plus (+) añade protección extra contra cal en el propio depósito antes de bombear",
+        "Ajuste perfecto sin errores de lectura RFID"
+      ],
+      "cons": [
+        "Precio elevado frente a compatibles sin chip",
+        "No sirve en máquinas antiguas con soporte azul o blanco"
+      ],
+      "analysis": "El Jura Claris Smart+ es la evolución directa del Claris Smart original. Incorpora una pequeña cápsula en la parte inferior con ingredientes minerales naturales que estabilizan el agua estancada en el fondo del depósito, frenando la precipitación de cal incluso cuando la cafetera está apagada. Su rasgo clave es el chip RFID: si tu Jura tiene soporte gris hexagonal, detectará el cartucho al instante y ajustará los ciclos de descalcificación sin que tengas que pulsar nada. Usar compatibles sin chip en estas máquinas obliga a desactivar el aviso o provoca alertas constantes en pantalla.",
+      "queryES": "Jura Claris Smart+ filtro original",
+      "queryUS": "Jura Claris Smart+ water filter"
+    },
+    {
+      "name": "Jura Claris Blue Cartucho de Filtro Original",
+      "badge": "Original Soporte Azul",
+      "bestFor": "Cafeteras Jura fabricadas aproximadamente entre 2009 y 2015 con soporte azul",
+      "technology": "Granulado profesional de flujo ascendente (carbón + resina antical)",
+      "certifications": "TÜV Rheinland",
+      "capacityOrLife": "50 litros o máximo 2 meses",
+      "priceRange": "15–20 €/$ (unidad) / 40–50 €/$ (pack 3)",
+      "keySpecs": [
+        "Base hexagonal azul para encaje directo en soporte azul",
+        "Funciona por flujo ascendente solo al preparar café o agua caliente",
+        "Reduce cal, cloro, plomo y cobre manteniendo minerales beneficiosos",
+        "Sin chip RFID (requiere activar el filtro en el menú de la cafetera)"
+      ],
+      "pros": [
+        "Encaje mecánico exacto en la gama Impressa y ENA de generación media",
+        "Protege el thermoblock frente a obstrucciones por sarro",
+        "Amplia disponibilidad de recambios originales y compatibles fiables"
+      ],
+      "cons": [
+        "No es intercambiable con el Claris Smart+ aunque ambos tengan base hexagonal",
+        "Requiere confirmación manual en los ajustes de la máquina tras cambiarlo"
+      ],
+      "analysis": "El Jura Claris Blue fue el estándar de la marca durante la transición hacia los sistemas modernos. Aunque su base también es hexagonal, tiene muescas ligeramente distintas a las del Smart+ y carece de chip RFID. Si tu cafetera tiene un soporte azul en el fondo del depósito, este es su cartucho exacto. Su interior combina resina descarbonatadora para evitar que la cal obstruya los finos conductos del grupo térmico y carbón activado para eliminar el sabor a cloro que arruina los aceites del espresso.",
+      "queryES": "Jura Claris Blue filtro original",
+      "queryUS": "Jura Claris Blue water filter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-del-color-del-soporte",
+      "heading": "La regla infalible: mira el color del soporte en el fondo del depósito",
+      "level": 2,
+      "paragraphs": [
+        "Muchas veces la etiqueta trasera de la cafetera está borrada o existen versiones distintas de un mismo modelo según el año de fabricación (por ejemplo, una Jura E8 o una Impressa F50 pueden variar según su generación). Por eso, la forma más segura de no equivocarse al pedir el recambio no es buscar solo por el nombre de la máquina, sino sacar el depósito de agua, vaciarlo y mirar la pieza de plástico que hay en el fondo.",
+        "Jura codificó sus tres generaciones de cartuchos domésticos por color y geometría del encastre. Si ves una base hexagonal de color gris claro, tu máquina utiliza el Sistema Inteligente de Agua (I.W.S.) y necesita obligatoriamente el Claris Smart+. Si la base hexagonal es de color azul intenso, necesitas el Claris Blue. Y si el soporte es redondo con dos pestañas de clip (habitualmente blanco o negro en modelos clásicos), corresponde el Claris White."
+      ],
+      "bullets": [
+        "Soporte gris hexagonal = Claris Smart+ (también reemplaza al antiguo Claris Smart gris).",
+        "Soporte azul hexagonal = Claris Blue (no tiene chip RFID).",
+        "Soporte redondo blanco o negro = Claris White (modelos Impressa antiguos anteriores a 2009)."
+      ],
+      "callout": {
+        "label": "Atención a la Extensión del Soporte",
+        "text": "Si tu soporte azul o blanco está muy profundo o la pieza superior de sujeción se rompió, recuerda que los filtros Blue y White usan una varilla de extensión superior que viene incluida con el depósito, no con el cartucho. Nunca tires esa pieza de plástico al cambiar el filtro viejo."
+      }
+    },
+    {
+      "id": "diferencia-claris-smart-y-smart-plus",
+      "heading": "Diferencia entre Claris Smart y Claris Smart+: ¿son intercambiables?",
+      "level": 2,
+      "paragraphs": [
+        "Si tu manual antiguo menciona el filtro \"Claris Smart\" (a secas) y ahora en Amazon o en tiendas especializadas solo ves el \"Claris Smart+\", puedes comprarlo con total tranquilidad. El Smart+ sustituye oficialmente al Smart anterior y es 100% retrocompatible con todas las cafeteras Jura que llevan soporte gris hexagonal y sistema RFID.",
+        "La única diferencia técnica está en la base del cartucho: el Smart+ añade un pequeño depósito inferior con minerales naturales que estabilizan el carbonato de calcio en el fondo del tanque mientras la máquina está en reposo. Esto reduce la formación de película caliza alrededor de la válvula de aspiración, manteniendo intactos el caudal y la precisión del sensor RFID."
+      ]
+    },
+    {
+      "id": "que-pasa-si-fuerzo-un-blue-en-una-smart",
+      "heading": "Por qué no debes forzar un Claris Blue en una Jura con soporte gris",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista, el Claris Blue y el Claris Smart+ parecen idénticos porque ambos tienen un pie hexagonal. Sin embargo, las guías laterales son ligeramente distintas para evitar errores de montaje. Si intentas forzar un Claris Blue en una Jura E8 o S8 moderna, además de correr el riesgo de agrietar el soporte del depósito, la cafetera no detectará el chip RFID.",
+        "Cuando la máquina no lee el chip, interpreta que no hay filtro instalado o lanza un error de reconocimiento. Si por emergencia decides usar un filtro compatible sin chip o funcionar sin cartucho usando agua embotellada de mineralización muy débil, debes entrar en los ajustes de la máquina y cambiar manualmente el modo de \"Filtro\" a \"Sin filtro\" para que el equipo pase a pedir descalcificación química periódica."
+      ]
+    },
+    {
+      "id": "como-purgar-e-instalar-sin-aire",
+      "heading": "Cómo instalar y purgar el filtro Claris sin dejar aire en la bomba",
+      "level": 2,
+      "paragraphs": [
+        "Antes de encajar cualquier filtro Claris nuevo, sumérgelo boca abajo en un recipiente con agua limpia durante unos segundos y agítalo suavemente hasta que dejen de salir burbujas de aire. Este cebado previo evita que la bomba de vibración aspire aire seco al arrancar, lo que suele provocar ruidos metálicos fuertes y mensajes de error de llenado.",
+        "Una vez encajado con un clic firme en su soporte (y enroscada la extensión si usas Blue o White), llena el depósito con agua fría del grifo, colócalo en la cafetera y ejecuta el ciclo de enjuague de filtro que muestra la pantalla. Saldrán unos 500 ml de agua por la salida de vapor o agua caliente para limpiar el polvo inicial de carbón y dejar el circuito purgado."
+      ],
+      "bullets": [
+        "Usa siempre agua fría del grifo; el agua caliente daña la resina de intercambio iónico.",
+        "Cambia el cartucho cada 2 meses aunque no hayas llegado a los 50 litros para evitar proliferación bacteriana en el depósito.",
+        "Retira el filtro siempre antes de ejecutar un programa de descalcificación con pastillas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido para comprar el recambio correcto",
+    "paragraphs": [
+      "Comprueba primero el color del encastre en el fondo del depósito: gris hexagonal equivale a Claris Smart+, azul hexagonal a Claris Blue y redondo blanco/negro a Claris White. Si tienes una Jura profesional de gama alta (como las líneas Giga X8 o WE8), ten en cuenta que existen versiones Pro Smart+ más altas diseñadas para depósitos grandes; verifica siempre la capacidad de tu tanque antes de pedir."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un filtro Claris compatible sin chip RFID en una Jura moderna?",
+      "answer": "Físicamente algunos compatibles encajan en el soporte gris, pero si no llevan chip RFID la cafetera no reconocerá el filtro automáticamente y seguirá pidiendo que insertes uno o que descalcifiques antes. Si compras un compatible, asegúrate de que indique explícitamente \"con chip RFID compatible I.W.S.\" o desactiva el modo filtro en el menú."
+    },
+    {
+      "question": "¿La cafetera Jura sigue necesitando descalcificación si uso siempre filtros Claris?",
+      "answer": "Si utilizas el filtro Claris original desde el primer día y lo sustituyes puntualmente cada vez que la máquina lo solicita (cada 50 L o 2 meses), las cafeteras Jura con sistema I.W.S. no suelen pedir descalcificación automática. Aun así, en zonas de agua muy dura es recomendable revisar el grupo y realizar una limpieza de pastillas si notas pérdida de temperatura o caudal."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Claris Smart+ (gris) y el Claris Pro Smart+ (gris grande)?",
+      "answer": "El Claris Smart+ estándar (ref. 24232) mide unos 14 cm de alto y sirve para cafeteras domésticas (series E, S, Z, J, ENA). El Claris Pro Smart+ es mucho más largo y grueso, diseñado exclusivamente para máquinas de oficina o hostelería con depósitos de 2.4 litros o más, como la Jura WE6, WE8 o X8."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-cafeteras-superautomaticas-espresso",
+    "philips-saeco-aquaclean-ca6903-analisis",
+    "como-activar-philips-aquaclean-sin-error-8-filtros",
+    "como-instalar-cebar-filtro-delonghi-dlsc002-sin-aire"
+  ]
+}

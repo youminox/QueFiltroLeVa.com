@@ -1,0 +1,235 @@
+{
+  "id": 156,
+  "slug": "que-ph-debe-tener-agua-potable-agua-alcalina-mito-realidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-accesorios-agua",
+  "title": "Qué pH Debe Tener el Agua Potable (6.5–8.5) y la Verdad del Agua Alcalina",
+  "metaDescription": "Qué dice la ciencia sobre el pH gástrico frente al agua alcalina, cómo influye el pH en el sabor del agua osmotizada y cómo medirlo.",
+  "primaryKeyword": "que ph debe tener el agua potable agua alcalina beneficios reales",
+  "secondaryKeywords": [
+    "que ph debe tener el agua potable agua alcalina beneficios reales guia",
+    "medidores accesorios agua mantenimiento",
+    "Apera AI209 pH20 solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: que ph debe tener el agua potable agua alcalina beneficios reales.",
+  "amazonBrandsModels": [
+    "Apera AI209 pH20",
+    "iSpring RCC7AK"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Escala pH 6.5–8.5",
+    "compatibleSystems": "Agua de red, ósmosis inversa con/sin remineralización",
+    "micronRating": "No aplica (parámetro químico H+)",
+    "certifications": "Directiva UE 2020/2184 / EPA / OMS",
+    "serviceLife": "Calibración de sonda cada 30–60 días"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "10 min de lectura",
+  "wordCount": 1898,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El agua potable segura debe tener un pH entre 6.5 y 8.5 según la OMS, la EPA y la normativa europea. El agua alcalina (pH 8.5–9.5) no modifica el pH de la sangre ni previene enfermedades, ya que el ácido clorhídrico del estómago (pH 1.5–2.0) la neutraliza al instante. Su único beneficio real es corregir el sabor ligeramente ácido del agua de ósmosis inversa y proteger tuberías frente a la corrosión.",
+  "comparisonTable": {
+    "caption": "Rangos de pH del agua según su origen, normativa y efecto práctico",
+    "headers": [
+      "Tipo de agua",
+      "Rango de pH habitual",
+      "Cumple normativa (6.5–8.5)",
+      "Efecto en sabor y tuberías",
+      "Impacto real en el organismo"
+    ],
+    "rows": [
+      [
+        "Ósmosis inversa sin remineralizador",
+        "5.5 – 6.4",
+        "Ligeramente por debajo",
+        "Sabor plano o algo ácido; puede corroer grifería metálica",
+        "Seguro para beber; aporta menos calcio y magnesio"
+      ],
+      [
+        "Agua de red blanda (zonas graníticas)",
+        "6.5 – 7.2",
+        "Sí",
+        "Sabor neutro, sin incrustaciones de cal/sarro",
+        "Hidratación estándar sin alteración metabólica"
+      ],
+      [
+        "Agua de red dura (zonas calcáreas)",
+        "7.4 – 8.3",
+        "Sí",
+        "Sabor mineral intenso; genera cal en cafeteras",
+        "Aporta calcio y bicarbonatos en dieta diaria"
+      ],
+      [
+        "Ósmosis con etapa alcalina (calcita)",
+        "7.5 – 8.5",
+        "Sí",
+        "Sabor más redondo, dulce y equilibrado",
+        "Neutraliza acidez leve en reflujo puntual"
+      ],
+      [
+        "Agua alcalina ionizada comercial",
+        "8.8 – 9.8",
+        "Supera el límite estético",
+        "Sabor jabonoso o ligeramente amargo si pasa de 9.5",
+        "Neutralizada en segundos por el jugo gástrico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Apera Instruments AI209 PH20 Medidor de pH Digital",
+      "badge": "Medidor de Precisión",
+      "bestFor": "Usuarios que quieren medir pH real en agua filtrada, ósmosis o acuarios con exactitud de laboratorio doméstico",
+      "technology": "Electrodo de vidrio con compensación automática de temperatura (ATC) y calibración en 2 puntos",
+      "certifications": "CE / RoHS (precisión ±0.1 pH)",
+      "capacityOrLife": "Sonda reemplazable (12–24 meses con solución de almacenamiento KCl)",
+      "priceRange": "50–65 €/$",
+      "keySpecs": [
+        "Rango de medición 0.0 a 14.0 pH",
+        "Compensación automática de temperatura (0–50 °C)",
+        "Estuche completo con soluciones tampón pH 4.00 y 7.00",
+        "Protección impermeable IP67"
+      ],
+      "pros": [
+        "Lectura estable en aguas de baja mineralización (TDS bajo) frente a lápices genéricos baratos",
+        "Incluye soluciones de calibración listas para usar",
+        "Pantalla retroiluminada clara con indicador de estabilidad"
+      ],
+      "cons": [
+        "Requiere mantener la esponja del tapón húmeda para no secar el bulbo de vidrio",
+        "Precio superior a los medidores amarillos sin calibración fiable"
+      ],
+      "analysis": "Medir el pH del agua osmotizada o muy blanda engaña con facilidad a los medidores económicos de 10 euros porque hay pocos iones libres para cerrar el circuito eléctrico del electrodo. El Apera AI209 PH20 resuelve ese problema gracias a una unión de referencia estable y compensación térmica automática (ATC). Si ajustas un equipo de ósmosis con filtro remineralizador o compruebas el pH real del agua embotellada frente a la del grifo/llave, ofrece repetibilidad de ±0.1 pH. Solo exige aclarar la sonda con agua destilada tras cada medición y recalibrar cada uno o dos meses con sus botes de tampón pH 7.00 y 4.00.",
+      "queryES": "Apera Instruments AI209 PH20 medidor pH",
+      "queryUS": "Apera Instruments AI209 PH20 pH meter"
+    },
+    {
+      "name": "iSpring RCC7AK Sistema de Ósmosis Inversa 6 Etapas",
+      "badge": "Ósmosis con Remineralización",
+      "bestFor": "Hogares que buscan agua ultrapura bajo fregadero/bajo tarja pero con pH equilibrado entre 7.5 y 8.2",
+      "technology": "Ósmosis inversa 0.0001 µm (75 GPD) + postfiltro alcalino de calcita y corosex",
+      "certifications": "NSF/ANSI 58 (membrana y componentes)",
+      "capacityOrLife": "Membrana 24–36 meses; cartucho alcalino AK cada 6–12 meses",
+      "priceRange": "200–250 €/$",
+      "keySpecs": [
+        "6 etapas con postfiltro remineralizador alcalino",
+        "Producción de 75 GPD (unos 280 litros diarios)",
+        "Tanque presurizado de 12 litros útiles aprox.",
+        "Eleva el pH de salida entre 1.0 y 1.5 puntos respecto a la etapa RO"
+      ],
+      "pros": [
+        "Corrige el sabor ligeramente ácido típico del agua de ósmosis pura",
+        "Devuelve calcio y magnesio en dosis suaves sin generar sarro",
+        "Recambios estándar de 10 pulgadas muy fáciles de conseguir"
+      ],
+      "cons": [
+        "Requiere espacio bajo el fregadero para el depósito presurizado",
+        "Relación de rechazo estándar de 1:2 a 1:3 según presión de red"
+      ],
+      "analysis": "Cuando una membrana de ósmosis inversa elimina el 95% de las sales disueltas, el agua queda sin tampón bicarbonato y el CO2 ambiental la acidifica hacia un pH de 5.8–6.3. El iSpring RCC7AK añade una sexta etapa en línea con medios minerales naturales (calcita y óxido de magnesio) que disuelven trazas controladas de minerales al paso hacia el grifo. Así logra un pH estable entre 7.5 y 8.2 y un sabor mucho más agradable para beber o preparar té, sin perder la protección de la ósmosis frente a nitratos, flúor y metales pesados.",
+      "queryES": "iSpring RCC7AK osmosis inversa alcalina",
+      "queryUS": "iSpring RCC7AK 6 stage RO alkaline"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-ph-agua-potable",
+      "heading": "Qué rango de pH establece la normativa para el agua potable",
+      "level": 2,
+      "paragraphs": [
+        "La escala de pH mide la concentración de iones de hidrógeno libres en el agua de 0 (ácido extremo) a 14 (alcalino extremo), siendo 7.0 el punto neutro a 25 °C. Tanto la Organización Mundial de la Salud (OMS) como la Directiva Europea 2020/2184 y la EPA estadounidense fijan el rango operativo recomendado entre 6.5 y 8.5 para el agua de consumo humano.",
+        "Este margen no se establece porque un agua de pH 6.2 o 8.8 sea tóxica por sí misma, sino por estabilidad química y protección de las redes de distribución. Por debajo de 6.5 el agua se vuelve corrosiva y puede lixiviar cobre, plomo o zinc de tuberías antiguas y grifería metálica. Por encima de 8.5 aumenta la precipitación de carbonato cálcico (cal o sarro), reduce la eficacia desinfectante del cloro libre y deja un gusto jabonoso."
+      ],
+      "bullets": [
+        "pH < 6.5: riesgo de corrosión metálica en instalaciones domésticas y sabor ligeramente metálico o ácido.",
+        "pH 6.8 – 7.8: franja óptima para el equilibrio entre sabor neutro, desinfección eficaz y conservación de electrodomésticos.",
+        "pH > 8.5: mayor tendencia a incrustaciones minerales y necesidad de ajustar la dosis de cloro en plantas municipales."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Un salto de 1 punto en la escala de pH implica un cambio de 10 veces en la acidez o alcalinidad. Un agua con pH 8.0 es diez veces menos ácida que una de pH 7.0, no un simple 14%."
+      }
+    },
+    {
+      "id": "mito-agua-alcalina-sangre-estomago",
+      "heading": "Agua alcalina frente al pH gástrico y sanguíneo: qué dice la fisiología",
+      "level": 2,
+      "paragraphs": [
+        "El argumento comercial más repetido sobre el agua alcalina (pH 8.5 a 9.5) afirma que alcaliniza la sangre, combate la acidez metabólica o mejora el rendimiento celular. Desde el punto de vista fisiológico, esta afirmación carece de base: la sangre humana mantiene un pH arterial muy estricto entre 7.35 y 7.45 gracias a tres sistemas amortiguadores continuos: el tampón bicarbonato, la regulación respiratoria de CO2 en los pulmones y la excreción renal.",
+        "Al beber un vaso de agua alcalina, el líquido llega en segundos al estómago, donde el ácido clorhídrico mantiene un pH de entre 1.5 y 2.0. Las células parietales gástricas neutralizan esa alcalinidad de inmediato y producen el ácido necesario para retomar su entorno digestivo habitual. Si la sangre cambiara su pH por beber agua de botella, sufriríamos una alcalosis metabólica grave."
+      ],
+      "bullets": [
+        "Reflujo laringofaríngeo puntual: estudios preliminares indican que el agua con pH 8.8 puede desactivar temporalmente la pepsina en la garganta, aliviando molestias locales, aunque no sustituye tratamiento médico.",
+        "Aporte mineral real: muchas aguas alcalinas comerciales deben su pH al bicarbonato sódico o potásico añadido, no a propiedades antioxidantes milagrosas.",
+        "Ionizadores eléctricos: elevan el pH separando iones por electrólisis, pero si el agua de entrada tiene contaminantes, el ionizador no los filtra salvo que incluya cartuchos previos de carbón."
+      ]
+    },
+    {
+      "id": "por-que-baja-ph-en-osmosis-inversa",
+      "heading": "Por qué el agua de ósmosis inversa tiene pH ácido y cómo afecta al sabor",
+      "level": 2,
+      "paragraphs": [
+        "Quienes instalan un equipo de ósmosis inversa bajo el fregadero suelen sorprenderse al medir un pH de entre 5.6 y 6.3 en el grifo auxiliar. Esto no significa que el filtro esté averiado ni que el agua sea perjudicial. Al retirar entre el 90% y el 97% de los sólidos disueltos totales (TDS), desaparecen casi todos los bicarbonatos que actúan como escudo frente a los cambios de pH.",
+        "En ese estado de extrema pureza, el dióxido de carbono (CO2) presente de forma natural en el aire y disuelto en el agua forma pequeñas cantidades de ácido carbónico, desplomando el pH hacia la zona ácida. En boca, esa ausencia total de minerales y ligera acidez se percibe como un sabor plano, seco o ligeramente punzante, además de extraer peor los compuestos aromáticos del café o el té."
+      ],
+      "bullets": [
+        "Solución práctica: incorporar una etapa remineralizadora en línea con calcita (carbonato cálcico) y corosex (óxido de magnesio).",
+        "Resultado medible: el pH sube de forma natural a 7.4–8.2 y el TDS aumenta apenas entre 20 y 45 ppm.",
+        "Mantenimiento: el cartucho remineralizador se agota con el uso y conviene sustituirlo cada 6 a 12 meses."
+      ]
+    },
+    {
+      "id": "como-medir-ph-correctamente-en-casa",
+      "heading": "Cómo medir el pH del agua en casa sin lecturas falsas",
+      "level": 2,
+      "paragraphs": [
+        "Medir el pH del agua filtrada exige distinguir entre dos métodos habituales: las tiras reactivas colorimétricas y los medidores digitales con electrodo de vidrio. Las tiras son baratas y rápidas para detectar desviaciones grandes, pero en aguas con pocos minerales disueltos o cuando la diferencia está entre 6.5 y 7.5 su margen de error visual supera fácilmente 0.5 puntos.",
+        "Si utilizas un pH-metro digital, es fundamental comprender que el electrodo necesita una mínima conductividad iónica para estabilizarse. En agua de ósmosis pura (por debajo de 20 ppm de TDS), la lectura puede oscilar durante 30 a 60 segundos antes de asentarse. Para obtener datos fiables, llena un vaso limpio, agita suavemente el medidor para eliminar burbujas en el bulbo y espera a que el icono de estabilidad deje de parpadear."
+      ],
+      "bullets": [
+        "Calibra el medidor al menos cada 30–60 días con soluciones tampón certificadas (pH 7.00 y 4.00 o 10.00).",
+        "Nunca guardes la sonda seca ni sumergida en agua destilada; usa solución de almacenamiento KCl en el capuchón.",
+        "Mide el agua a temperatura ambiente (20–25 °C) o usa un equipo con compensación térmica automática (ATC)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre controlar el pH o remineralizar tu agua",
+    "paragraphs": [
+      "Antes de comprar un sistema alcalinizador o un medidor, comprueba cuál es tu punto de partida. Si tu agua de grifo/llave ya sale entre 7.0 y 8.0, no necesitas modificar su pH para mejorar tu salud: basta con un buen filtro de carbón activo bloque (0.5 µm) que elimine el cloro, los trihalometanos y los malos olores manteniendo los minerales naturales.",
+      "En cambio, si usas ósmosis inversa para eliminar nitratos, cal extrema o metales pesados y notas el agua demasiado plana o ácida para beber o cocinar, añadir un postfiltro remineralizador de calcita y magnesio es la vía más económica y sensata. Si además ajustas la receta de café de especialidad o controlas un acuario, un pH-metro fiable como el Apera AI209 te evitará compras a ciegas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es malo beber agua de ósmosis inversa con pH 6.0 todos los días?",
+      "answer": "No es perjudicial para una persona sana. La ligera acidez de un agua casi sin minerales equivale a la de un agua de lluvia limpia y tiene una capacidad tampón mínima, por lo que el organismo la neutraliza sin esfuerzo. Solo afecta al sabor y a la posible corrosión si recorre tuberías metálicas largas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre alcalinidad y pH del agua?",
+      "answer": "El pH mide la intensidad de la acidez o alcalinidad en un instante concreto, mientras que la alcalinidad mide la capacidad del agua para resistir cambios de pH gracias a sus carbonatos y bicarbonatos. Un agua de ósmosis puede tener temporalmente pH alto tras un filtro nuevo pero muy baja alcalinidad."
+    },
+    {
+      "question": "¿Sirve un medidor de TDS para saber el pH del agua?",
+      "answer": "No. Un medidor de TDS calcula la concentración total de sólidos disueltos mediante conductividad eléctrica en partes por millón (ppm), pero no distingue si esos iones son ácidos o básicos. Puedes tener agua con 300 ppm a pH 6.8 o agua con 40 ppm a pH 8.0."
+    },
+    {
+      "question": "¿Las jarras filtrantes alcalinas funcionan igual que una ósmosis con calcio?",
+      "answer": "Las jarras alcalinas añaden bolitas cerámicas que liberan algo de magnesio o sodio para subir el pH temporalmente, pero su capacidad de retención frente a nitratos o metales pesados es muy inferior a la de una membrana de ósmosis inversa. Además, su efecto alcalinizante cae rápido tras los primeros 80–100 litros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-tds-ec-ph-calidad-agua",
+    "que-es-tds-agua-tabla-valores-ppm-ideales-beber",
+    "como-medir-calidad-agua-grifo-en-casa-paso-a-paso",
+    "como-calibrar-medidor-tds-y-medidor-ph-agua"
+  ]
+}

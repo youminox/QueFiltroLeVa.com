@@ -1,0 +1,217 @@
+{
+  "id": 142,
+  "slug": "particulas-negras-jarra-brita-philips-son-peligrosas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "jarras-dispensadores",
+  "title": "Partículas Negras en el Agua de la Jarra Filtrante: ¿Son Peligrosas?",
+  "metaDescription": "Qué es el polvo fino de carbón activado de cáscara de coco, por qué se desprende en el transporte y cómo evitarlo al estrenar cartucho.",
+  "primaryKeyword": "particulas negras en agua de jarra brita son peligrosas",
+  "secondaryKeywords": [
+    "particulas negras en agua de jarra brita son peligrosas guia",
+    "jarras dispensadores mantenimiento",
+    "Brita Maxtra Pro solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: particulas negras en agua de jarra brita son peligrosas.",
+  "amazonBrandsModels": [
+    "Brita Maxtra Pro",
+    "Philips Micro X-Clean"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Carbón activado granular (GAC) / Maxtra Pro & Micro X-Clean",
+    "compatibleSystems": "Jarras Brita Marella, Style, Aluna, Philips Water y compatibles",
+    "micronRating": "Malla física de 30–100 µm + carbón granular",
+    "certifications": "Normativa europea grado alimentario / TÜV / WQA",
+    "serviceLife": "4 semanas o 100–150 litros por cartucho"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1596,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las partículas negras que aparecen en el agua de una jarra filtrante Brita o Philips no son peligrosas ni tóxicas: se trata de polvo fino de carbón activado de cáscara de coco natural desprendido por el roce durante el transporte. Es inocuo incluso si se ingiere accidentalmente, pero debe eliminarse sumergiendo, agitando y purgando las dos primeras jarras al estrenar el cartucho.",
+  "comparisonTable": {
+    "caption": "Guía rápida de diagnóstico: partículas negras inocuas frente a señales de reemplazo",
+    "headers": [
+      "Síntoma observado",
+      "Causa más probable",
+      "¿Es peligroso?",
+      "Solución inmediata",
+      "Prevención"
+    ],
+    "rows": [
+      [
+        "Polvillo negro fino al estrenar filtro",
+        "Finos de carbón de coco por fricción en transporte",
+        "No, es carbón vegetal de grado alimentario",
+        "Desechar las 2 primeras jarras filtradas",
+        "Remojar y agitar 30 s bajo agua antes de montar"
+      ],
+      [
+        "Agua grisácea en el primer llenado",
+        "Suspensión microscópica de carbón seco",
+        "No, desaparece tras el cebado",
+        "Repetir ciclo de llenado hasta que salga cristalina",
+        "Seguir el protocolo de inmersión en agua fría"
+      ],
+      [
+        "Puntos negros tras semanas sin uso",
+        "Desecación o posible biopelícula en malla",
+        "Requiere precaución higiénica",
+        "Lavar la jarra con agua tibia y cambiar cartucho",
+        "Mantener el filtro siempre sumergido o en nevera"
+      ],
+      [
+        "Trozos grandes con olor a humedad",
+        "Cartucho roto o vencido (>6 semanas)",
+        "Sí, indica pérdida de integridad o higiene",
+        "Descartar el cartucho y desinfectar la jarra",
+        "Cambiar cada 4 semanas o 100–150 L"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Brita Maxtra Pro All-in-1",
+      "badge": "Malla Ultrafina",
+      "bestFor": "Usuarios de jarras Brita que buscan minimizar al máximo el paso de polvillo de carbón gracias a su doble malla.",
+      "technology": "Carbón activado de cáscara de coco + perlas de intercambio iónico + malla fina doble",
+      "certifications": "Certificación TÜV SÜD de calidad alimentaria",
+      "capacityOrLife": "150 litros o 4 semanas",
+      "priceRange": "24–32 €/$ (pack de 4–6 unidades)",
+      "keySpecs": [
+        "Malla adicional en la base que retiene hasta 4 veces más micropartículas",
+        "Compatible con todas las jarras Brita actuales (Marella, Style, Aluna)",
+        "Reduce cloro, cal, plomo, cobre y trazas de herbicidas"
+      ],
+      "pros": [
+        "La doble malla inferior frena eficazmente el polvo de carbón en comparación con filtros antiguos",
+        "Mayor rendimiento (150 L frente a 100 L de la generación anterior)",
+        "Cebado muy rápido y flujo uniforme"
+      ],
+      "cons": [
+        "Precio por unidad superior al de cartuchos genéricos",
+        "Sigue requiriendo desechar las dos primeras cargas al estrenarlo"
+      ],
+      "analysis": "Con la generación Maxtra Pro, Brita abordó directamente la queja histórica de los puntos negros en el fondo de la jarra incorporando una malla de filtración adicional mucho más densa en la base del cartucho. Esta barrera retiene físicamente el polvo de carbón activado de coco que se genera por vibración durante el transporte logístico, evitando que caiga al depósito inferior. Además, amplía la capacidad útil hasta 150 litros en condiciones de agua estándar y mantiene un flujo constante sin estancamientos.",
+      "queryES": "Brita Maxtra Pro pack filtros jarra",
+      "queryUS": "Brita Maxtra Pro replacement water filter cartridges"
+    },
+    {
+      "name": "Philips Micro X-Clean",
+      "badge": "Alternativa Compatible",
+      "bestFor": "Propietarios de jarras Philips o Brita ovaladas que buscan buena reducción de cloro y cal a menor coste.",
+      "technology": "Carbón activado granular de coco + resina de intercambio iónico",
+      "certifications": "Materiales libres de BPA de grado alimentario",
+      "capacityOrLife": "100 litros o 30 días",
+      "priceRange": "18–25 €/$ (pack de 3–6 unidades)",
+      "keySpecs": [
+        "Formato compatible con jarras Philips Water y sistema Brita Maxtra",
+        "Reduce cloro, cal, metales pesados y microplásticos",
+        "Diseño de flujo rápido para llenado ágil"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio en packs múltiples",
+        "Reduce bien el sabor a cloro y la película superficial en tés y cafés"
+      ],
+      "cons": [
+        "Requiere un buen remojo inicial para expulsar todo el polvillo suelto",
+        "Vida útil de 100 litros por cartucho (menor que Maxtra Pro)"
+      ],
+      "analysis": "Los cartuchos Philips Micro X-Clean son una alternativa muy popular y compatible con la mayoría de jarras ovaladas del mercado, incluidas las Brita tradicionales. Utilizan carbón activado granular de cáscara de coco combinado con resina intercambiadora de iones. Al igual que ocurre con cualquier filtro granular no sinterizado, el transporte en seco provoca algo de fricción entre gránulos, por lo que realizar correctamente el remojo previo de inmersión y agitado bajo el grifo es fundamental para disfrutar de un agua completamente limpia desde el primer vaso.",
+      "queryES": "Philips Micro X-Clean filtros jarra agua",
+      "queryUS": "Philips Micro X-Clean water filter cartridges"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-son-las-particulas-negras-del-filtro",
+      "heading": "Qué son exactamente esas partículas negras y por qué aparecen",
+      "level": 2,
+      "paragraphs": [
+        "Ver pequeños puntos negros flotando en el fondo de una jarra Brita, Philips o Amazon Basics suele generar alarma inmediata, pero su origen es completamente físico y natural. Dentro de casi todos los cartuchos de jarra conviven dos medios filtrantes sueltos: pequeñas esferas blancas o ámbar de resina de intercambio iónico (encargadas de reducir la cal y metales como el plomo) y gránulos negros de carbón activado fabricado a partir de cáscara de coco.",
+        "Durante el almacenamiento y el transporte en camiones o paquetería, las cajas sufren miles de vibraciones. Ese movimiento continuo hace que los gránulos de carbón rocen unos contra otros, generando un polvillo microscópico llamado «finos de carbón». Cuando viertes agua por primera vez sin haber lavado bien el cartucho, la corriente arrastra parte de ese polvo suelto a través de las ranuras inferiores hasta el fondo de la jarra."
+      ],
+      "bullets": [
+        "Composición real: 100 % carbono vegetal activado procedente de cáscara de coco.",
+        "Toxicidad: nula; de hecho, el carbón activado vegetal se emplea incluso en farmacia y alimentación.",
+        "Momento habitual: ocurre casi siempre al estrenar un filtro nuevo o tras un golpe fuerte en la jarra."
+      ]
+    },
+    {
+      "id": "son-peligrosas-para-la-salud",
+      "heading": "¿Son peligrosas si las bebo accidentalmente?",
+      "level": 2,
+      "paragraphs": [
+        "No representan ningún riesgo para la salud humana ni para las mascotas. El carbón activado de grado alimentario es un material inerte que el organismo humano no absorbe en el tracto digestivo; simplemente transita y se elimina de forma natural. Las cantidades que pueden desprenderse en una jarra filtrante son mínimas (apenas miligramos), muy por debajo de cualquier dosis con efecto fisiológico.",
+        "El único inconveniente real es estético y de textura: resulta desagradable notar arenilla en el fondo del vaso o ver motas negras flotando en una infusión. No obstante, si esas manchas negras aparecen de repente en un cartucho que lleva más de cinco o seis semanas instalado o que ha permanecido seco fuera del agua a temperatura ambiente, sí debes extremar la higiene, ya que podría tratarse de moho o biopelícula acumulada en la carcasa plástica."
+      ],
+      "callout": {
+        "label": "Cómo distinguir carbón de suciedad",
+        "text": "Si tomas una mota negra con la punta del dedo y la frotas sobre un papel blanco, el polvo de carbón dejará una línea gris seca y granulosa; si es viscosa o resbaladiza, lava la jarra a fondo con agua caliente y jabón neutro y sustituye el cartucho."
+      }
+    },
+    {
+      "id": "protocolo-paso-a-paso-para-eliminarlas",
+      "heading": "Protocolo paso a paso para estrenar el cartucho sin polvillo",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de usuarios pasa por alto los 30 segundos previos a la instalación y se limita a encajar el cartucho seco en el embudo. Seguir el cebado correcto elimina más del 95 % del polvo suelto antes de que llegue al depósito de agua potable:",
+        "En primer lugar, llena un recipiente hondo o la propia jarra con agua fría del grifo (nunca agua caliente, ya que daña la resina de intercambio iónico). Sumerge el cartucho completamente boca abajo o de lado y agítalo suavemente bajo el agua durante 20 a 30 segundos hasta que dejen de salir burbujas de aire. Ese movimiento libera el aire atrapado y lava los finos superficiales."
+      ],
+      "bullets": [
+        "Paso 1: Lava la jarra y el embudo con agua tibia y unas gotas de detergente suave, aclarando muy bien.",
+        "Paso 2: Sumerge y agita el cartucho nuevo en agua fría durante 30 segundos para expulsar aire y polvo suelto.",
+        "Paso 3: Encaja el filtro firmemente hasta que haga tope (si queda torcido, el agua sin filtrar se colará por los lados).",
+        "Paso 4: Llena el embudo y desecha las dos primeras jarras completas (puedes usar esa agua para regar plantas)."
+      ]
+    },
+    {
+      "id": "cuando-cambiar-el-filtro-por-higiene",
+      "heading": "Mantenimiento de la jarra y señales de que toca cambio",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar que vuelvan a aparecer residuos en el fondo de la jarra, procura guardar la jarra filtrante dentro del frigorífico o en un lugar fresco alejado de la luz solar directa. El agua filtrada no contiene cloro residual, que es el desinfectante que impide el crecimiento de algas y bacterias en las tuberías públicas; por eso el agua filtrada debe consumirse en un máximo de 24 a 48 horas.",
+        "Si notas que el flujo de filtrado se vuelve extremadamente lento, que vuelve el olor a cloro o que aparecen motas después de un mes de uso, sustituye el cartucho de inmediato y limpia a conciencia las esquinas del depósito y el pico vertedor."
+      ],
+      "bullets": [
+        "Cambia el filtro cada 4 semanas aunque no hayas alcanzado los 100–150 litros.",
+        "No dejes la jarra al sol junto a la ventana para evitar proliferación de algas verdes.",
+        "Mantén siempre algo de agua cubriendo la base del filtro para que la resina no se reseque."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué cartucho elegir si quieres olvidarte del polvillo negro",
+    "paragraphs": [
+      "Si el desprendimiento de polvo de carbón te resulta especialmente molesto, busca cartuchos modernos que incorporen doble malla de retención en la salida inferior, como el Brita Maxtra Pro. Su tejido adicional actúa como un colador ultrafino frente a los gránulos rotos durante el envío.",
+      "Sea cual sea la marca elegida, recuerda siempre revisar el sello de seguridad del envase al recibirlo y cumplir el cebado inicial con agua fría desechando las dos primeras cargas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué salen partículas negras incluso después de lavar el filtro nuevo?",
+      "answer": "Es normal ver algunas motas residuales en la primera y segunda jarra filtrada. Si tras desechar tres cargas completas siguen saliendo abundantes puntos negros, es probable que el cartucho haya sufrido un golpe fuerte en el transporte y la malla inferior esté fisurada; en ese caso conviene reemplazarlo."
+    },
+    {
+      "question": "¿Se puede usar el agua con partículas negras de la primera carga?",
+      "answer": "Aunque el carbón vegetal de coco no es tóxico, los fabricantes recomiendan desechar las dos primeras jarras para beber y aprovecharlas para regar plantas o limpiar, garantizando así un agua cristalina y sin sabor a polvo."
+    },
+    {
+      "question": "¿Las partículas negras indican que el filtro ya no sirve?",
+      "answer": "Solo si aparecen acompañadas de mal olor, textura viscosa o después de haber superado ampliamente el mes de uso. Al estrenar un filtro nuevo, el polvo negro es simplemente un efecto mecánico normal del carbón activado granular."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-jarras-filtrantes-agua-calidad-precio",
+    "mejores-dispensadores-agua-filtrada-nevera-oficina",
+    "mejores-jarras-filtrantes-cristal-vidrio-borosilicato",
+    "brita-marella-marella-xl-analisis"
+  ]
+}

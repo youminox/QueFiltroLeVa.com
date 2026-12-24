@@ -1,0 +1,211 @@
+{
+  "id": 154,
+  "slug": "como-instalar-filtro-ducha-universal-g1-2-sin-fugas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-ducha-hogar",
+  "title": "Cómo Instalar un Filtro de Ducha Universal G1/2\" en 2 Minutos",
+  "metaDescription": "Colocación correcta entre grifo y flexo vs ducha fija de techo, uso de cinta PTFE (teflón) y cómo evitar pérdida de presión.",
+  "primaryKeyword": "como instalar filtro de ducha universal g1/2 sin fugas",
+  "secondaryKeywords": [
+    "como instalar filtro de ducha universal g1/2 sin fugas guia",
+    "filtros ducha hogar mantenimiento",
+    "Philips AWP1775 solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: como instalar filtro de ducha universal g1/2 sin fugas.",
+  "amazonBrandsModels": [
+    "Philips AWP1775",
+    "Aquasana AQ-4100"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Rosca estándar universal G1/2\" (BSP / NPSM)",
+    "compatibleSystems": "Grifos de ducha de mano (flexo) y brazos fijos de pared/techo",
+    "micronRating": "Filtración química KDF-55 / Sulfito de calcio (10–20 µm)",
+    "certifications": "NSF/ANSI 177 (estándar para filtros de ducha)",
+    "serviceLife": "4 a 6 meses (25,000 a 50,000 litros)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "9 min de lectura",
+  "wordCount": 1755,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Casi todos los filtros de ducha usan rosca universal G1/2\" (20.9 mm) y se instalan en 2 minutos sin herramientas: desenrosca el flexo de la parte inferior del grifo mezclador (o el cabezal en duchas fijas de brazo), coloca la junta plana de goma, da 4–5 vueltas de cinta PTFE en la rosca macho y enrosca el filtro a mano sin forzarlo.",
+  "comparisonTable": {
+    "caption": "Dónde colocar el filtro de ducha G1/2\" según tu tipo de grifería",
+    "headers": [
+      "Tipo de ducha",
+      "Punto exacto de instalación",
+      "¿Requiere cinta PTFE (teflón)?",
+      "Precaución principal"
+    ],
+    "rows": [
+      [
+        "Grifo mezclador + manguera flexible (España / Europa)",
+        "Entre la salida inferior del grifo y la tuerca del flexo",
+        "Sí, en la rosca macho inferior del filtro (y en la del grifo si no asienta junta)",
+        "Comprobar que la carcasa no choque con el mando del grifo o la pared"
+      ],
+      [
+        "Brazo fijo de pared con alcachofa (Latam / EE. UU.)",
+        "Entre el brazo que sale de la pared y el cabezal rociador",
+        "Sí, 4–5 vueltas en sentido horario sobre el tubo de pared",
+        "No apretar con alicates directos para no marcar el cromado"
+      ],
+      [
+        "Columna termostática con rociador superior fijo",
+        "En la rosca superior antes del rociador o en la salida del flexo inferior",
+        "Sí, en ambas uniones roscadas",
+        "Si el tubo superior es muy pesado, usar un filtro compacto ligero como Philips AWP1775"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips AWP1775 (Filtro de Ducha KDF-55 Compacto)",
+      "badge": "Más Fácil de Instalar en Grifos Europeos",
+      "bestFor": "Duchas con grifo mezclador de pared y flexo donde un filtro esférico grande chocaría con los azulejos.",
+      "technology": "KDF-55 certificado con doble malla de acero inoxidable",
+      "certifications": "Materiales libres de BPA y KDF certificado NSF",
+      "capacityOrLife": "50,000 litros o 4–6 meses",
+      "priceRange": "24–32 €/$",
+      "keySpecs": [
+        "Formato cilíndrico estrecho que cabe pegado a la pared sin rozar",
+        "Rosca universal G1/2\" compatible con el 99 % de flexos y brazos",
+        "Caudal elevado de 8 litros por minuto que no frena la caldera",
+        "Carcasa antiquemaduras que no se recalienta al tacto"
+      ],
+      "pros": [
+        "Diseño limpio y ligero que no hace palanca sobre la salida del grifo",
+        "Elimina hasta el 99 % del cloro residual incluso con agua caliente",
+        "No reduce la presión de la ducha gracias a su paso de gran diámetro"
+      ],
+      "cons": [
+        "No elimina la cal dura (ningún filtro de ducha estándar descalcifica por completo)",
+        "Los recambios (AWP175) deben comprarse específicos de Philips"
+      ],
+      "analysis": "El Philips AWP1775 destaca frente a las carcasas genéricas multietapa por un detalle práctico fundamental durante la instalación: su diámetro contenido. Muchos filtros cilíndricos anchos de 15 etapas chocan contra la pared o contra el embellecedor del grifo cuando intentas enroscarlos en la salida inferior del mezclador. Philips resuelve esto con un cuerpo estilizado, roscas G1/2\" limpias y juntas de goma bien dimensionadas que sellan con un apriete manual firme. Su medio KDF-55 trabaja de maravilla con agua caliente de ducha, neutralizando el cloro libre sin perder caudal.",
+      "queryES": "Philips AWP1775 filtro ducha KDF",
+      "queryUS": "Philips AWP1775 inline shower filter"
+    },
+    {
+      "name": "Aquasana AQ-4100 (Filtro de Ducha en Línea Certificado NSF 177)",
+      "badge": "Certificación NSF 177 Real",
+      "bestFor": "Quienes tienen ducha de brazo fijo o buscan el único filtro de ducha con certificación oficial NSF/ANSI 177 contra cloro.",
+      "technology": "KDF-55 + carbón de cáscara de coco de flujo ascendente",
+      "certifications": "NSF/ANSI 177",
+      "capacityOrLife": "37,850 litros (10,000 galones) o 6 meses",
+      "priceRange": "55–70 €/$",
+      "keySpecs": [
+        "Diseño horizontal desplazado (upflow) que maximiza el tiempo de contacto",
+        "Rosca estándar 1/2\" NPT / G1/2\" para brazos de ducha",
+        "Incluye cabezal de ducha básico (o versión sin cabezal)",
+        "Mejora notable del pH y reducción de compuestos orgánicos volátiles"
+      ],
+      "pros": [
+        "Certificación NSF/ANSI 177 verificada por laboratorio independiente",
+        "No obstruye el flujo ni baja el nivel de presión del rociador",
+        "Cartucho de larga duración (6 meses reales en hogares de 2–3 personas)"
+      ],
+      "cons": [
+        "Cuerpo más voluminoso pensado principalmente para brazos fijos salientes de pared",
+        "Precio inicial y de recambios superior al promedio"
+      ],
+      "analysis": "Si tu instalación es de brazo fijo saliente de la pared (muy común en Latinoamérica y Estados Unidos) y buscas respaldo de laboratorio, el Aquasana AQ-4100 es el referente de su categoría. Su diseño desplazado evita que el agua pase en línea recta sin apenas tocar el medio filtrante, obligándola a subir por el lecho de KDF-55 y carbón de coco. Se instala directamente en la rosca de 1/2 pulgada del brazo de pared usando teflón y una llave protegida con un paño.",
+      "queryES": "Aquasana AQ-4100 filtro ducha NSF 177",
+      "queryUS": "Aquasana AQ-4100 deluxe shower water filter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paso-a-paso-instalar-filtro-ducha-sin-fugas",
+      "heading": "Paso a paso: cómo instalar un filtro G1/2\" sin que gotee ni una gota",
+      "level": 2,
+      "paragraphs": [
+        "La inmensa mayoría de grifos de bañera y ducha domésticos utilizan la rosca estándar G1/2\" (aproximadamente 20.9 mm de diámetro exterior en la rosca macho). Por eso no necesitas fontanero ni herramientas complejas: basta con desenroscar a mano (o con una llave inglesa envuelta en un trapo para no rayar el cromo) la tuerca actual de la manguera flexible.",
+        "Antes de enroscar el filtro nuevo, limpia cualquier resto de cal o teflón viejo de la rosca del grifo. Coloca la junta plana de goma negra o silicona dentro de la tuerca hembra del filtro (¡ojo, nunca pongas dos juntas juntas porque se aplastan y fugan!) y enrosca el filtro en sentido horario solo con la fuerza de tu mano hasta hacer tope firme. Después, conecta el flexo de la ducha en la salida inferior del filtro."
+      ],
+      "bullets": [
+        "Paso 1: Cierra los mandos del grifo y desenrosca el flexo actual.",
+        "Paso 2: Verifica que la junta de goma plana esté bien asentada en la entrada del filtro.",
+        "Paso 3: Da 4 o 5 vueltas de cinta PTFE (teflón) en la rosca macho inferior donde irá el flexo.",
+        "Paso 4: Enrosca a mano el filtro al grifo y luego el flexo al filtro; abre el agua caliente 1–2 minutos para purgar polvo inicial."
+      ],
+      "callout": {
+        "label": "Error Típico de Fuga",
+        "text": "Apretar demasiado con alicates o llave inglesa suele deformar la junta de goma plana y provocar más fugas. En uniones con junta plana, el apriete manual firme más un cuarto de vuelta suave es suficiente."
+      }
+    },
+    {
+      "id": "cuando-usar-teflon-y-cuando-junta-plana",
+      "heading": "Cuándo usar cinta de teflón (PTFE) y cuándo basta la junta de goma",
+      "level": 2,
+      "paragraphs": [
+        "En fontanería básica hay una regla que evita casi todos los goteos: si la unión sella por compresión contra una junta plana de goma (como la tuerca loca del flexo de ducha), la estanqueidad la hace la goma, no la rosca. En ese punto el teflón no es obligatorio, aunque 3 o 4 vueltas finas ayudan a que la tuerca gire suave.",
+        "En cambio, si instalas el filtro en un brazo metálico rígido que sale de la pared (típico de duchas fijas sin flexo), la rosca suele ser cónica o metálica sin asiento plano perfecto para goma. Ahí sí es imprescindible enrollar entre 5 y 7 vueltas de cinta PTFE en el sentido de las agujas del reloj (mirando la rosca de frente) para que al apretar el filtro no se desenrolle la cinta."
+      ],
+      "bullets": [
+        "Enrolla siempre el teflón en sentido horario para que el giro del filtro lo tense y no lo despegue.",
+        "Si tras abrir el agua ves una gotita por la junta superior, añade 2 vueltas más de PTFE o revisa que la goma no esté mordida."
+      ]
+    },
+    {
+      "id": "evitar-perdida-de-presion-y-purga",
+      "heading": "Cómo evitar pérdida de presión en la ducha al poner un filtro",
+      "level": 2,
+      "paragraphs": [
+        "Un miedo habitual es que el filtro convierta la ducha en un hilillo de agua o impida que encienda el calentador de gas. Si eliges un filtro de buena calidad (KDF-55 o sulfito de calcio de paso amplio), la caída de presión inicial es casi nula. Sin embargo, si notas menos fuerza nada más montarlo, revisa dos culpables ocultos.",
+        "El primero es la rejilla restrictora de caudal que muchos fabricantes incluyen junto a la junta de goma para ahorrar agua: si tu casa ya tiene presión justa, retira ese disco reductor pequeño y deja solo la junta de goma abierta. El segundo es no purgar el cartucho: siempre deja correr agua templada 60–90 segundos antes de meterte debajo para expulsar el aire atrapado y los finos de carbón."
+      ],
+      "bullets": [
+        "Revisa si tu filtro trae una arandela con malla y agujero estrecho (limitador de caudal) y quítala si tienes baja presión.",
+        "En filtros reversibles, asegúrate de instalar el cartucho interior respetando la flecha de sentido de flujo (FLOW)."
+      ]
+    },
+    {
+      "id": "que-hacer-si-el-filtro-choca-con-la-pared",
+      "heading": "Qué hacer si el filtro choca contra los azulejos o el grifo",
+      "level": 2,
+      "paragraphs": [
+        "En algunos grifos de ducha europeos muy pegados a la pared, la salida inferior del flexo queda a apenas 3 centímetros del azulejo. Si compras un filtro de carcasa ancha (de más de 6 cm de diámetro), al intentar enroscarlo tropezará con la pared antes de dar la primera vuelta.",
+        "La solución más sencilla si ya tienes el filtro en casa es intercalar un pequeño extensor o codo giratorio de latón G1/2\" de 2 o 3 cm (cuesta menos de 5 euros en ferretería) para separar la salida del filtro respecto a la pared, o elegir directamente un modelo estrecho como el Philips AWP1775."
+      ],
+      "bullets": [
+        "Mide la distancia desde el centro de la rosca del grifo hasta la pared antes de comprar un filtro voluminoso.",
+        "Un codo de 45° G1/2\" también alivia la tensión si el flexo queda doblado hacia abajo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con tu primer filtro de ducha G1/2\"",
+    "paragraphs": [
+      "Antes de pedir un filtro de ducha en Amazon, echa un vistazo rápido a tu grifería: si tienes manguera flexible saliendo por debajo de un grifo pegado a la pared, prioriza diseños cilíndricos esbeltos como el Philips AWP1775 para evitar roces. Si tienes un brazo metálico saliente en altura, puedes montar sin problema un sistema más grande certificado NSF 177 como el Aquasana AQ-4100.",
+      "Recuerda además que ningún filtro de ducha compacto elimina la cal dura del agua; su función real es neutralizar el cloro y metales como el cobre o el plomo que resecan la piel atópica y apagan el cabello. Combínalo con una purga inicial de un minuto y tendrás instalación sin fugas para meses."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la rosca G1/2\" para todas las duchas de España y Latinoamérica?",
+      "answer": "Sí, la conexión de 1/2 pulgada (G1/2\" en Europa o 1/2\" NPT/IPS en América) es el estándar universal en más del 95 % de grifos, flexos y brazos de ducha domésticos. Solo algunas duchas de diseño integrado muy antiguo o empotradas sin salida roscada externa quedan fuera."
+    },
+    {
+      "question": "¿Puedo instalar el filtro de ducha al final de la manguera, justo antes de la alcachofa?",
+      "answer": "Técnicamente la rosca también es G1/2\", pero no es recomendable porque añade peso extra en la mano al ducharte y puede soltar la alcachofa de su soporte de pared. El sitio correcto es siempre en la salida fija del grifo o en el brazo de la pared."
+    },
+    {
+      "question": "¿Por qué gotea un poco por la rosca después de instalarlo con la junta puesta?",
+      "answer": "Suele ocurrir por tres motivos: la junta de goma quedó doblada o pellizcada al apretar, hay dos juntas montadas una encima de otra, o la rosca macho del grifo es corta y hace tope antes de presionar la goma. Añadir una segunda junta solo empeora el sellado; usa cinta PTFE en la rosca y una sola junta plana nueva."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-ducha-anticloro-piel-cabello",
+    "sirven-realmente-filtros-ducha-piel-atopica-caida-cabello",
+    "kdf-55-vs-sulfito-calcio-vs-carbon-filtros-ducha",
+    "agua-dura-cal-ciudades-espana-latinoamerica-efectos"
+  ]
+}

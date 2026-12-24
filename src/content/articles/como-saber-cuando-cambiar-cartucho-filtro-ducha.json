@@ -1,0 +1,201 @@
+{
+  "id": 195,
+  "slug": "como-saber-cuando-cambiar-cartucho-filtro-ducha",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-ducha-hogar",
+  "title": "5 Señales Claras de Que Debes Cambiar el Cartucho de tu Filtro de Ducha",
+  "metaDescription": "Regreso del olor a cloro con vapor caliente, caída de caudal y cómo calcular litros reales según duchas diarias en tu hogar.",
+  "primaryKeyword": "como saber cuando cambiar el cartucho del filtro de ducha",
+  "secondaryKeywords": [
+    "como saber cuando cambiar el cartucho del filtro de ducha guia",
+    "filtros ducha hogar mantenimiento",
+    "Philips AWP175 Recambio solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: como saber cuando cambiar el cartucho del filtro de ducha.",
+  "amazonBrandsModels": [
+    "Philips AWP175 Recambio",
+    "Aquasana AQ-4125"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Cartuchos KDF-55 / Sulfito de Calcio / Vitamina C",
+    "compatibleSystems": "Filtros de ducha en línea (rosca G1/2\") y alcachofas filtrantes",
+    "micronRating": "Malla de sedimentos + lecho redox KDF-55",
+    "certifications": "NSF/ANSI 177 (en modelos certificados como Aquasana)",
+    "serviceLife": "4 a 6 meses o 10,000–50,000 litros según medio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1353,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las señales más claras de que el cartucho de tu filtro de ducha está agotado son el regreso del olor a cloro con el vapor caliente, una caída notable de la presión o caudal en la alcachofa, sensación de piel tirante o cabello más áspero tras el baño, y ruidos de canalización en el interior. Como regla práctica, si en casa se duchan 2 o más personas al día, cambia el recambio cada 4 a 6 meses aunque no notes pérdida de presión.",
+  "comparisonTable": {
+    "caption": "Duración real estimada del cartucho de ducha según personas en casa (duchas de 8 min)",
+    "headers": [
+      "Personas en casa",
+      "Consumo mensual aprox.",
+      "Cartucho KDF-55 estándar (40,000 L)",
+      "Cartucho sulfito de calcio / carbón (10,000 L)"
+    ],
+    "rows": [
+      [
+        "1 persona",
+        "2,400 litros/mes",
+        "6 meses (límite higiénico)",
+        "4 meses"
+      ],
+      [
+        "2 personas",
+        "4,800 litros/mes",
+        "5 – 6 meses",
+        "2 – 2.5 meses"
+      ],
+      [
+        "3–4 personas",
+        "7,200 – 9,600 litros/mes",
+        "4 meses",
+        "1 – 1.5 meses"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Philips AWP175 Recambio para Filtro de Ducha AWP1775",
+      "badge": "Estándar KDF-55",
+      "bestFor": "Usuarios del filtro Philips AWP1775 que buscan recambio original contra cloro y óxido",
+      "technology": "KDF-55 certificado con doble malla de acero inoxidable",
+      "certifications": "Probado según estándares NSF/ANSI 177",
+      "capacityOrLife": "Hasta 50,000 litros o 4–6 meses en hogar estándar",
+      "priceRange": "15–22 €/$",
+      "keySpecs": [
+        "Diseñado específicamente para soportar agua caliente sin degradarse",
+        "Malla antipolvo y antióxido de acero inoxidable integrada",
+        "Caudal elevado de hasta 8 litros por minuto",
+        "Sustitución rápida en 30 segundos desenroscando la carcasa"
+      ],
+      "pros": [
+        "El medio KDF-55 no se colapsa con el agua caliente a diferencia del carbón normal",
+        "Mantiene muy buena presión incluso con caudal alto",
+        "Fácil disponibilidad de recambios en Amazon"
+      ],
+      "cons": [
+        "No reduce la cal disuelta (dureza), solo cloro y metales solubles",
+        "Solo compatible con la carcasa Philips AWP1775"
+      ],
+      "analysis": "El cartucho Philips AWP175 demuestra por qué la tecnología del medio filtrante marca la duración real en la ducha. Al emplear KDF-55 (una aleación de cobre y zinc de alta pureza) en lugar de carbón activo convencional, realiza una reacción redox instantánea que transforma el cloro libre en cloruro inocuo incluso a 45 °C. Eso le permite alcanzar una vida útil muy superior (hasta 50,000 litros) antes de saturarse o apelmazarse. Aun así, en edificios con tuberías antiguas que sueltan óxido, las mallas de retención física pueden taponarse antes de alcanzar los litros máximos, provocando una caída de presión que avisa del cambio.",
+      "queryES": "Philips AWP175 recambio filtro ducha",
+      "queryUS": "Philips AWP175 shower filter replacement cartridge"
+    },
+    {
+      "name": "Aquasana AQ-4125 Recambio Original NSF 177",
+      "badge": "Certificación NSF 177",
+      "bestFor": "Quienes buscan máxima reducción certificada de cloro y compuestos orgánicos en la ducha",
+      "technology": "KDF-55 + carbón activado de cáscara de coco",
+      "certifications": "NSF/ANSI 177 certificada",
+      "capacityOrLife": "37,850 litros (10,000 galones) o 6 meses",
+      "priceRange": "35–48 €/$",
+      "keySpecs": [
+        "Diseño de flujo ascendente para maximizar el tiempo de contacto",
+        "Reduce más del 90 % del cloro libre durante toda su vida útil",
+        "Compatible con sistemas Aquasana AQ-4100 y AQ-4105",
+        "Cuerpo sellado libre de fugas laterales"
+      ],
+      "pros": [
+        "Certificación oficial NSF 177 verificada en agua caliente",
+        "Combina la resistencia térmica del KDF con carbón de coco",
+        "Muy estable en reducción de olor a cloro desde el día 1 hasta el mes 6"
+      ],
+      "cons": [
+        "Precio del recambio superior al de filtros genéricos de múltiples etapas",
+        "Compatible únicamente con carcasas Aquasana"
+      ],
+      "analysis": "El Aquasana AQ-4125 es uno de los pocos recambios de ducha que cuentan con certificación oficial NSF/ANSI 177 verificada. Su arquitectura de flujo ascendente obliga al agua caliente a atravesar todo el lecho filtrante de forma uniforme sin crear túneles o canales preferentes. En el uso diario, la señal más fiable de que ha llegado al final de sus 10,000 galones (unos 6 meses en una pareja) es la reaparición sutil del olor a cloro al cerrar la mampara con vapor caliente.",
+      "queryES": "Aquasana AQ-4125 recambio filtro ducha",
+      "queryUS": "Aquasana AQ-4125 replacement shower filter cartridge"
+    }
+  ],
+  "sections": [
+    {
+      "id": "las-5-senales-de-cartucho-agotado",
+      "heading": "Las 5 señales inequívocas de que tu filtro de ducha ya no filtra",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una jarra filtrante con indicador LED o un frigorífico con chip RFID, casi ningún filtro de ducha tiene contador electrónico. Sin embargo, el agua caliente y tu propia piel envían avisos muy claros cuando el medio filtrante se ha saturado o colmatado.",
+        "La primera y más fiable es la prueba del vapor: si al ducharte con la puerta cerrada vuelves a notar ese aroma punzante a piscina o lejía que había desaparecido al instalar el filtro, el lecho de KDF-55 o sulfito de calcio ya no está neutralizando el cloro."
+      ],
+      "bullets": [
+        "1. Regreso del olor a cloro en el vapor caliente del baño.",
+        "2. Pérdida progresiva de presión o chorro más débil en la alcachofa por sedimentos acumulados.",
+        "3. Piel más tirante, picor tras secarse o cabello más encrespado y áspero al tacto.",
+        "4. Cambio de color en el agua inicial (sale ligeramente turbia o amarillenta al abrir el grifo).",
+        "5. Ruidos de gorgoteo o vibración interna por apelmazamiento de las bolitas cerámicas o KDF."
+      ],
+      "callout": {
+        "label": "Truco de Comprobación",
+        "text": "Si tienes tiras reactivas 16-en-1 o un test de gotas de cloro, recoge agua fría de la alcachofa tras 30 segundos y mídela: si marca más de 0.3–0.5 ppm de cloro libre, el cartucho ha llegado al final de su vida útil."
+      }
+    },
+    {
+      "id": "como-calcular-litros-reales-en-casa",
+      "heading": "Cómo calcular los litros reales según cuántas personas se duchan",
+      "level": 2,
+      "paragraphs": [
+        "Muchos cartuchos de Amazon anuncian 'hasta 50,000 litros o 6 meses', lo que lleva a pensar que siempre duran medio año. En realidad, el consumo depende por completo de cuántas personas usen esa ducha y del caudal de tu alcachofa.",
+        "Una alcachofa estándar gasta entre 9 y 12 litros por minuto. En una ducha media de 8 minutos se consumen unos 80 litros de agua. Si sois cuatro personas en casa duchándoos a diario en el mismo baño, gastaréis cerca de 9,600 litros al mes: en apenas 4 meses habréis alcanzado el límite real de la mayoría de cartuchos compactos."
+      ],
+      "bullets": [
+        "1 persona (8 min/día): ~2,400 L/mes — el cartucho dura los 6 meses completos.",
+        "2 personas (8 min/día): ~4,800 L/mes — cambiar cada 4 a 5 meses.",
+        "Familia de 4 personas: ~9,600 L/mes — cambiar cada 3 a 4 meses."
+      ]
+    },
+    {
+      "id": "mantenimiento-intermedio-alargar-vida",
+      "heading": "Cómo evitar que el filtro pierda presión antes de tiempo",
+      "level": 2,
+      "paragraphs": [
+        "En ocasiones el medio químico contra el cloro todavía tiene vida útil, pero notas que sale mucha menos agua por la alcachofa. Esto ocurre con frecuencia tras cortes de suministro en la calle o en edificios con tuberías antiguas de hierro que sueltan partículas de óxido y arenilla.",
+        "Antes de tirar el cartucho, desenrosca la carcasa del filtro de ducha y revisa la malla metálica de entrada: suele acumular sedimentos gruesos visibles. Aclara la malla bajo el grifo y vuelve a montar el cartucho en sentido inverso (si el fabricante lo permite para retrolavado) durante 20 segundos para recuperar el caudal original."
+      ],
+      "bullets": [
+        "Limpia la malla de entrada cada 2 meses si vives en una zona con tuberías viejas.",
+        "No uses agua hirviendo al máximo para intentar 'limpiar' el cartucho: dañarías las juntas tóricas.",
+        "Anota la fecha de instalación con un rotulador permanente en la parte trasera de la carcasa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tener en cuenta al comprar tu próximo recambio de ducha",
+    "paragraphs": [
+      "Comprueba siempre la compatibilidad exacta de tu carcasa antes de pedir el repuesto, ya que los cartuchos cilíndricos de marcas como Philips o Aquasana tienen diámetros específicos distintos a los universales de 15 etapas.",
+      "Si en tu ciudad hay mucha gente en casa o el agua trae mucho cloro, comprar un pack de 2 o 3 recambios KDF-55 te garantiza tener el repuesto a mano en cuanto notes la caída de caudal o el regreso del olor a cloro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un cartucho de ducha más de 6 meses si vivo solo?",
+      "answer": "No es recomendable superar los 6 o 7 meses como máximo. Aunque no hayas agotado los litros nominales, el cartucho permanece húmedo y templado en el baño todos los días, lo que favorece la acumulación de sedimentos, cal y biofilm en las mallas internas."
+    },
+    {
+      "question": "¿Por qué algunos filtros de ducha de 15 etapas duran menos de lo prometido?",
+      "answer": "Muchos cartuchos genéricos de 15 o 20 etapas reparten el espacio interno entre bolas cerámicas decorativas, dejando una capa muy fina de KDF-55 y sulfito de calcio. Además, si llevan carbón activado estándar, este pierde eficacia rápidamente con el agua caliente por encima de 40 °C."
+    },
+    {
+      "question": "¿El filtro de ducha elimina la cal cuando es nuevo?",
+      "answer": "No de forma significativa. Ningún filtro compacto de ducha ablanda el agua dura como un descalcificador de sal. Su función real es eliminar el cloro libre, cloraminas parciales y metales pesados como óxido de hierro, que son los principales culpables de la sequedad en piel y cabello."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-ducha-anticloro-piel-cabello",
+    "sirven-realmente-filtros-ducha-piel-atopica-caida-cabello",
+    "kdf-55-vs-sulfito-calcio-vs-carbon-filtros-ducha",
+    "agua-dura-cal-ciudades-espana-latinoamerica-efectos"
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "id": 44,
+  "slug": "como-medir-calidad-agua-grifo-en-casa-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-accesorios-agua",
+  "title": "Cómo Medir la Calidad del Agua de tu Grifo en Casa Antes de Comprar Filtro",
+  "metaDescription": "Guía práctica combinando informes municipales (SINAC en España), medidor TDS, tiras 16-en-1 y test de dureza para elegir el filtro exacto.",
+  "primaryKeyword": "como analizar y medir calidad del agua del grifo en casa",
+  "secondaryKeywords": [
+    "como analizar y medir calidad del agua del grifo en casa guia",
+    "medidores accesorios agua mantenimiento",
+    "Tiras Reactivas 16-en-1 solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: como analizar y medir calidad del agua del grifo en casa.",
+  "amazonBrandsModels": [
+    "Tiras Reactivas 16-en-1",
+    "HM Digital TDS-EZ",
+    "Apera pH20"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Multiparámetro 16-en-1 + TDS + pH",
+    "compatibleSystems": "Diagnóstico previo para jarras, grifos, gravedad y ósmosis inversa",
+    "micronRating": "Análisis químico colorimétrico y electroquímico",
+    "certifications": "Parámetros alineados con RD 3/2023 (SINAC) y EPA",
+    "serviceLife": "Tiras: 100 tests / Medidores digitales: 1–2 años"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1600,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir la calidad del agua de tu grifo en casa sin gastar en un laboratorio, combina cuatro pasos: consulta primero el boletín oficial de tu zona (como SINAC en España o el informe anual de tu operadora), usa tiras reactivas 16-en-1 para detectar cloro, dureza y nitratos, mide la mineralización total con un bolígrafo TDS y revisa el pH si notas corrosión o sabor metálico.",
+  "comparisonTable": {
+    "caption": "Qué herramienta usar para cada parámetro del agua doméstica",
+    "headers": [
+      "Parámetro a revisar",
+      "Herramienta recomendada",
+      "Valor de referencia seguro",
+      "Qué filtro soluciona el exceso",
+      "Coste aproximado"
+    ],
+    "rows": [
+      [
+        "Cloro libre / Cloraminas",
+        "Tiras reactivas o gotas DPD",
+        "0.2 – 1.0 mg/L en red",
+        "Carbón bloque o KDF-55 (ducha)",
+        "10 – 18 €/usd"
+      ],
+      [
+        "Dureza total (Cal / Sarro)",
+        "Tiras 16-en-1 o test GH/KH",
+        "< 150 mg/L ideal; > 200 dura",
+        "Resina antical u ósmosis inversa",
+        "10 – 18 €/usd"
+      ],
+      [
+        "Sólidos Disueltos (TDS)",
+        "Medidor digital TDS-EZ",
+        "50 – 300 ppm confortable",
+        "Ósmosis inversa (membrana 0.0001 µm)",
+        "15 – 25 €/usd"
+      ],
+      [
+        "Nitratos y Plomo",
+        "Tiras 16-en-1 + boletín local",
+        "Nitratos < 50 mg/L; Plomo < 10 µg/L",
+        "Ósmosis inversa o carbón NSF 53",
+        "Gratis (informe) + Tiras"
+      ],
+      [
+        "pH del agua",
+        "Medidor digital Apera pH20",
+        "6.5 – 8.5 pH",
+        "Remineralizador post-ósmosis si < 6.5",
+        "45 – 60 €/usd"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kit de Tiras Reactivas de Agua 16-en-1 (100 Tiras)",
+      "badge": "Diagnóstico Químico Rápido",
+      "bestFor": "Obtener un mapa inicial de cloro, dureza, nitratos, pH y metales en 60 segundos",
+      "technology": "Almohadillas colorimétricas multiparámetro con tabla de comparación visual",
+      "certifications": "Rangos calibrados según estándares domésticos EPA/OMS",
+      "capacityOrLife": "100 tiras (permite medir grifo, ducha, pozo y comprobar filtros)",
+      "priceRange": "12–18 €/$",
+      "keySpecs": [
+        "Evalúa 16 parámetros: dureza, cloro libre, cloro total, pH, alcalinidad, nitratos, nitritos, hierro, cobre y plomo",
+        "Incluye tubo de ensayo para inmersión limpia",
+        "Lectura completa en 30 a 60 segundos",
+        "Bote hermético con desecante para conservar la sensibilidad"
+      ],
+      "pros": [
+        "Cubre de un vistazo los parámetros que un medidor TDS no ve",
+        "Permite hacer decenas de pruebas antes y después de instalar un filtro",
+        "Muy fácil de interpretar en casa sin conocimientos de química"
+      ],
+      "cons": [
+        "Precisión semicuantitativa (por rangos de color, no exacta al decimal)",
+        "Los cambios de tono en plomo o cobre requieren buena luz natural para leerlos"
+      ],
+      "analysis": "Un bote de tiras 16-en-1 es el punto de partida más sensato antes de gastar dinero en un filtro equivocado. En apenas un minuto te confirma si tu agua trae exceso de cloro, si la dureza supera los 250 mg/L o si hay presencia de nitratos en zonas agrícolas. Aunque no sustituye a un laboratorio certificado cuando se sospecha contaminación grave de pozo, sí ofrece la radiografía necesaria para decidir entre un simple cartucho de carbón o una ósmosis inversa.",
+      "queryES": "tiras reactivas agua 16 en 1",
+      "queryUS": "16 in 1 drinking water test strips"
+    },
+    {
+      "name": "HM Digital TDS-EZ Medidor Digital de Sólidos Disueltos",
+      "badge": "Complemento Exacto para TDS",
+      "bestFor": "Medir la carga mineral exacta del grifo y controlar equipos de ósmosis inversa",
+      "technology": "Conductivímetro digital de doble electrodo con compensación térmica",
+      "certifications": "Calibrado de fábrica con NaCl 342 ppm",
+      "capacityOrLife": "Más de 1,000 horas de lectura con pilas incluidas",
+      "priceRange": "16–22 €/$",
+      "keySpecs": [
+        "Rango de 0 a 9,990 ppm",
+        "Función Hold para leer cómodamente fuera del vaso",
+        "Cuerpo translúcido azul ligero y resistente",
+        "Resolución de 1 ppm en el rango doméstico"
+      ],
+      "pros": [
+        "Lectura numérica exacta sin depender de interpretar colores",
+        "Ideal para comprobar si una membrana de ósmosis sigue rindiendo bien",
+        "Muy duradero y con repuesto de pilas estándar"
+      ],
+      "cons": [
+        "No mide pH, cloro ni contaminantes microbiológicos",
+        "No es resistente a inmersión total"
+      ],
+      "analysis": "El HM Digital TDS-EZ complementa perfectamente a las tiras reactivas porque aporta precisión numérica donde las tiras solo muestran intervalos aproximados. Al sumergirlo en un vaso de agua del grifo sabes en tres segundos si tu red entrega 40 ppm (agua muy blanda) o 420 ppm (agua muy mineralizada), evitando comprar un sistema sobredimensionado o insuficiente.",
+      "queryES": "HM Digital TDS-EZ medidor agua",
+      "queryUS": "HM Digital TDS-EZ water tester"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paso-1-informe-oficial-sinac",
+      "heading": "Paso 1: Consulta gratis el análisis oficial de tu municipio antes de gastar nada",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente compra kits caros sin saber que las empresas de aguas municipales están obligadas por ley a publicar los resultados de laboratorio de cada zona de abastecimiento. En España puedes entrar en el portal público SINAC (Sistema de Información Nacional de Agua de Consumo) del Ministerio de Sanidad, introducir tu municipio y consultar los valores reales de dureza, nitratos, flúor, trihalometanos y conductividad.",
+        "En Latinoamérica, organismos como SACMEX en Ciudad de México, SEDAPAL en Lima, AySA en Buenos Aires o el Acueducto de Bogotá publican informes periódicos de calidad por sector. Ese informe te da los datos de salida de la planta potabilizadora; lo que medirás después en casa te servirá para detectar qué ha cambiado al pasar por las tuberías de tu edificio."
+      ],
+      "bullets": [
+        "Revisa el parámetro de nitratos (especialmente en zonas rurales o agrícolas) y de trihalometanos.",
+        "Comprueba si tu red desinfecta con cloro libre o con cloraminas (esto define el tipo de carbón o KDF que necesitas)."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "El informe municipal garantiza la calidad hasta la acometida del edificio. Si tu finca tiene más de 35 años o depósitos comunitarios en la azotea, el análisis en tu propio grifo es imprescindible para descartar hierro, plomo o cobre."
+      }
+    },
+    {
+      "id": "paso-2-toma-de-muestra-correcta",
+      "heading": "Paso 2: Cómo tomar la muestra del grifo sin falsear los resultados",
+      "level": 2,
+      "paragraphs": [
+        "El momento en que abres el grifo cambia por completo la lectura de metales pesados y cloro. Si quieres comprobar si las tuberías de tu casa están soltando cobre, hierro o restos de plomo de soldaduras antiguas, recoge la primera muestra nada más abrir el grifo frío por la mañana, tras al menos 6 horas de agua estancada durante la noche.",
+        "Por el contrario, si quieres medir la calidad real del agua que llega de la calle (cloro residual, dureza y TDS), deja correr el grifo frío durante dos minutos antes de llenar un vaso de cristal perfectamente limpio y aclarado. Nunca uses agua caliente del calentador para analizar potabilidad, ya que arrastra sedimentos del termo."
+      ],
+      "bullets": [
+        "Muestra estancada (primera hora): detecta metales de cañerías interiores.",
+        "Muestra purgada (tras 2 minutos): refleja la composición real de la red municipal."
+      ]
+    },
+    {
+      "id": "paso-3-combinar-tiras-tds-y-ph",
+      "heading": "Paso 3: Interpretar tiras 16-en-1, medidor TDS y pH en 5 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Con el vaso lleno, sumerge primero el medidor TDS durante 5 segundos y anota la cifra. Después introduce una tira reactiva 16-en-1 siguiendo el tiempo exacto indicado en el bote (normalmente 2 segundos de inmersión y 30–60 segundos de espera en horizontal sobre una servilleta, sin sacudir en exceso para no mezclar colores entre almohadillas).",
+        "Compara las almohadillas con la escala impresa bajo luz blanca natural. Si tu pH sale por debajo de 6.5 (agua ácida que puede corroer tuberías de cobre) o por encima de 8.5, y quieres una lectura decimal fiable, merece la pena verificarlo con un pH-metro digital calibrado como el Apera pH20, mucho más preciso que el papel indicador."
+      ],
+      "bullets": [
+        "Cloro alto (> 0.5 mg/L) + TDS bajo (< 150 ppm): basta un buen filtro de carbón activado (jarra, grifo o bajo fregadero).",
+        "Dureza alta (> 200 mg/L) + TDS alto (> 300 ppm) o nitratos presentes: necesitas ósmosis inversa doméstica."
+      ]
+    },
+    {
+      "id": "cuando-acudir-a-laboratorio",
+      "heading": "Paso 4: Cuándo no bastan los tests caseros y debes ir a un laboratorio",
+      "level": 2,
+      "paragraphs": [
+        "Las tiras y los medidores digitales de bolsillo son herramientas excelentes para agua de red municipal clorada, pero tienen límites claros. No pueden detectar bacterias coliformes, E. coli, parásitos ni contaminantes orgánicos complejos como pesticidas específicos o microplásticos.",
+        "Si tu vivienda se abastece de un pozo privado, aljibe de lluvia o manantial sin control sanitario, o si el agua del grifo sale repentinamente turbia, con olor a alcantarilla o ha habido obras de rotura en tu calle, encarga un análisis microbiológico y fisicoquímico en un laboratorio acreditado antes de beberla."
+      ],
+      "bullets": [
+        "Pozo privado: análisis microbiológico mínimo una vez al año.",
+        "Casas antiguas con tuberías de plomo visibles: test específico de metales pesados en laboratorio si las tiras sugieren trazas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Traduce tus resultados al filtro exacto que necesitas",
+    "paragraphs": [
+      "Con los datos en la mano evitarás gastar dinero en tecnologías que no resuelven tu problema. Si las tiras muestran cloro elevado pero tu TDS está por debajo de 150 ppm y la dureza es baja, un filtro de carbón bloque certificado NSF 42/53 bajo fregadero o una jarra de calidad te darán agua excelente sin desperdiciar agua ni ocupar espacio.",
+      "Si en cambio tus mediciones revelan dureza superior a 200 mg/L, TDS por encima de 300 ppm o presencia de nitratos, da el salto directo a una ósmosis inversa doméstica. Y si solo quieres proteger tu piel en el baño frente al cloro detectado, añade un filtro de ducha con KDF-55."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Son fiables las tiras reactivas 16-en-1 para detectar plomo en el agua?",
+      "answer": "Sirven como primera señal de alerta si hay concentraciones elevadas, pero los límites legales de plomo en agua potable (10 µg/L o partes por billón en la UE) son tan bajos que muchas tiras colorimétricas no tienen sensibilidad suficiente. Si tu edificio tiene tuberías de plomo, confirma siempre en laboratorio o usa un filtro certificado NSF 53."
+    },
+    {
+      "question": "¿Por qué el agua de mi grifo sale blanca o lechosa al servirla y luego se aclara?",
+      "answer": "En la mayoría de los casos no es cal ni contaminación, sino microburbujas de aire disuelto por la presión de la tubería y el aireador del grifo. Si dejas reposar el vaso 30 segundos y el agua se aclara de abajo hacia arriba, es solo aire inofensivo."
+    },
+    {
+      "question": "¿Cada cuánto tiempo debería volver a medir el agua de mi casa?",
+      "answer": "Si usas agua de red municipal y tienes filtros instalados, mide el TDS o el cloro residual cada 2 o 3 meses para verificar que tus cartuchos siguen reteniendo contaminantes. En cambios de estación o tras cortes de agua por obras en la calle, conviene repetir una tira rápida."
+    },
+    {
+      "question": "¿Necesito comprar un medidor de pH digital además de las tiras y el TDS?",
+      "answer": "Para la mayoría de los hogares con agua municipal regulada, las tiras 16-en-1 bastan para confirmar que el pH está en el rango normal (6.5 a 8.5). Un medidor digital como el Apera pH20 solo es necesario si ajustas agua para acuarios, hidroponía, café de especialidad o post-ósmosis."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-tds-ec-ph-calidad-agua",
+    "que-es-tds-agua-tabla-valores-ppm-ideales-beber",
+    "mejores-filtros-agua-frigorificos-refrigeradores",
+    "samsung-da29-00020b-haf-cin-analisis-compatibles"
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "id": 48,
+  "slug": "brita-maxtra-pro-elimina-cal-cloro-pfas-microplasticos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "jarras-dispensadores",
+  "title": "Qué Elimina Realmente Brita Maxtra Pro: Cal, Cloro, PFAS y Metales",
+  "metaDescription": "Análisis técnico de datos de laboratorio: qué sustancias reduce de verdad una jarra filtrante y cuáles requieren ósmosis inversa.",
+  "primaryKeyword": "que elimina realmente un filtro brita maxtra pro cal pfas",
+  "secondaryKeywords": [
+    "que elimina realmente un filtro brita maxtra pro cal pfas guia",
+    "jarras dispensadores mantenimiento",
+    "Brita Maxtra Pro Limescale Expert solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: que elimina realmente un filtro brita maxtra pro cal pfas.",
+  "amazonBrandsModels": [
+    "Brita Maxtra Pro Limescale Expert",
+    "Waterdrop G3P600"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Brita MAXTRA PRO (All-in-1 vs Limescale Expert)",
+    "compatibleSystems": "Jarras Brita Marella, Style, Aluna, Elemaris, Flow y Glass",
+    "micronRating": "Malla superfina 30 µm + carbón activo + resina de intercambio iónico",
+    "certifications": "TÜV SÜD (grado alimentario) / Ensayos internos DIN EN 17093",
+    "serviceLife": "4 semanas o 150 litros por cartucho"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1546,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El cartucho Brita MAXTRA PRO elimina con eficacia el cloro (>85–95%), sustancias que alteran el sabor, metales pesados como plomo y cobre, microplásticos superiores a 30 micras y reduce temporalmente la dureza de carbonatos (cal), especialmente en la versión Limescale Expert (+50% de resina). Sin embargo, reduce parcialmente los PFAS de cadena larga según ensayo interno pero no elimina nitratos, arsénico, flúor ni la salinidad total (TDS), tareas reservadas a la ósmosis inversa.",
+  "comparisonTable": {
+    "caption": "Capacidad real de reducción: Brita MAXTRA PRO frente a ósmosis inversa",
+    "headers": [
+      "Contaminante / Parámetro",
+      "MAXTRA PRO All-in-1",
+      "MAXTRA PRO Limescale Expert",
+      "Ósmosis Inversa (0.0001 µm)",
+      "Observación técnica"
+    ],
+    "rows": [
+      [
+        "Cloro libre y mal sabor",
+        "Muy alta (>90%)",
+        "Muy alta (>90%)",
+        "Total (>99%)",
+        "El carbón de coco lo adsorbe al instante"
+      ],
+      [
+        "Cal (dureza temporal)",
+        "Media (150 L)",
+        "Alta (+50% resina)",
+        "Total (>95%)",
+        "La jarra intercambia Ca/Mg por H+"
+      ],
+      [
+        "Plomo y cobre de tuberías",
+        "Alta (>90%)",
+        "Alta (>90%)",
+        "Total (>99%)",
+        "Retenido por la resina iónica"
+      ],
+      [
+        "PFAS (PFOA/PFOS)",
+        "Parcial (~80% en ensayo)",
+        "Parcial (menor carbón)",
+        "Muy alta (>95–99%)",
+        "Sin certificación NSF 53 específica"
+      ],
+      [
+        "Nitratos, flúor y TDS",
+        "Nula (0%)",
+        "Nula (0%)",
+        "Total (90–98%)",
+        "Requiere membrana semipermeable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Brita MAXTRA PRO Limescale Expert (Experto en Cal)",
+      "badge": "Mejor Jarra para Aguas Duras",
+      "bestFor": "Hogares con agua calcárea que buscan proteger cafeteras y hervidores sin instalar equipos.",
+      "technology": "Malla fina 30 µm + carbón activo de coco + +50% perlas de intercambio iónico",
+      "certifications": "TÜV SÜD calidad alimentaria y ensayo DIN EN 17093",
+      "capacityOrLife": "4 semanas o 150 litros (hasta 100 L en agua muy dura)",
+      "priceRange": "22–34 €/$ (pack de 3 o 4 unidades)",
+      "keySpecs": [
+        "50% más de resina descalcificadora que el MAXTRA PRO All-in-1",
+        "Malla adicional en la base para retener microplásticos ≥30 µm",
+        "Carcasa fabricada con un 50% de plástico de origen biológico",
+        "Compatible con todas las jarras Brita de formato MAXTRA y MAXTRA+"
+      ],
+      "pros": [
+        "Evita la película blanca y los depósitos de cal en cafeteras expreso y teteras",
+        "Mejora drásticamente el aroma del té y el café al equilibrar la alcalinidad",
+        "Instalación nula y recambios disponibles en cualquier supermercado"
+      ],
+      "cons": [
+        "Al ceder espacio a la resina, tiene algo menos de capacidad frente a pesticidas que el All-in-1",
+        "No reduce el TDS medido con medidor digital (de hecho puede variar ligeramente la conductividad)"
+      ],
+      "analysis": "Dentro de la nueva generación MAXTRA PRO, la variante Limescale Expert es la más recomendable en regiones de agua dura (por encima de 20 °fH o 200 mg/L de CaCO3). Al incrementar en un 50% la proporción de resina de intercambio iónico respecto al modelo All-in-1, captura con mucha mayor eficacia los iones de calcio y magnesio responsables de la dureza temporal. Es importante comprender que no convierte el agua en agua de mineralización muy débil como una ósmosis inversa, sino que reduce la fracción que precipita al hervir, protegiendo resistencias y mejorando el sabor en boca.",
+      "queryES": "Brita Maxtra Pro Limescale Expert pack",
+      "queryUS": "Brita Maxtra Pro Limescale Expert filter"
+    },
+    {
+      "name": "Waterdrop G3P600 Ósmosis Inversa Sin Tanque",
+      "badge": "Alternativa para Filtración Total",
+      "bestFor": "Quienes buscan eliminar >95% de PFAS, nitratos, flúor, cal y microplásticos reales.",
+      "technology": "Membrana RO de 0.0001 micras + doble etapa de bloque de carbón",
+      "certifications": "NSF/ANSI 58 (reducción de TDS y contaminantes) y NSF 372",
+      "capacityOrLife": "24 meses (membrana RO) / 6–12 meses (prefiltros)",
+      "priceRange": "390–490 €/$",
+      "keySpecs": [
+        "Porosidad de 0.0001 µm (300,000 veces más fina que la malla de una jarra)",
+        "Caudal directo de 600 GPD sin depósito acumulador",
+        "Ratio de aprovechamiento 2:1 (agua pura frente a rechazo)",
+        "Grifo inteligente con lectura real de TDS en tiempo real"
+      ],
+      "pros": [
+        "Elimina nitratos, arsénico, PFAS, fármacos, cal y microplásticos submicrónicos",
+        "Coste por litro muy inferior al de las jarras cuando el consumo es familiar",
+        "Agua de mineralización muy débil ideal para biberones y cocina"
+      ],
+      "cons": [
+        "Requiere instalación bajo fregadero y toma de corriente eléctrica",
+        "Inversión inicial muy superior a una jarra filtrante"
+      ],
+      "analysis": "Cuando el objetivo deja de ser mejorar el sabor del agua de red y pasa a ser la eliminación profunda de contaminantes disueltos (nitratos agrícolas, PFAS de cadena corta, plomo persistente o exceso de sales minerales), una jarra por gravedad alcanza su límite físico. El Waterdrop G3P600 representa el salto lógico: su membrana de ósmosis inversa de 0.0001 micras rechaza físicamente moléculas disueltas que atraviesan sin resistencia cualquier filtro de carbón y resina.",
+      "queryES": "Waterdrop G3P600 osmosis inversa sin tanque",
+      "queryUS": "Waterdrop G3P600 tankless reverse osmosis system"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-maxtra-pro-por-dentro",
+      "heading": "Qué hay dentro de un filtro Brita MAXTRA PRO y cómo actúa",
+      "level": 2,
+      "paragraphs": [
+        "Para entender qué puede y qué no puede hacer una jarra Brita, basta con analizar la física de su cartucho. A diferencia de los sistemas presurizados bajo fregadero, una jarra funciona únicamente por gravedad: el agua cae en apenas dos o tres minutos atravesando tres barreras secuenciales.",
+        "La primera barrera es una malla superior que frena partículas gruesas; la segunda es una mezcla granular de carbón activo de cáscara de coco y perlas de resina de intercambio iónico; y la novedad del MAXTRA PRO respecto al antiguo MAXTRA+ es una segunda malla superfina en la base capaz de retener partículas sólidas de hasta 30 micras."
+      ],
+      "bullets": [
+        "Carbón activo de coco: adsorbe cloro libre, olor a humedad, compuestos orgánicos volátiles y ciertos trazos de pesticidas.",
+        "Resina de intercambio iónico: intercambia iones de calcio, magnesio, plomo y cobre por iones de hidrógeno (lo que baja ligeramente el pH en aguas recién filtradas).",
+        "Malla inferior de 30 µm: retiene sedimentos de tuberías viejas y microplásticos de tamaño grande o medio."
+      ],
+      "callout": {
+        "label": "Dato de Laboratorio",
+        "text": "Si mides el agua filtrada por una Brita con un medidor digital de TDS, verás que el número apenas baja. Eso no significa que el filtro no funcione: los medidores TDS miden conductividad eléctrica, no distinguen entre cal y los iones que la resina intercambia."
+      }
+    },
+    {
+      "id": "verdad-sobre-pfas-y-microplasticos",
+      "heading": "La verdad técnica sobre PFAS y microplásticos en jarras filtrantes",
+      "level": 2,
+      "paragraphs": [
+        "La nueva generación MAXTRA PRO promociona la reducción de PFAS (sustancias perfluoroalquiladas) y microplásticos. Conviene matizar estos datos con rigor técnico: en pruebas de laboratorio internas bajo condiciones controladas (norma NSF/ANSI 53 modificada), la versión All-in-1 logra reducir hasta un 80% determinados compuestos PFAS de cadena larga gracias a su mayor carga de carbón activo.",
+        "Sin embargo, al no contar con un bloque de carbón sinterizado de alta densidad ni con un tiempo de contacto prolongado bajo presión, la eficacia real frente a PFAS de cadena corta (como el PFBA o el PFBS) cae considerablemente. Algo similar ocurre con los microplásticos: la malla de 30 micras frena fibras y fragmentos visibles al microscopio óptico, pero las partículas nanoplásticas (de 1 a 10 micras) pasan libremente."
+      ],
+      "bullets": [
+        "Para reducir PFAS de forma fiable (>95%): necesitas un bloque de carbón certificado NSF 53 o una membrana de ósmosis inversa NSF 58.",
+        "Para reducir microplásticos hasta 0.1–0.5 micras: requiere ultrafiltración (UF) o bloque de carbón submicrónico.",
+        "Diferencia clave en Brita: el modelo All-in-1 tiene más carbón (mejor para sabor y trazas químicas), mientras que el Limescale Expert tiene más resina (mejor para cal)."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Respeta siempre el límite de 4 semanas o 150 litros por cartucho. Una vez saturada la resina, puede liberar de golpe parte del calcio o los metales retenidos si se alarga su uso."
+      }
+    },
+    {
+      "id": "cuando-basta-jarra-y-cuando-dar-salto",
+      "heading": "Cuándo es suficiente una jarra Brita y cuándo necesitas ósmosis inversa",
+      "level": 2,
+      "paragraphs": [
+        "Una jarra con Brita MAXTRA PRO es una herramienta excelente si tu agua municipal ya es potable y segura sanitariamente, pero presenta un fuerte sabor a cloro, un toque metálico por cañerías antiguas de cobre o una dureza moderada que estropea el sabor del café y deja cercos en la tetera.",
+        "Por el contrario, la jarra nunca debe utilizarse para potabilizar agua de pozo sin analizar, ni es la solución adecuada si en tu municipio existen avisos por niveles elevados de nitratos, arsénico, flúor o exceso de sodio. En esos escenarios, el único tratamiento doméstico con respaldo físico real es la ósmosis inversa."
+      ],
+      "bullets": [
+        "Elige MAXTRA PRO si: solo buscas mejorar sabor, reducir cloro, proteger cafeteras y filtrar agua fría en la nevera.",
+        "Elige Ósmosis Inversa si: necesitas eliminar nitratos, sales disueltas (TDS), bacterias, virus o PFAS de forma garantizada."
+      ],
+      "callout": {
+        "label": "Cuidado en Verano",
+        "text": "Guarda siempre la jarra filtrante dentro del frigorífico y consume el agua filtrada en un plazo máximo de 24 a 48 horas. Al eliminar el cloro protector, el agua a temperatura ambiente favorece la aparición de algas o bacterias."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre All-in-1 y Limescale Expert",
+    "paragraphs": [
+      "Si vives en una zona de agua blanda o media (por ejemplo Madrid, gran parte de Galicia o zonas montañosas con agua de embalse), elige el Brita MAXTRA PRO All-in-1: su mayor proporción de carbón activo maximiza la eliminación de cloro y trazas orgánicas.",
+      "Si resides en zonas de agua dura con mucha cal (Valencia, Barcelona, Baleares, Murcia o norte de México), opta directamente por el MAXTRA PRO Limescale Expert o valora dar el salto a un equipo bajo fregadero de ósmosis inversa sin tanque como el Waterdrop G3P600 si tu consumo supera los 4 litros diarios."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El filtro Brita MAXTRA PRO elimina la cal por completo?",
+      "answer": "No al 100%, pero reduce de forma notable la dureza temporal (carbonatos de calcio y magnesio) responsables de las incrustaciones al calentar agua. La versión Limescale Expert incluye un 50% más de resina descalcificadora que la estándar para zonas de agua muy dura."
+    },
+    {
+      "question": "¿Por qué el agua de mi jarra Brita tiene un ligero sabor ácido los primeros días?",
+      "answer": "Es un efecto normal de la resina de intercambio iónico al liberar iones de hidrógeno (H+) para capturar el calcio y el magnesio. Esto reduce ligeramente el pH del agua recién filtrada durante los primeros litros, estabilizándose rápidamente."
+    },
+    {
+      "question": "¿Sirven los cartuchos MAXTRA PRO en jarras Brita antiguas?",
+      "answer": "Sí. Brita ha mantenido la misma geometría de encaje superior e inferior. Los cartuchos MAXTRA PRO son totalmente retrocompatibles con todas las jarras que utilizaban filtros MAXTRA y MAXTRA+ (Marella, Style, Aluna, Elemaris y Flow)."
+    },
+    {
+      "question": "¿La jarra Brita elimina nitratos o bacterias del agua?",
+      "answer": "No. Los filtros de jarra por gravedad no eliminan nitratos, sulfatos, sodio ni microorganismos patógenos. Úsalos exclusivamente con agua potable de red municipal o agua previamente tratada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-jarras-filtrantes-agua-calidad-precio",
+    "mejores-dispensadores-agua-filtrada-nevera-oficina",
+    "mejores-jarras-filtrantes-cristal-vidrio-borosilicato",
+    "brita-marella-marella-xl-analisis"
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": 148,
+  "slug": "como-calibrar-medidor-tds-y-medidor-ph-agua",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-accesorios-agua",
+  "title": "Cómo Calibrar un Medidor de TDS y un Medidor de pH Digital Correctamente",
+  "metaDescription": "Soluciones tampón pH 4.0/7.0, solución NaCl 342 ppm y cuidado del bulbo de vidrio para lecturas fiables año tras año.",
+  "primaryKeyword": "como calibrar un medidor de tds y un medidor de ph digital",
+  "secondaryKeywords": [
+    "como calibrar un medidor de tds y un medidor de ph digital guia",
+    "medidores accesorios agua mantenimiento",
+    "Apera AI209 pH20 solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: como calibrar un medidor de tds y un medidor de ph digital.",
+  "amazonBrandsModels": [
+    "Apera AI209 pH20",
+    "HM Digital COM-100"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Buffer pH 7.00 / 4.01 & Solución NaCl 342 ppm (EC 700 µS/cm)",
+    "compatibleSystems": "Medidores digitales de bolsillo Apera, HM Digital, Milwaukee y genéricos",
+    "micronRating": "Precisión ±0.01–0.1 pH / ±2 % TDS",
+    "certifications": "Soluciones trazables NIST",
+    "serviceLife": "Recalibración cada 1–3 meses (pH) / cada 6–12 meses (TDS)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1422,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un medidor de pH digital se calibra con soluciones tampón líquidas certificadas de pH 7.00 (punto neutro) y pH 4.01 o 10.01, nunca con agua destilada ni del grifo, y requiere mantener su bulbo de vidrio siempre húmedo en solución de almacenamiento KCl. En cambio, un medidor de TDS/EC casi no deriva y se calibra en un solo punto con solución estándar de NaCl a 342 ppm (o 1,413 µS/cm) ajustando la compensación térmica.",
+  "comparisonTable": {
+    "caption": "Parámetros clave de calibración: medidor de pH frente a medidor de TDS/EC",
+    "headers": [
+      "Aspecto técnico",
+      "Medidor de pH Digital",
+      "Medidor de TDS / Conductividad (EC)"
+    ],
+    "rows": [
+      [
+        "Solución patrón estándar",
+        "Buffer pH 7.00 + pH 4.01 (y/o 10.01)",
+        "Solución NaCl 342 ppm (o KCl 1,413 µS/cm)"
+      ],
+      [
+        "Frecuencia de calibración",
+        "Cada 2–4 semanas (o tras semanas sin uso)",
+        "Cada 6–12 meses (muy estable)"
+      ],
+      [
+        "Cuidado del sensor",
+        "Bulbo de vidrio SIEMPRE húmedo en KCl 3M",
+        "Electrodos metálicos guardados secos y limpios"
+      ],
+      [
+        "Error más común",
+        "Guardar el electrodo seco o en agua destilada",
+        "Medir con burbujas pegadas a las púas metálicas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Apera Instruments AI209 PH20",
+      "badge": "Precisión de Laboratorio",
+      "bestFor": "Usuarios domésticos de ósmosis inversa, acuarios o hidroponía que buscan lecturas de pH estables sin los fallos típicos de lápices baratos.",
+      "technology": "Electrodo de vidrio de baja impedancia + autocalibración en 1–3 puntos + ATC",
+      "certifications": "CE y soluciones tampón premezcladas trazables incluidas",
+      "capacityOrLife": "Electrodo de larga duración con mantenimiento KCl",
+      "priceRange": "50–65 €/$",
+      "keySpecs": [
+        "Precisión de ±0.1 pH con compensación automática de temperatura (0–50 °C)",
+        "Incluye maletín rígido con botes de solución pH 7.00, pH 4.01 y esponja hidratante",
+        "Pantalla retroiluminada que indica cuándo la lectura está estabilizada (icono de cara sonriente)"
+      ],
+      "pros": [
+        "Reconoce automáticamente las soluciones tampón sin tener que girar tornillos traseros",
+        "Estabilidad muy superior a los medidores amarillos genéricos de 10 euros",
+        "Incluye todo lo necesario para calibrar desde el primer día"
+      ],
+      "cons": [
+        "El sensor no es reemplazable por separado (aunque dura años si se cuida)",
+        "Requiere reponer solución de almacenamiento KCl cada cierto tiempo"
+      ],
+      "analysis": "El Apera AI209 PH20 marca la frontera real entre un juguete impreciso y un instrumento de medición fiable. Los medidores de pH genéricos suelen entregarse con sobres de polvo que hay que disolver con exactitud milimétrica en agua destilada, lo que introduce errores desde el inicio. Apera incluye botellas líquidas premezcladas de pH 7.00 y 4.01 listas para usar y un reconocimiento automático que ajusta la pendiente del electrodo en menos de un minuto.",
+      "queryES": "Apera AI209 PH20 medidor ph digital",
+      "queryUS": "Apera Instruments AI209 PH20 waterproof pH meter"
+    },
+    {
+      "name": "HM Digital COM-100",
+      "badge": "Referencia TDS / EC",
+      "bestFor": "Verificar el rendimiento exacto de membranas de ósmosis inversa, agua ultrapura y soluciones nutritivas.",
+      "technology": "Sensores desmontables de platino con calibración digital por pulsador",
+      "certifications": "Calibrado de fábrica con solución NaCl 342 ppm",
+      "capacityOrLife": "Sonda reemplazable de grado profesional",
+      "priceRange": "55–70 €/$",
+      "keySpecs": [
+        "Mide EC (µS/cm, mS/cm), TDS (ppm en escalas NaCl y 442) y temperatura",
+        "Cuerpo resistente al agua con compensación automática de temperatura (ATC)",
+        "Rango de 0 a 9,990 µS / 0 a 8,560 ppm con resolución de 0.1 en valores bajos"
+      ],
+      "pros": [
+        "Lecturas ultrarrápidas y repetibles en agua de ósmosis por debajo de 30 ppm",
+        "Calibración digital muy sencilla mediante botones frontales",
+        "Electrodo reemplazable si llega a dañarse"
+      ],
+      "cons": [
+        "Precio más elevado que un medidor TDS básico de bolsillo",
+        "No mide pH (es específico para conductividad eléctrica y sólidos disueltos)"
+      ],
+      "analysis": "El HM Digital COM-100 es el medidor de referencia entre técnicos de ósmosis inversa y acuariofilia. A diferencia de los medidores básicos que redondean valores bajos, su resolución de 0.1 ppm permite detectar con exactitud cuándo empieza a agotarse una membrana RO o una etapa de resina DI. Viene calibrado de fábrica con solución NaCl a 342 ppm y su calibración digital por botón evita los desajustes mecánicos.",
+      "queryES": "HM Digital COM-100 medidor tds ec",
+      "queryUS": "HM Digital COM-100 waterproof EC TDS meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-calibrar-un-medidor-de-ph-paso-a-paso",
+      "heading": "Cómo calibrar un medidor de pH digital en dos puntos (7.00 y 4.01)",
+      "level": 2,
+      "paragraphs": [
+        "El electrodo de un medidor de pH mide una diminuta diferencia de voltaje (en milivoltios) generada en la membrana de vidrio del bulbo. Con el uso, ese voltaje deriva de forma natural y la pendiente pierde sensibilidad, por lo que calibrar en al menos dos puntos es obligatorio si quieres saber si tu agua filtrada es ácida o alcalina.",
+        "Para obtener una calibración exacta, vierte una pequeña cantidad de solución tampón pH 7.00 y pH 4.01 en dos vasitos limpios (nunca metas el medidor directamente dentro de la botella original para no contaminarla). Enjuaga la punta del sensor en agua destilada o osmotizada y sécala suavemente dando toques con papel absorbente sin frotar el bulbo de vidrio."
+      ],
+      "bullets": [
+        "Punto 1 (pH 7.00): Sumerge el electrodo en la solución 7.00, agita suavemente 5 segundos, espera a que la lectura se estabilice y pulsa el botón CAL durante 2–3 segundos hasta que confirme 7.00.",
+        "Enjuague intermedio: Lava la punta con agua destilada y seca sin frotar para no arrastrar solución 7.00 al siguiente vaso.",
+        "Punto 2 (pH 4.01): Sumerge en solución pH 4.01 (o 10.01 si vas a medir aguas muy alcalinas) y repite la confirmación CAL."
+      ],
+      "callout": {
+        "label": "Error Fatal en Medidores de pH",
+        "text": "Nunca guardes un medidor de pH en agua destilada ni en agua de ósmosis inversa: el agua ultrapura extrae por ósmosis los iones internos del electrodo de referencia y destruye el sensor en pocas semanas. Usa siempre solución de almacenamiento KCl 3M."
+      }
+    },
+    {
+      "id": "como-calibrar-un-medidor-de-tds-y-ec",
+      "heading": "Cómo calibrar un medidor de TDS / EC sin equivocarte de escala",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del sensor de vidrio del pH, un medidor de TDS mide la conductividad eléctrica (EC) entre dos púas metálicas de acero inoxidable o titanio y aplica un factor de conversión matemático para mostrar ppm. Por eso es muchísimo más estable y rara vez se descalibra, salvo que las púas acumulen sarro o suciedad.",
+        "Cuando necesites verificarlo o recalibrarlo, utiliza una solución estándar comercial de NaCl (cloruro sódico) de 342 ppm (equivalente a unos 700 µS/cm) o de 1,000 ppm según indique el manual de tu modelo. Sumerge la punta hasta la marca recomendada, da unos golpecitos suaves bajo el líquido para liberar cualquier burbuja atrapada entre las púas y mantén pulsado el botón de calibración (o ajusta el valor con las flechas) hasta igualar los 342 ppm a 25 °C."
+      ],
+      "bullets": [
+        "Limpia las púas metálicas con un poco de alcohol isopropílico o agua destilada si ves restos de cal seca.",
+        "Evita tocar las púas metálicas con los dedos: la grasa de la piel altera la lectura de conductividad.",
+        "Verifica que el factor de conversión (0.5 NaCl frente a 0.7 442) coincida con la solución patrón comprada."
+      ]
+    },
+    {
+      "id": "por-que-el-agua-de-osmosis-da-lecturas-locas-de-ph",
+      "heading": "Por qué el agua de ósmosis inversa da lecturas inestables de pH",
+      "level": 2,
+      "paragraphs": [
+        "Un fenómeno que desconcierta a muchos usuarios recién calibrado su medidor es introducirlo en un vaso de agua de ósmosis inversa (con TDS por debajo de 20 ppm) y ver que el número del pH baila sin parar durante minutos. Esto no significa que el medidor esté estropeado ni mal calibrado.",
+        "El agua muy pura carece casi por completo de iones y capacidad tampón (alcalinidad). Al estar en contacto con el aire, absorbe rápidamente dióxido de carbono formando pequeñas trazas de ácido carbónico, y el propio electrodo de pH apenas encuentra conductividad para cerrar el circuito eléctrico con rapidez. En agua osmotizada, la lectura puede tardar 2 o 3 minutos en estabilizarse y siempre oscilará ligeramente entre 6.0 y 7.0."
+      ],
+      "bullets": [
+        "Para comprobar si tu medidor de pH funciona bien, pruébalo en la solución tampón 7.00 o en agua del grifo normal, no en agua destilada.",
+        "El parámetro real para saber si tu ósmosis funciona correctamente es el medidor de TDS, no el de pH."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos de almacenamiento para que tus medidores duren años",
+    "paragraphs": [
+      "Guarda siempre tu medidor de pH en posición vertical con unas gotas de solución KCl 3M dentro del capuchón protector; si se secó accidentalmente, déjalo sumergido en KCl o solución tampón pH 4.01 durante toda una noche antes de intentar recalibrarlo.",
+      "Para el medidor de TDS, basta con sacudir las gotas tras cada medición y guardarlo seco con su tapa puesta. Desecha las soluciones tampón usadas en los vasitos después de cada calibración y mantén las botellas bien cerradas lejos del sol."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo calibrar mi medidor de pH con agua destilada a pH 7?",
+      "answer": "No. Aunque teóricamente el agua pura es neutra, en cuanto toca el aire absorbe CO₂ y su pH cae rápidamente a 5.5–6.0, además de no tener capacidad tampón. Calibrar con agua destilada arruinará la precisión del equipo; usa siempre soluciones buffer certificadas."
+    },
+    {
+      "question": "¿Cuánto duran las soluciones tampón de calibración una vez abiertas?",
+      "answer": "Las botellas líquidas comerciales bien cerradas suelen mantener su valor estable entre 6 y 12 meses (la solución pH 10.01 se degrada más rápido al absorber CO₂). Nunca devuelvas el líquido usado del vaso a la botella original."
+    },
+    {
+      "question": "¿Con qué frecuencia debo calibrar un medidor de TDS?",
+      "answer": "En uso doméstico para revisar un equipo de ósmosis inversa o el agua del grifo, basta con comprobarlo y calibrarlo cada 6 a 12 meses, o si notas que al medir agua del grifo habitual muestra un valor muy distinto al de semanas anteriores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-tds-ec-ph-calidad-agua",
+    "que-es-tds-agua-tabla-valores-ppm-ideales-beber",
+    "como-medir-calidad-agua-grifo-en-casa-paso-a-paso",
+    "mejores-filtros-agua-frigorificos-refrigeradores"
+  ]
+}

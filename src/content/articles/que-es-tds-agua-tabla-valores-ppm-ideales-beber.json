@@ -1,0 +1,233 @@
+{
+  "id": 43,
+  "slug": "que-es-tds-agua-tabla-valores-ppm-ideales-beber",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "medidores-accesorios-agua",
+  "title": "Qué Es el TDS del Agua: Tabla Real de Valores en ppm para Beber",
+  "metaDescription": "Aprende a leer tu medidor TDS (0–50, 50–150, 150–300 y >500 ppm), por qué un TDS bajo no garantiza ausencia de bacterias y cómo interpretarlo.",
+  "primaryKeyword": "que es el tds del agua tabla valores ppm ideales para beber",
+  "secondaryKeywords": [
+    "que es el tds del agua tabla valores ppm ideales para beber guia",
+    "medidores accesorios agua mantenimiento",
+    "HM Digital TDS-3 solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: que es el tds del agua tabla valores ppm ideales para beber.",
+  "amazonBrandsModels": [
+    "HM Digital TDS-3",
+    "Xiaomi Mi TDS Tester"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "TDS (ppm / mg/L)",
+    "compatibleSystems": "Medidores digitales EC/TDS, equipos de ósmosis inversa y control de grifo",
+    "micronRating": "Mide iones disueltos por conductividad eléctrica (µS/cm)",
+    "certifications": "Calibración de fábrica NaCl (342 ppm) y guías de palatabilidad OMS",
+    "serviceLife": "Recalibración anual / Duración de pilas 1–2 años"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1655,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El TDS (Sólidos Disueltos Totales, medidos en ppm o mg/L) indica la cantidad total de minerales, sales y metales disueltos en el agua, principalmente calcio, magnesio, sodio, potasio, bicarbonatos y cloruros. Para beber, un rango entre 50 y 150 ppm ofrece el mejor equilibrio entre ligereza y sabor; sin embargo, un TDS bajo no garantiza por sí solo que el agua esté libre de bacterias, virus o pesticidas.",
+  "comparisonTable": {
+    "caption": "Tabla de interpretación de valores TDS en ppm (mg/L) para agua de consumo",
+    "headers": [
+      "Rango TDS (ppm)",
+      "Perfil del agua",
+      "Ejemplos habituales",
+      "Sabor y uso en cocina",
+      "Recomendación práctica"
+    ],
+    "rows": [
+      [
+        "0 – 50 ppm",
+        "Mineralización muy débil",
+        "Ósmosis inversa, agua destilada, sierra granítica",
+        "Muy ligera, neutra; ideal para café de especialidad",
+        "Apta para beber; vigila que no sea agua estancada sin desinfectar"
+      ],
+      [
+        "50 – 150 ppm",
+        "Mineralización débil (óptima)",
+        "Agua de Madrid, Bogotá o mineral embotellada suave",
+        "Equilibrada, fresca y agradable al paladar",
+        "Rango ideal de consumo diario sin necesidad de ósmosis"
+      ],
+      [
+        "150 – 300 ppm",
+        "Mineralización media-alta",
+        "Sevilla, Buenos Aires, aguas de pozo calizo",
+        "Sabor mineral marcado; empieza a dejar cal al hervir",
+        "Aceptable para beber; útil usar jarra antical para cafeteras"
+      ],
+      [
+        "300 – 500 ppm",
+        "Agua dura / muy mineralizada",
+        "Barcelona, Valencia, CDMX oriente, Lima",
+        "Sabor pesado o salino; incrustaciones rápidas de sarro",
+        "Recomendable ósmosis inversa para beber y cocinar"
+      ],
+      [
+        "> 500 – 1,000 ppm",
+        "Límite de palatabilidad OMS",
+        "Pozos salobres o redes con alta intrusión salina",
+        "Sabor desagradable, rechazo habitual del consumidor",
+        "No recomendada para consumo continuo sin ósmosis inversa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "HM Digital TDS-3 Medidor de Agua con Termómetro",
+      "badge": "Referencia Profesional Económica",
+      "bestFor": "Controlar la eficiencia de membranas de ósmosis inversa y medir dureza orientativa",
+      "technology": "Sensor de conductividad eléctrica con compensación automática de temperatura (ATC)",
+      "certifications": "Calibrado de fábrica con solución estándar NaCl 342 ppm",
+      "capacityOrLife": "Hasta 1,000 horas de uso continuo con 2 pilas de botón LR44",
+      "priceRange": "18–26 €/$",
+      "keySpecs": [
+        "Rango de medición de 0 a 9,990 ppm (resolución de 1 ppm hasta 999)",
+        "Función Hold para congelar la lectura en pantalla",
+        "Termómetro integrado en grados Celsius y Fahrenheit",
+        "Estuche protector con clip de bolsillo"
+      ],
+      "pros": [
+        "Lectura estable en menos de 5 segundos gracias al sensor de titanio",
+        "Compensación automática de temperatura para evitar errores en agua fría o tibia",
+        "Permite recalibración manual con destornillador y líquido de 342 ppm"
+      ],
+      "cons": [
+        "No es sumergible por completo (solo la punta hasta la línea límite)",
+        "No mide pH, cloro libre ni dureza específica por separado"
+      ],
+      "analysis": "El HM Digital TDS-3 es el estándar más fiable por debajo de los 30 euros o dólares para quienes tienen un equipo de ósmosis inversa bajo el fregadero o quieren comparar distintas aguas embotelladas. Su compensación térmica automática (ATC) corrige la lectura porque la conductividad del agua varía con la temperatura. Si tu grifo marca 380 ppm y la salida de tu ósmosis marca 22 ppm, sabrás al instante que tu membrana está trabajando con un rechazo superior al 94 %.",
+      "queryES": "HM Digital TDS-3 medidor agua",
+      "queryUS": "HM Digital TDS-3 water tester"
+    },
+    {
+      "name": "Xiaomi Mi TDS Tester Bolígrafo Digital",
+      "badge": "Minimalista y Sencillo para Casa",
+      "bestFor": "Usuarios domésticos que buscan comprobar rápidamente el estado de su filtro",
+      "technology": "Sonda de aleación de titanio anticorrosión con lectura por conductividad",
+      "certifications": "Grado de protección IPX6 frente a salpicaduras",
+      "capacityOrLife": "Aproximadamente 1 año de uso doméstico con pilas AG13",
+      "priceRange": "12–18 €/$",
+      "keySpecs": [
+        "Rango de 0 a 9,990 ppm con botón único de encendido",
+        "Diseño compacto tipo bolígrafo en blanco mate",
+        "Apagado automático tras 2 minutos de inactividad",
+        "Sonda resistente a la oxidación para lecturas repetidas"
+      ],
+      "pros": [
+        "Muy fácil de usar sin menús ni configuraciones complejas",
+        "Buena repetibilidad en rangos domésticos de 20 a 600 ppm",
+        "Precio muy accesible para tener en el cajón de la cocina"
+      ],
+      "cons": [
+        "No permite recalibración manual por el usuario",
+        "No muestra la temperatura del agua en pantalla"
+      ],
+      "analysis": "El medidor de Xiaomi sacrifica las funciones avanzadas del HM Digital a cambio de una simplicidad absoluta: quitas el capuchón, pulsas el botón y sumerges la punta en un vaso recién servido. Es perfecto para detectar cuándo una membrana de ósmosis inversa empieza a agotarse o para verificar la mineralización real de marcas de agua embotellada sin complicarse con calibraciones.",
+      "queryES": "Xiaomi Mi TDS Tester medidor agua",
+      "queryUS": "Xiaomi Mi TDS water quality tester"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-mide-un-boligrafo-tds",
+      "heading": "Qué mide realmente un medidor TDS (y qué ignora por completo)",
+      "level": 2,
+      "paragraphs": [
+        "Un medidor TDS de bolsillo no analiza químicamente el agua molécula a molécula. Lo que hace en realidad es medir la conductividad eléctrica (EC) entre dos electrodos metálicos sumergidos y multiplicar ese valor por un factor de conversión (habitualmente 0.5 para simular cloruro de sodio).",
+        "Como las sales minerales disueltas (calcio, magnesio, sodio, cloruros, sulfatos) conducen la electricidad, cuantas más sales haya, más alto será el número en ppm. Sin embargo, las sustancias que no tienen carga eléctrica iónica —como bacterias, virus, quistes, microplásticos, pesticidas orgánicos o restos de combustible— no conducen la electricidad y son completamente invisibles para un medidor TDS."
+      ],
+      "bullets": [
+        "Agua con 15 ppm puede estar contaminada con E. coli o pesticidas y seguir marcando 15 ppm.",
+        "Un filtro de carbón activado (jarra o nevera) apenas baja el TDS porque quita cloro y olor, pero deja pasar los minerales beneficiosos.",
+        "Solo la ósmosis inversa, la destilación o las resinas desionizadoras reducen el TDS de forma drástica."
+      ],
+      "callout": {
+        "label": "Mito Comercial",
+        "text": "Desconfía de vendedores puerta a puerta que usan un medidor TDS o un precipitador electrolítico para asustarte mostrando que tu agua del grifo marca 250 ppm frente a 10 ppm de su equipo. Un TDS de 250 ppm suele indicar simplemente calcio y magnesio naturales, no contaminación tóxica."
+      }
+    },
+    {
+      "id": "valores-ideales-oms-y-paladar",
+      "heading": "Por qué la OMS fija el umbral en 500–1,000 ppm y cuál es el punto dulce",
+      "level": 2,
+      "paragraphs": [
+        "La Organización Mundial de la Salud no establece un límite toxicológico estricto basado en el TDS porque la mezcla de minerales varía muchísimo de una región a otra. En sus guías de calidad del agua potable señala que un agua con menos de 600 ppm suele tener buena aceptación, mientras que por encima de 1,000 ppm el sabor se vuelve marcadamente salino o amargo.",
+        "En la práctica culinaria y de consumo diario, la mayoría de las personas prefieren aguas entre 50 y 150 ppm: tienen suficiente carga mineral para no saber planas o sosas, pero son lo bastante ligeras para preparar un buen café espresso, infusiones aromáticas o cocinar sin alterar el sabor de los alimentos."
+      ],
+      "bullets": [
+        "Por debajo de 30 ppm: agua muy pura (típica de ósmosis inversa); excelente para biberones, planchas de vapor y acuarios.",
+        "Entre 50 y 150 ppm: punto óptimo de palatabilidad y equilibrio mineral.",
+        "Por encima de 300 ppm: agua dura donde conviene vigilar la cal en electrodomésticos."
+      ]
+    },
+    {
+      "id": "para-que-sirve-medir-tds-en-casa",
+      "heading": "El uso más inteligente del TDS: vigilar tu ósmosis inversa",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un equipo de ósmosis inversa instalado bajo el fregadero o tarja, el medidor TDS es la herramienta más rentable que puedes comprar. En lugar de cambiar la membrana RO a ciegas cada 12 o 24 meses, puedes calcular su porcentaje real de rechazo en diez segundos.",
+        "La fórmula es sencilla: mide el TDS del agua sin filtrar del grifo y el TDS del agua que sale del grifo de ósmosis. Divide el valor filtrado entre el valor de entrada, multiplica por 100 y réstalo de 100. Una membrana sana rechaza entre el 90 % y el 97 % de las sales; cuando el rechazo cae por debajo del 80–85 %, es momento de cambiarla."
+      ],
+      "bullets": [
+        "Ejemplo: grifo a 400 ppm y ósmosis a 24 ppm = 94 % de rechazo (membrana en perfecto estado).",
+        "Descarta siempre el primer vaso de agua estancada en el grifo de ósmosis antes de tomar la muestra para medir."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-medir",
+      "heading": "Cuatro errores habituales que falsean la lectura de tu medidor",
+      "level": 2,
+      "paragraphs": [
+        "Incluso un buen medidor digital puede arrojar cifras erráticas si se utiliza mal. El error número uno es sumergir la sonda en un vaso recién lavado con restos de detergente o con burbujas de aire adheridas a los electrodos metálicos.",
+        "También es frecuente medir el agua justo después de pasar por un cartucho de carbón nuevo sin haberlo purgado: el polvo fino de carbón y las sales de lavado inicial disparan temporalmente la lectura durante los primeros litros. Agita suavemente el medidor dentro del vaso durante tres segundos para liberar burbujas y espera a que la cifra se estabilice."
+      ],
+      "bullets": [
+        "Usa un vaso de cristal limpio y seco, nunca tazas metálicas que puedan tocar la sonda.",
+        "Aclara la punta del medidor con agua destilada o filtrada tras cada uso y sécala sin frotar los electrodos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué medidor TDS elegir según tu necesidad real",
+    "paragraphs": [
+      "Si solo quieres comprobar de vez en cuando el rendimiento de tu ósmosis inversa o comparar el agua de tu ciudad con marcas embotelladas, un modelo sencillo y económico como el Xiaomi Mi TDS Tester cumple sobradamente por menos de 20 euros.",
+      "En cambio, si gestionas acuarios, hidroponía, cafeteras comerciales o buscas precisión repetible con opción de recalibración y termómetro integrado, elige el HM Digital TDS-3. Recuerda siempre combinar el dato del TDS con tiras reactivas o análisis municipales si necesitas conocer parámetros que la conductividad no ve, como nitratos, cloro libre o pH."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi jarra Brita no baja el número del medidor TDS?",
+      "answer": "Porque los cartuchos de jarra combinan carbón activado (que elimina cloro y sabores sin tocar los minerales) con una cantidad moderada de resina de intercambio iónico (que sustituye calcio por otros iones que siguen conduciendo electricidad). Que el TDS no baje no significa que la jarra no esté filtrando el cloro."
+    },
+    {
+      "question": "¿Es malo beber agua de ósmosis con un TDS de 15 ppm todos los días?",
+      "answer": "No. El organismo obtiene más del 95 % de sus minerales diarios (calcio, magnesio, potasio) a través de la comida sólida, no del agua. Beber agua de mineralización muy débil es completamente seguro en personas sanas, aunque si prefieres un sabor menos neutro puedes añadir una etapa remineralizadora."
+    },
+    {
+      "question": "¿Qué diferencia hay entre TDS en ppm y conductividad en µS/cm?",
+      "answer": "Ambas miden la concentración de iones disueltos, pero en distinta escala. La conductividad eléctrica se expresa en microsiemens por centímetro (µS/cm) y equivale aproximadamente al doble del valor TDS en ppm (por ejemplo, 300 µS/cm equivalen a unos 150 ppm usando el factor estándar 0.5)."
+    },
+    {
+      "question": "¿Un medidor TDS sirve para saber si el agua de un pozo es potable?",
+      "answer": "No por sí solo. Puede indicarte si el agua es demasiado salobre o dura (>500 ppm), pero no detecta bacterias fecales, virus, arsénico en bajas concentraciones ni nitratos específicos. Un agua de pozo requiere siempre análisis microbiológico y fisicoquímico en laboratorio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-tds-ec-ph-calidad-agua",
+    "como-medir-calidad-agua-grifo-en-casa-paso-a-paso",
+    "mejores-filtros-agua-frigorificos-refrigeradores",
+    "samsung-da29-00020b-haf-cin-analisis-compatibles"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "id": 114,
+  "slug": "frigorifico-gotea-por-el-filtro-agua-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-refrigerador",
+  "title": "Por Qué Gotea Agua por el Filtro del Frigorífico y Cómo Arreglarlo",
+  "metaDescription": "Diagnóstico de juntas tóricas (O-rings) dobles, cabezales agrietados por exceso de presión y solución rápida para detener fugas internas.",
+  "primaryKeyword": "por que gotea agua por el filtro del frigorifico solucion",
+  "secondaryKeywords": [
+    "por que gotea agua por el filtro del frigorifico solucion guia",
+    "filtros refrigerador mantenimiento",
+    "Samsung DA29-00020B solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: por que gotea agua por el filtro del frigorifico solucion.",
+  "amazonBrandsModels": [
+    "Samsung DA29-00020B",
+    "EveryDrop EDR1RXD1"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Juntas tóricas (O-rings) y cabezal",
+    "compatibleSystems": "Frigoríficos Samsung, LG, Whirlpool, Bosch y GE con filtro interno",
+    "micronRating": "Estanqueidad 2–8 bar (29–116 psi)",
+    "certifications": "NSF/ANSI 42 y 53 en cartuchos originales",
+    "serviceLife": "Revisión en cada cambio semestral"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1518,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un frigorífico gotea por el filtro de agua principalmente por cuatro motivos: una junta tórica (O-ring) doble que se quedó pegada dentro del cabezal al cambiar el cartucho, un filtro mal enroscado hasta el tope de bloqueo, una microfisura en el cabezal plástico por sobrepresión de red o un cartucho genérico con tolerancias imprecisas. Retirar la junta vieja y lubricar la nueva con grasa de silicona alimentaria suele resolver la fuga al instante.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido de fugas según el síntoma en el alojamiento del filtro",
+    "headers": [
+      "Síntoma observado",
+      "Causa más probable",
+      "Pieza afectada",
+      "Solución inmediata",
+      "Gravedad"
+    ],
+    "rows": [
+      [
+        "Goteo justo tras cambiar el filtro",
+        "Doble junta tórica o giro incompleto",
+        "O-ring del cartucho",
+        "Sacar filtro, revisar cavidad y reinsertar",
+        "Baja"
+      ],
+      [
+        "Fuga constante incluso sin dispensar",
+        "Junta mordida o cabezal rajado",
+        "Carcasa / cabezal interno",
+        "Cerrar llave y revisar fisuras con linterna",
+        "Alta"
+      ],
+      [
+        "Gotea solo al pulsar el dispensador",
+        "Tolerancia floja en filtro genérico",
+        "Boquilla del cartucho",
+        "Probar cartucho OEM original certificado",
+        "Media"
+      ],
+      [
+        "Charco debajo del cajón de verduras",
+        "Tubo de polietileno suelto en el racor",
+        "Conector rápido 1/4\"",
+        "Cortar 1 cm recto del tubo y reinsertar",
+        "Media"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Samsung DA29-00020B (HAF-CIN/EXP) Cartucho Original",
+      "badge": "Repuesto OEM de Referencia",
+      "bestFor": "Propietarios de frigoríficos Samsung que sufren goteos tras instalar un filtro compatible barato",
+      "technology": "Bloque de carbón activo de alta densidad con boquilla de precisión OEM",
+      "certifications": "NSF/ANSI 42 y 53",
+      "capacityOrLife": "1,135 litros o 6 meses",
+      "priceRange": "35–48 €/$",
+      "keySpecs": [
+        "Juntas tóricas de elastómero calibradas a la décima de milímetro",
+        "Bloqueo de cuarto de vuelta con tope mecánico firme",
+        "Válvula de bypass compatible con el pasador interno Samsung",
+        "Reduce cloro, sedimentos, quistes, plomo y mercurio"
+      ],
+      "pros": [
+        "Elimina el 90% de las fugas causadas por boquillas genéricas ligeramente más estrechas",
+        "Plástico reforzado que resiste mejor los picos de presión nocturnos",
+        "Encaje suave sin forzar las pestañas del cabezal del frigorífico"
+      ],
+      "cons": [
+        "Precio notablemente superior frente a packs múltiples de marcas blancas",
+        "Conviene purgar 10–12 litros tras instalarlo para eliminar finos de carbón"
+      ],
+      "analysis": "Cuando un frigorífico Samsung empieza a gotear justo después de instalar un recambio nuevo, el culpable habitual es una diferencia mínima de diámetro en las dos juntas tóricas negras de la punta o unas pestañas de giro mal mecanizadas. El cartucho original DA29-00020B mantiene las tolerancias exactas de fábrica para que las juntas sellen por compresión radial uniforme sin doblarse al girar. Si has notado que el filtro compatible entra demasiado duro o baila ligeramente una vez bloqueado, volver al original suele detener la fuga sin necesidad de desmontar el cabezal.",
+      "queryES": "samsung da29-00020b filtro agua original",
+      "queryUS": "samsung da29-00020b genuine water filter"
+    },
+    {
+      "name": "EveryDrop EDR1RXD1 (Filtro 1 Original Whirlpool)",
+      "badge": "Estándar OEM Whirlpool / KitchenAid",
+      "bestFor": "Neveras Whirlpool, Maytag y KitchenAid con fugas en el compartimento superior o inferior",
+      "technology": "Bloque de carbón activo certificado con sellado de doble junta",
+      "certifications": "NSF/ANSI 42, 53 y 401",
+      "capacityOrLife": "757 litros o 6 meses",
+      "priceRange": "45–58 €/$",
+      "keySpecs": [
+        "Diseño de bayoneta con clic de retención exacto",
+        "Certificado para reducir 24 contaminantes incluyendo trazas farmacéuticas",
+        "Presión de trabajo nominal de 30 a 120 psi (2 a 8,2 bar)",
+        "Compatible con sistemas de empuje y tapa abatible"
+      ],
+      "pros": [
+        "Evita que la válvula de retención del cabezal quede abierta a medias",
+        "Sellado fiable incluso en neveras con varios años de uso",
+        "Incluye código de verificación para evitar falsificaciones"
+      ],
+      "cons": [
+        "Capacidad ligeramente menor en litros que otros modelos (757 L)",
+        "Requiere empujar con firmeza hasta oír el clic de la tapa"
+      ],
+      "analysis": "En los frigoríficos Whirlpool y KitchenAid que utilizan el formato Filtro 1, la válvula interna del cabezal es especialmente sensible a la longitud de la boquilla del cartucho. Muchos filtros genéricos tienen una punta medio milímetro más corta o un cuello de plástico más blando, lo que impide que la válvula abra por completo y genera una mezcla de pérdida de presión y goteo por la junta. El EveryDrop EDR1RXD1 garantiza el acoplamiento mecánico exacto y evita que el agua se filtre hacia las bandejas o el suelo de la cocina.",
+      "queryES": "everydrop edr1rxd1 filtro frigorifico",
+      "queryUS": "everydrop edr1rxd1 refrigerator water filter 1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "doble-junta-torica-atascada",
+      "heading": "El fallo número uno: la doble junta tórica (O-ring) olvidada dentro del cabezal",
+      "level": 2,
+      "paragraphs": [
+        "Ocho de cada diez goteos tras un cambio de filtro se deben a un descuido muy fácil de pasar por alto. Con el paso de los meses, las juntas tóricas de goma del filtro viejo se resecan y se adhieren a las paredes internas del cabezal del frigorífico. Cuando desenroscas el cartucho agotado, una de esas anillas negras se queda pegada al fondo.",
+        "Al introducir el filtro nuevo, sus propias juntas chocan contra la goma antigua, quedan desplazadas de su asiento o se pellizcan al girar. El resultado es un hilo constante de agua que resbala por el cuerpo del cartucho. Para comprobarlo, cierra la llave de paso trasera, extrae el filtro y alumbra el interior del alojamiento con la linterna del móvil: si ves una goma suelta en el fondo, retírala con cuidado usando unas pinzas o un destornillador pequeño sin rayar el plástico."
+      ],
+      "bullets": [
+        "Revisa siempre que el filtro viejo haya salido con todas sus juntas tóricas intactas.",
+        "Limpia el interior del cabezal con un paño limpio sin pelusas antes de poner el nuevo.",
+        "Aplica una capa finísima de grasa de silicona alimentaria en las juntas si notas demasiada fricción."
+      ],
+      "callout": {
+        "label": "Precaución con Lubricantes",
+        "text": "Nunca utilices vaselina derivada del petróleo, aceite de cocina ni lubricantes multiusos en aerosol sobre las juntas del filtro. Degradan el caucho EPDM y contaminan el sabor del agua; usa solo grasa de silicona de grado alimentario."
+      }
+    },
+    {
+      "id": "cabezal-agrietado-exceso-presion",
+      "heading": "Cabezal agrietado por golpes de ariete y exceso de presión en la red",
+      "level": 2,
+      "paragraphs": [
+        "Si el goteo aparece de repente sin haber tocado el filtro, o si continúa goteando tras verificar las juntas y probar un cartucho original, es muy probable que exista una microfisura en el propio cabezal receptor (filter housing). Estas piezas suelen estar fabricadas en plástico ABS o poliacetal y soportan presión continua las 24 horas del día.",
+        "Durante la noche, cuando el consumo de agua en el edificio cae, la presión de la red municipal puede subir por encima de los 6 o 7 bar. Sumado al golpe de ariete que produce la electroválvula del frigorífico al cortar el llenado de cubitos de hielo, el cabezal acaba cediendo por la costura de moldeo. En ese caso, ningún cambio de cartucho detendrá la fuga y será necesario sustituir el conjunto del cabezal completo."
+      ],
+      "bullets": [
+        "Mide la presión de tu toma si has sufrido más de una fuga en electrodomésticos.",
+        "Instala una válvula reguladora de presión de 1/4\" tarada a 3,5–4 bar detrás de la nevera si vives en plantas bajas.",
+        "Comprueba si el agua sale por el cuerpo del cabezal o por los racores traseros donde entran los tubos."
+      ]
+    },
+    {
+      "id": "aire-atrapado-y-purga-incorrecta",
+      "heading": "Cómo purgar el sistema correctamente para evitar falsas fugas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando instalas un filtro nuevo, el cartucho está lleno de aire y los tubos internos sufren variaciones bruscas de presión al abrir la llave de paso. A veces, unas gotas acumuladas en la bandeja del alojamiento durante la maniobra de cambio tardan varias horas en escurrir y hacen pensar que el frigorífico sigue goteando.",
+        "Después de bloquear el filtro hasta su tope (normalmente un cuarto de vuelta hasta alinear la marca del candado), seca por completo el compartimento con papel absorbente. A continuación, dispensa entre 8 y 12 litros de agua en intervalos de 30 segundos para expulsar todo el aire atrapado y observa el alojamiento pasados 15 minutos."
+      ],
+      "bullets": [
+        "Gira el cartucho hasta el tope firme; quedarse a medio camino deja el bypass mal sellado.",
+        "Seca el hueco interno tras el cambio para distinguir agua residual de una fuga activa.",
+        "Descarta los primeros litros de agua grisácea cargada de polvo de carbón antes de activar la fábrica de hielo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo evitar fugas futuras al comprar recambios para tu nevera",
+    "paragraphs": [
+      "La diferencia de precio entre un filtro original OEM y un pack de cuatro compatibles suele ser tentadora, pero el coste de reparar un suelo de tarima hinchado por una fuga lenta supera con creces ese ahorro. Si optas por un filtro compatible, elige marcas especializadas con certificación NSF verificable y lee las reseñas enfocadas en el encaje del modelo exacto de tu frigorífico.",
+      "Ante el más mínimo síntoma de resistencia anormal al girar, o si notas humedad recurrente en el compartimento del filtro, vuelve de inmediato a un cartucho original de la marca. Y como medida preventiva definitiva en viviendas con presión alta o fluctuante, intercalar un pequeño reductor de presión para tubo de 1/4\" en la toma trasera protege tanto el cabezal del filtro como las electroválvulas de hielo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es normal que salga un poco de agua al quitar el filtro viejo?",
+      "answer": "Sí, al extraer el cartucho es completamente normal que se derrame el agua residual que queda dentro de la boquilla y del cabezal (unas cucharadas). Lo que no es normal es que siga goteando de forma continua una vez colocado y bloqueado el filtro nuevo."
+    },
+    {
+      "question": "¿Puedo poner cinta de teflón en la boquilla del filtro para que no gotee?",
+      "answer": "No, nunca pongas cinta de teflón en la punta de un filtro de frigorífico de bayoneta o empuje rápido. Esos filtros sellan mediante juntas tóricas de goma, no por rosca cónica; el teflón deforma la junta, impide el bloqueo correcto y puede desprender trozos hacia la electroválvula."
+    },
+    {
+      "question": "¿Por qué gotea mi frigorífico si acabo de poner un filtro nuevo hace dos días?",
+      "answer": "Las dos causas más habituales son una junta tórica vieja olvidada dentro del cabezal que impide el asiento del nuevo filtro, o un cartucho genérico con juntas demasiado finas que pierden estanqueidad cuando sube la presión nocturna de la red."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-frigorificos-refrigeradores",
+    "samsung-da29-00020b-haf-cin-analisis-compatibles",
+    "lg-lt1000p-adq74793501-analisis-compatibles",
+    "bosch-ultraclarity-pro-borplftr50-11032531-analisis"
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "id": 54,
+  "slug": "jarra-filtrante-agua-sale-lenta-atascada-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "jarras-dispensadores",
+  "title": "Por Qué tu Jarra Filtrante Filtra Muy Lento y Cómo Destaparla",
+  "metaDescription": "Bolsas de aire internas, exceso de cal en la malla superior o cartucho saturado: 4 pasos rápidos para recuperar el caudal normal.",
+  "primaryKeyword": "por que la jarra filtrante filtra muy lento solucion",
+  "secondaryKeywords": [
+    "por que la jarra filtrante filtra muy lento solucion guia",
+    "jarras dispensadores mantenimiento",
+    "Brita Maxtra Pro solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: por que la jarra filtrante filtra muy lento solucion.",
+  "amazonBrandsModels": [
+    "Brita Maxtra Pro",
+    "Waterdrop Chubby"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Cartuchos Maxtra Pro / Standard",
+    "compatibleSystems": "Brita, Waterdrop, Amazon Basics, Philips",
+    "micronRating": "15–30 µm (malla + carbón granulado)",
+    "certifications": "TÜV SÜD / NSF/ANSI 42 y 53",
+    "serviceLife": "4 semanas o 100–150 L"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "9 min de lectura",
+  "wordCount": 1773,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando una jarra filtrante tarda más de 6 a 8 minutos en vaciar el depósito superior, el 80 % de las veces se debe a bolsas de aire atrapadas dentro del cartucho de carbón activo o a una capa de cal y sedimento obstruyendo la micromalla superior. Sumergir el filtro horizontalmente en agua fría durante 5 minutos, agitarlo bajo el grifo y limpiar el embudo con vinagre blanco suele devolver el caudal normal en cuestión de minutos.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según el síntoma de caudal de tu jarra filtrante",
+    "headers": [
+      "Síntoma observado",
+      "Causa más probable",
+      "Solución inmediata",
+      "Tiempo estimado",
+      "¿Requiere cambio de filtro?"
+    ],
+    "rows": [
+      [
+        "Filtro nuevo que gotea muy despacio desde el día 1",
+        "Bolsa de aire en el lecho de carbón o resina",
+        "Inmersión horizontal 5 min + agitación sumergida",
+        "5 minutos",
+        "No"
+      ],
+      [
+        "Caudal se frena de golpe tras 2 semanas en zona de agua dura",
+        "Incrustación de carbonato cálcico en la malla superior",
+        "Lavado de malla y embudo con agua tibia y vinagre",
+        "10 minutos",
+        "Depende del TDS"
+      ],
+      [
+        "Agua se detiene por completo a mitad del embudo",
+        "Nivel inferior alcanza la base del cartucho (vacío hidráulico)",
+        "Vaciar la jarra inferior para romper el sello",
+        "10 segundos",
+        "No"
+      ],
+      [
+        "Goteo lento acompañado de sabor a cloro o polvo negro",
+        "Saturación física del carbón y finos compactados",
+        "Sustituir el cartucho por uno nuevo purgado",
+        "3 minutos",
+        "Sí"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Brita Maxtra Pro Pure Performance / Limescale Expert (Pack 6)",
+      "badge": "Repuesto Original Alemán",
+      "bestFor": "Jarras Brita Marella, Style, Aluna y Flow que sufren atascos por cal o sedimentos",
+      "technology": "Micromalla fina de 30 µm + carbón activo de cáscara de coco + perlas de intercambio iónico",
+      "certifications": "TÜV SÜD Grado Alimentario / EN 17093",
+      "capacityOrLife": "150 litros o 4 semanas por cartucho",
+      "priceRange": "32–42 €/$ (pack 6)",
+      "keySpecs": [
+        "Doble micromalla superior e inferior contra finos de tubería",
+        "Versión Limescale Expert con un 50 % más de resina antical",
+        "Encaje PerfectFit para embudos Brita europeos",
+        "Capacidad ampliada a 150 L frente a los 100 L de Maxtra+"
+      ],
+      "pros": [
+        "Retiene partículas desde 30 micras antes de que lleguen al carbón",
+        "Menor tendencia a compactarse en aguas de dureza media-alta",
+        "Caudal estable de unos 3–4 minutos por litro tras purgado correcto"
+      ],
+      "cons": [
+        "Precio por unidad superior al de cartuchos genéricos",
+        "Incompatible con jarras Brita de EE. UU. (formato Standard/Elite)"
+      ],
+      "analysis": "El cartucho Brita Maxtra Pro corrigió uno de los puntos débiles de la generación Maxtra+: la retención prematura de sedimentos gruesos en la zona superior. Al incorporar una micromalla más densa arriba y una segunda malla de contención abajo, evita que el óxido de tuberías viejas o los cristales de cal colapsen el flujo entre las perlas de resina. Si vives en una zona con dureza superior a 200 ppm de CaCO3 (como el arco mediterráneo español o el norte de México), la variante Limescale Expert mantiene el paso del agua mucho más fluido durante las cuatro semanas reglamentarias sin formar costras blancas en las ranuras de entrada.",
+      "queryES": "Brita Maxtra Pro Limescale Expert pack 6",
+      "queryUS": "Brita Maxtra Pro replacement filters"
+    },
+    {
+      "name": "Waterdrop Chubby Jarra Filtrante 3.5L (con cartucho ACF)",
+      "badge": "Alternativa Alto Caudal",
+      "bestFor": "Quienes buscan una jarra con fibra de carbón activo que filtre en menos de 1 minuto",
+      "technology": "Fibra de carbón activo (ACF) japonesa + resina de intercambio iónico",
+      "certifications": "NSF/ANSI 42 y 372 (libre de plomo)",
+      "capacityOrLife": "757 litros (200 galones) o 3 meses por filtro",
+      "priceRange": "30–40 €/$",
+      "keySpecs": [
+        "Caudal ultrarrápido de ~0.3 galones por minuto (1 L en ~50 s)",
+        "Filtro de larga duración hasta 3 meses",
+        "Indicador LED de vida útil por flujo/tiempo en la tapa",
+        "Capacidad total de 3.5 litros (10 tazas)"
+      ],
+      "pros": [
+        "Prácticamente inmune a las bolsas de aire lentas del carbón granulado",
+        "Multiplica por 5 la vida útil frente a un cartucho mensual estándar",
+        "Diseño estrecho apto para la puerta de la nevera o refrigeradora"
+      ],
+      "cons": [
+        "Los recambios son propietarios de la serie WD-PF-01A Plus",
+        "Menor reducción de dureza temporal que un cartucho específico antical"
+      ],
+      "analysis": "Si el motivo por el que buscas soluciones es que la espera de cinco o diez minutos por cada jarra te resulta insoportable, el cambio de tecnología de carbón granulado (GAC) a fibra de carbón activo (ACF) de la Waterdrop Chubby marca una diferencia física inmediata. La fibra ACF ofrece una superficie de adsorción porosa mucho más abierta y uniforme que los gránulos sueltos, permitiendo que el agua atraviese el cartucho en apenas 45 a 60 segundos por litro sin perder eficacia frente al cloro y los compuestos orgánicos volátiles. Además, su vida útil de 757 litros reduce drásticamente el número de purgados anuales.",
+      "queryES": "Waterdrop Chubby jarra filtrante",
+      "queryUS": "Waterdrop Chubby water filter pitcher"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-bolsas-aire-cartucho",
+      "heading": "Por qué se forman bolsas de aire dentro del filtro (y por qué frenan el agua)",
+      "level": 2,
+      "paragraphs": [
+        "En el interior de casi todas las jarras filtrantes convencionales hay una mezcla suelta de carbón activo granulado (normalmente de cáscara de coco) y perlas de resina de intercambio iónico. Cuando el cartucho viene seco de fábrica, millones de microporos están llenos de aire. Si lo colocas directamente en el embudo y viertes agua del grifo desde arriba, el agua sella los canales exteriores pero deja burbujas atrapadas en el núcleo del cilindro.",
+        "Esas burbujas actúan como tapones hidráulicos: la gravedad de una columna de agua de apenas 10 centímetros en el depósito superior de la jarra no tiene presión suficiente para empujar el aire hacia abajo. El resultado es un goteo exasperante que puede tardar 20 minutos en filtrar un solo litro, incluso con un cartucho recién estrenado."
+      ],
+      "bullets": [
+        "Sumerge el cartucho nuevo en un recipiente con agua fría en posición horizontal.",
+        "Agítalo suavemente bajo el agua durante 30 a 60 segundos hasta que dejen de salir burbujas grandes.",
+        "Déjalo reposar sumergido entre 5 y 10 minutos para hidratar por completo la resina.",
+        "Presiona el cartucho firmemente en el embudo hasta oír el clic de estanqueidad y descarta las dos primeras jarras."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Nunca uses agua caliente para purgar un cartucho de carbón y resina: las temperaturas superiores a 35 °C deforman la carcasa plástica, liberan polvo de carbón en exceso y dañan la capacidad de intercambio de la resina."
+      }
+    },
+    {
+      "id": "cal-y-sedimentos-malla-superior",
+      "heading": "Cal, sedimentos y biopelícula: el atasco progresivo en zonas de agua dura",
+      "level": 2,
+      "paragraphs": [
+        "Si la jarra funcionaba bien las primeras dos semanas y de repente se volvió lenta, el problema ya no es el aire sino la colmatación física. En ciudades con agua dura (alto contenido en calcio y magnesio) o en edificios con tuberías antiguas que arrastran óxido y arena fina, la malla superior del cartucho actúa como un colador que termina cegándose.",
+        "A esto se suma un factor olvidado: dejar la jarra fuera de la nevera o refrigeradora cerca de una ventana con luz solar directa. El calor y la luz favorecen la formación de una película biológica microscópica sobre la malla de entrada, reduciendo aún más el diámetro útil de los poros."
+      ],
+      "bullets": [
+        "Extrae el cartucho y golpea suavemente la base contra la palma de la mano para redistribuir el granulado compactado.",
+        "Enjuaga la malla superior a contracorriente bajo el chorro frío del grifo o llave.",
+        "Limpia las ranuras del embudo interior con un cepillo de cerdas suaves y vinagre blanco diluido si ves restos calcáreos."
+      ]
+    },
+    {
+      "id": "efecto-vacio-hidraulico-embudo",
+      "heading": "El error de llenado que bloquea el flujo: el sellado del depósito inferior",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios llenan el embudo superior cuando la parte inferior de la jarra aún está llena hasta la mitad. Si el nivel del agua ya filtrada toca o supera la parte baja del cartucho, el aire desplazado del depósito inferior no tiene por dónde escapar si la tapa y el embudo encajan muy justos.",
+        "Este fenómeno crea una contrapresión de aire (airlock) que detiene el goteo de forma instantánea. Basta con servir un vaso de agua o levantar ligeramente el embudo unos milímetros para romper el vacío y comprobar cómo el chorro vuelve a caer con normalidad."
+      ],
+      "bullets": [
+        "Evita rellenar la tolva superior si el agua filtrada toca la punta del cartucho.",
+        "Comprueba que el orificio de ventilación de la tapa abatible no esté obstruido por restos de cal."
+      ]
+    },
+    {
+      "id": "cuando-desechar-cartucho",
+      "heading": "Cuándo dejar de intentar destaparlo y cambiar el filtro",
+      "level": 2,
+      "paragraphs": [
+        "Un cartucho de carbón activo tiene una vida física y química limitada. Si tras realizar la inmersión de purgado, agitarlo y limpiar la malla el caudal sigue por debajo de un litro cada 10 minutos, el lecho filtrante está mecánicamente colapsado o saturado. Forzarlo con agujas o perforar la malla anula la filtración y permite que pasen partículas de carbón y bacterias retenidas al agua de bebida.",
+        "Como regla práctica en España y Latinoamérica, un cartucho estándar de 100 a 150 litros debe reemplazarse cada 4 semanas como máximo (o cada 25–30 días si el agua de red supera los 350 ppm de TDS)."
+      ],
+      "bullets": [
+        "Goteo inferior a 100 ml por minuto tras purgado completo.",
+        "Regreso del olor a cloro o sabor metálico en el agua filtrada.",
+        "Presencia persistente de puntos negros o película aceitosa en la superficie."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir un recambio que no se atasque cada dos semanas",
+    "paragraphs": [
+      "Antes de comprar otro pack de filtros, mide la dureza o los sólidos disueltos (TDS) de tu grifo. Si el agua es blanda (menos de 120 ppm), cualquier cartucho estándar de carbón bloque o granulado rápido funcionará fluido todo el mes. En cambio, si vives en una zona con mucha cal o sarro, prioriza cartuchos con doble micromalla y mayor proporción de resina antical como Brita Maxtra Pro Limescale Expert, o da el salto a jarras de fibra ACF de alto flujo como Waterdrop.",
+      "Verifica siempre el código exacto de encaje de tu jarra antes de pedir en Amazon: los modelos europeos de Brita usan el sistema Maxtra/Maxtra Pro (forma ovalada ancha), mientras que los vendidos en Norteamérica suelen emplear el cilindro estrecho Classic/Standard o Elite."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo lavar el filtro de la jarra con vinagre o sal para destaparlo?",
+      "answer": "No es recomendable sumergir el cartucho en vinagre ni en salmuera. Aunque el vinagre disuelve la cal de la malla exterior, el ácido acético y el sodio alteran el equilibrio de la resina de intercambio iónico y pueden liberar al agua metales pesados que el filtro ya había retenido. Limpia solo el plástico de la jarra con vinagre y aclara el filtro únicamente con agua fría."
+    },
+    {
+      "question": "¿Cuánto tiempo es normal que tarde en filtrar una jarra Brita?",
+      "answer": "Con un cartucho Maxtra Pro correctamente purgado, un depósito superior completo (aproximadamente 1.4 litros en una Marella estándar) debe filtrarse en entre 4 y 6 minutos. Si supera los 10 minutos de forma constante, existe aire atrapado en el lecho o saturación por sedimentos."
+    },
+    {
+      "question": "¿Es malo que salgan puntitos negros de carbón al destapar el filtro?",
+      "answer": "Los pequeños granos negros proceden de la fricción entre las partículas de carbón de cáscara de coco durante el transporte o al agitar el cartucho. No son tóxicos, pero sí indican que debes descartar una o dos cargas completas de agua hasta que el chorro salga totalmente cristalino."
+    },
+    {
+      "question": "¿Por qué mi filtro nuevo filtra más lento que el viejo?",
+      "answer": "Un cartucho viejo suele tener canales preferentes ya abiertos por el paso del agua, mientras que un cartucho nuevo está seco y compacto. Si no lo sumergiste horizontalmente durante 5 minutos antes de insertarlo, las bolsas de aire internas reducirán el caudal a menos de la mitad durante los primeros días."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-jarras-filtrantes-agua-calidad-precio",
+    "mejores-dispensadores-agua-filtrada-nevera-oficina",
+    "mejores-jarras-filtrantes-cristal-vidrio-borosilicato",
+    "brita-marella-marella-xl-analisis"
+  ]
+}

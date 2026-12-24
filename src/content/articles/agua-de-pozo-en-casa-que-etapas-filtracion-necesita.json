@@ -1,0 +1,219 @@
+{
+  "id": 186,
+  "slug": "agua-de-pozo-en-casa-que-etapas-filtracion-necesita",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-ducha-hogar",
+  "title": "Cómo Filtrar Agua de Pozo en Casa: Sedimentos, Hierro, Ósmosis y UV",
+  "metaDescription": "Secuencia profesional obligatoria (análisis de laboratorio + prefiltro + hierro/manganeso + lámpara UV) para hacer segura el agua de pozo.",
+  "primaryKeyword": "como filtrar agua de pozo para consumo humano etapas necesarias",
+  "secondaryKeywords": [
+    "como filtrar agua de pozo para consumo humano etapas necesarias guia",
+    "filtros ducha hogar mantenimiento",
+    "iSpring WGB32BM solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: como filtrar agua de pozo para consumo humano etapas necesarias.",
+  "amazonBrandsModels": [
+    "iSpring WGB32BM",
+    "Waterdrop G3P800 UV"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Tren Pozo: 50 µm -> 5 µm -> Fe/Mn -> Carbón -> UV-C / RO",
+    "compatibleSystems": "Viviendas rurales con pozo propio, sondeo o aljibe",
+    "micronRating": "Escalonado de 50 µm hasta 0.0001 µm + UV 254 nm",
+    "certifications": "NSF/ANSI 55 Clase A (UV) / NSF 58 (RO)",
+    "serviceLife": "Prefiltros 3–6 meses / Lámpara UV 12 meses"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "9 min de lectura",
+  "wordCount": 1703,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Filtrar agua de pozo para consumo humano exige seguir un orden técnico estricto tras un análisis de laboratorio: 1) Prefiltro de sedimentos (malla lavable 50 µm + cartucho 5 µm) para arena y barro; 2) Tratamiento específico si hay hierro, manganeso, dureza o sulfuro de hidrógeno; 3) Carbón activado para pesticidas, olor y compuestos orgánicos; 4) Desinfección obligatoria por lámpara UV-C (254 nm) para toda la casa y/o ósmosis inversa en cocina si hay nitratos, arsénico o sales altas.",
+  "comparisonTable": {
+    "caption": "Secuencia profesional de filtración para agua de pozo según contaminante detectado",
+    "headers": [
+      "Etapa / Orden",
+      "Tecnología",
+      "Qué elimina exactamente",
+      "¿Es obligatoria en pozo?",
+      "Mantenimiento típico"
+    ],
+    "rows": [
+      [
+        "1. Prefiltración gruesa",
+        "Filtro de malla lavable 50–100 µm + sedimentos 5 µm",
+        "Arena, limo, arcilla y óxido de la bomba",
+        "Sí (protege el resto del equipo)",
+        "Purga semanal / cambio cada 3–6 meses"
+      ],
+      [
+        "2. Eliminación Fe/Mn y cal",
+        "Oxidación/Catalítico (Birm/Greensand) o Descalcificador",
+        "Hierro (manchas naranjas), manganeso y dureza",
+        "Solo si el análisis supera 0,3 mg/L Fe o 15 °dH",
+        "Retrolavado automático / recarga sal"
+      ],
+      [
+        "3. Adsorción química",
+        "Carbón activado en bloque (CTO / GAC)",
+        "Pesticidas, herbicidas, mal olor y compuestos orgánicos",
+        "Muy recomendable",
+        "Cada 6–12 meses"
+      ],
+      [
+        "4. Desinfección biológica",
+        "Esterilizador Ultravioleta UV-C (30–40 mJ/cm²)",
+        "Bacterias (E. coli, coliformes), virus y quistes",
+        "Sí (el agua de pozo no lleva cloro)",
+        "Cambio de bombilla UV cada 12 meses"
+      ],
+      [
+        "5. Punto de uso (cocina)",
+        "Ósmosis inversa (RO) 0,0001 µm",
+        "Nitratos, arsénico, sodio, flúor y TDS altos",
+        "Sí, si hay nitratos (> 25 mg/L) o salinidad",
+        "Prefiltros 6–12 meses / membrana 2–3 años"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "iSpring WGB32BM (Sistema Toda la Casa 3 Etapas + Reducción de Hierro/Manganeso)",
+      "badge": "Entrada Principal Anti-Hierro",
+      "bestFor": "Viviendas con pozo que presentan agua amarillenta, olor metálico o sedimentos finos",
+      "technology": "3 portafiltros Big Blue 20\": Sedimentos 5 µm + Carbón CTO + Cartucho FM25B (Hierro/Manganeso)",
+      "certifications": "Componentes testados bajo estándares NSF/ANSI 42",
+      "capacityOrLife": "Hasta 100.000 galones (carbón/sedimentos) / FM25B según ppm de hierro",
+      "priceRange": "320–420 €/$",
+      "keySpecs": [
+        "Conexiones de latón de 1\" para mantener el caudal completo de la vivienda (hasta 55 L/min)",
+        "Carcasas estándar Big Blue 20 × 4,5 pulgadas de alta capacidad",
+        "Reduce hierro ferroso hasta 3 ppm y manganeso hasta 1 ppm",
+        "Incluye llave de vaso y soporte metálico de pared"
+      ],
+      "pros": [
+        "Evita manchas rojizas en lavabos, duchas y ropa blanca de la lavadora",
+        "Gran diámetro de 20 pulgadas que no ahoga la presión de la ducha",
+        "Al usar vasos estándar Big Blue, admite recambios de múltiples marcas"
+      ],
+      "cons": [
+        "No elimina bacterias ni virus por sí solo: exige añadir lámpara UV después",
+        "Si el hierro supera los 3–4 ppm, un cartucho se saturará rápido y conviene botella automática con retrolavado"
+      ],
+      "analysis": "El iSpring WGB32BM es un tren de filtración de entrada general (POE, Point of Entry) diseñado específicamente para aguas de pozo con presencia moderada de hierro y manganeso. A diferencia de los portafiltros pequeños de 10 pulgadas que se colmatan en semanas con agua de sondeo, sus tres vasos Big Blue de 20 pulgadas ofrecen una superficie filtrante enorme y paso de 1 pulgada para alimentar varios baños a la vez sin pérdida apreciable de presión. La primera etapa retiene el limo de 5 micras, la segunda adsorbe olores y químicos agrícolas en carbón bloque, y la tercera incorpora el medio catalítico FM25B que oxida y atrapa el hierro disuelto antes de que llegue al calentador o a la grifería.",
+      "queryES": "ispring wgb32bm filtro agua pozo hierro",
+      "queryUS": "ispring wgb32bm whole house water filter iron"
+    },
+    {
+      "name": "Waterdrop G3P800 (Ósmosis Inversa Flujo Directo con Esterilizador UV)",
+      "badge": "Seguridad Final para Beber",
+      "bestFor": "Grifo de cocina en casas con pozo que tienen nitratos agrícolas, cal alta o riesgo bacteriológico",
+      "technology": "Ósmosis inversa 800 GPD (0,0001 µm) + lámpara LED UV integrada en salida",
+      "certifications": "NSF/ANSI 58, 42 y 372 (libre de plomo y reducción TDS certificada)",
+      "capacityOrLife": "800 GPD (2,1 L/min) / Ratio agua pura:rechazo 3:1",
+      "priceRange": "650–800 €/$",
+      "keySpecs": [
+        "Doble barrera en cocina: membrana RO de 0,0001 µm + LED UV automático",
+        "Grifo inteligente con pantalla TDS en tiempo real en el propio caño",
+        "Caudal altísimo de 2,1 litros/minuto sin tanque presurizado",
+        "Elimina nitratos, nitritos, arsénico, sulfatos y microorganismos"
+      ],
+      "pros": [
+        "El lector TDS en el grifo permite comprobar al instante si la membrana sigue rechazando sales y nitratos",
+        "El LED UV se activa solo al abrir el grifo, sin recalentar el agua ni consumir en reposo",
+        "Muy bajo desperdicio de agua (3:1), clave si el pozo tiene poco caudal en verano"
+      ],
+      "cons": [
+        "Requiere haber prefiltrado antes sedimentos y hierro en la entrada general para no obstruir la membrana",
+        "Inversión inicial elevada frente a una ósmosis doméstica básica"
+      ],
+      "analysis": "En un pozo situado cerca de zonas agrícolas o ganaderas, el peligro invisible suelen ser los nitratos y nitritos, compuestos que ni la lámpara UV ni los filtros de carbón pueden eliminar. Para el agua de bebida y cocina, el Waterdrop G3P800 ofrece la combinación más segura: una membrana RO de 800 GPD capaz de rechazar más del 90 % de los nitratos y sales disueltas, rematada por un módulo LED UV en la línea de salida como segunda red de seguridad microbiológica. Eso sí, nunca conectes un equipo RO de flujo directo directamente a un pozo sin pasar primero por un prefiltro de sedimentos y eliminar el exceso de hierro, o la membrana quedará inutilizada en pocos meses.",
+      "queryES": "waterdrop g3p800 osmosis inversa uv",
+      "queryUS": "waterdrop g3p800 reverse osmosis uv"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paso-cero-analisis-laboratorio-agua-pozo",
+      "heading": "Paso 0 obligatorio: por qué nunca debes diseñar un filtro de pozo a ciegas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del agua municipal, cuya composición es pública y estable, cada pozo es un mundo geológico distinto. Dos sondeos separados por apenas 100 metros pueden tener niveles completamente opuestos de hierro, arsénico, nitratos, pH o dureza. Comprar un equipo genérico sin saber qué hay en tu acuífero suele acabar en dinero tirado o en un falso sentimiento de seguridad.",
+        "Antes de invertir en filtros, lleva una muestra estéril a un laboratorio acreditado para realizar un análisis físico-químico y microbiológico completo (básicamente: pH, conductividad/TDS, dureza, hierro, manganeso, nitratos, amonio, arsénico si es zona granítica, y recuento de E. coli y coliformes totales). Con esa hoja de resultados en la mano se dimensiona exactamente qué etapas necesita tu vivienda."
+      ],
+      "bullets": [
+        "Si hay E. coli o coliformes: es obligatoria la desinfección (lámpara UV-C o cloración automática).",
+        "Si hay nitratos (> 25–50 mg/L) o arsénico: necesitas ósmosis inversa certificada en la cocina.",
+        "Si hay hierro (> 0,3 mg/L) o manganeso (> 0,05 mg/L): debes retirarlos antes de la lámpara UV y del descalcificador."
+      ],
+      "callout": {
+        "label": "Regla Crítica de la Lámpara UV",
+        "text": "Una lámpara UV-C NUNCA funciona si el agua llega turbia o con hierro. Las partículas proyectan sombra sobre las bacterias y el hierro ensucia el tubo de cuarzo bloqueando la radiación ultravioleta. Siempre debe ir DESPUÉS de los filtros de sedimentos y hierro."
+      }
+    },
+    {
+      "id": "orden-exacto-etapas-entrada-general",
+      "heading": "El orden exacto de instalación tras la bomba y el depósito acumulador",
+      "level": 2,
+      "paragraphs": [
+        "En una casa de campo con pozo, la secuencia hidráulica correcta empieza justo después del grupo de presión (bomba + vaso de expansión/hidroneumático). El primer elemento debe ser siempre un filtro ciclónico o de malla inoxidable lavable de 50 a 100 micras con válvula de purga inferior: atrapa la arena gruesa que arrastra la bomba sumergible y evita que obstruya los cartuchos finos en una semana.",
+        "A continuación se coloca el tren de portafiltros de alta capacidad (como el iSpring WGB32BM de 20 pulgadas) con sedimentos de 5 micras, tratamiento de hierro/manganeso (o descalcificador de sal si la dureza supera los 15 °dH) y carbón activado en bloque. Justo al final de la línea general, antes de que el agua se reparta a baños y cocina, se instala el reactor ultravioleta UV-C de acero inoxidable dimensionado al caudal máximo de la casa (habitualmente 25–55 W para viviendas familiares)."
+      ],
+      "bullets": [
+        "Respeta siempre el flujo: Arena gruesa -> Sedimentos 5 µm -> Hierro/Cal -> Carbón -> Lámpara UV.",
+        "Instala manómetros antes y después de los filtros para saber cuándo están colmatados por caída de presión."
+      ]
+    },
+    {
+      "id": "cuando-anadir-osmosis-inversa-bajo-fregadero",
+      "heading": "Cuándo hace falta además una ósmosis inversa bajo el fregadero",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un tren completo de entrada general y lámpara UV, el agua de ducha y grifos seguirá conservando sus sales disueltas originales: nitratos procedentes de abonos agrícolas, sulfatos, sodio o niveles elevados de TDS (> 500 ppm). La lámpara UV mata los microorganismos, pero no altera la química mineral del agua.",
+        "Por eso, para el agua de beber, cocinar y preparar hielo, la solución más rentable es no intentar desmineralizar los miles de litros que usas para ducharte o tirar de la cisterna, sino instalar un equipo de ósmosis inversa dedicado exclusivamente bajo el fregadero de la cocina. De ese modo proteges la salud de tu familia frente a contaminantes disueltos sin desperdiciar agua del pozo."
+      ],
+      "bullets": [
+        "Agua de ducha y lavadora: segura microbiológicamente y sin hierro gracias al tren POE + UV.",
+        "Agua de bebida y cocina: pura y baja en nitratos/sales gracias a la ósmosis inversa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra para potabilizar un pozo doméstico sin errores",
+    "paragraphs": [
+      "No busques un 'filtro mágico único' para el agua de pozo: no existe. Divide el problema en dos bloques: agua general de la vivienda (protegida contra sedimentos, hierro y bacterias mediante Big Blue 20\" + lámpara UV-C) y agua de consumo humano en cocina (protegida contra nitratos, metales y sales mediante ósmosis inversa).",
+      "Si el análisis inicial muestra hierro muy elevado (> 4 mg/L) o sulfuro de hidrógeno (olor a huevo podrido), descarta los cartuchos desechables pequeños y consulta con un especialista para instalar una botella automática con medio catalítico y retrolavado programado antes del carbón y la lámpara UV."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Basta con hervir el agua de pozo o poner solo un filtro de carbón para beberla?",
+      "answer": "No. Hervir el agua elimina bacterias y virus, pero concentra aún más los nitratos, metales pesados y sales disueltas al evaporarse parte del agua. Por su parte, un filtro de carbón solo mejora el olor y retiene pesticidas, pero deja pasar bacterias, virus y nitratos."
+    },
+    {
+      "question": "¿Puedo usar un filtro de ducha convencional para quitar las bacterias del agua de pozo?",
+      "answer": "No. Los filtros de ducha de KDF-55, sulfito de calcio o carbón están diseñados para neutralizar cloro en agua de red municipal, no para desinfectar agua de pozo sin tratar. Para ducharse con seguridad en una casa con pozo hace falta una lámpara UV en la entrada general."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar la bombilla de la lámpara UV?",
+      "answer": "Cada 12 meses (aproximadamente 9.000 horas de funcionamiento continuo), aunque la luz siga viéndose encendida. Con el tiempo el gas de la lámpara pierde intensidad en la longitud de onda germicida de 254 nm y deja de inactivar patógenos de forma fiable."
+    },
+    {
+      "question": "¿Qué hago si mi agua de pozo huele a huevos podridos?",
+      "answer": "Ese olor se debe al gas sulfuro de hidrógeno (H₂S) o a bacterias sulfatoreductoras en el pozo. Requiere choque de desinfección del propio pozo o un sistema de aireación/carbón catalítico específico (Centaur) antes de la filtración final."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-ducha-anticloro-piel-cabello",
+    "sirven-realmente-filtros-ducha-piel-atopica-caida-cabello",
+    "kdf-55-vs-sulfito-calcio-vs-carbon-filtros-ducha",
+    "agua-dura-cal-ciudades-espana-latinoamerica-efectos"
+  ]
+}

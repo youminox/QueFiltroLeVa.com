@@ -1,0 +1,204 @@
+{
+  "id": 98,
+  "slug": "osmosis-inversa-no-para-tirar-agua-desague-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "osmosis-inversa",
+  "title": "Mi Ósmosis Inversa No Deja de Tirar Agua al Desagüe: 4 Causas y Solución",
+  "metaDescription": "Cómo comprobar la válvula de 4 vías (shut-off), la válvula antirretorno (check valve), el restrictor de flujo y la presión mínima de red.",
+  "primaryKeyword": "osmosis inversa no deja de tirar agua al desague solucion",
+  "secondaryKeywords": [
+    "osmosis inversa no deja de tirar agua al desague solucion guia",
+    "osmosis inversa mantenimiento",
+    "Válvula 4 vías Ósmosis solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: osmosis inversa no deja de tirar agua al desague solucion.",
+  "amazonBrandsModels": [
+    "Válvula 4 vías Ósmosis",
+    "Membrana RO 75 GPD"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Válvula 4 vías (ASOV) 60 % corte",
+    "compatibleSystems": "Ósmosis inversa doméstica 4–6 etapas con depósito",
+    "micronRating": "0.0001 µm (Membrana RO)",
+    "certifications": "Racores rápidos 1/4\" estándar",
+    "serviceLife": "Revisión válvula cada 3–5 años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1533,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu equipo de ósmosis inversa sigue expulsando agua al desagüe horas después de haberse llenado el depósito y sin abrir el grifo, el problema está en el circuito de corte automático. Las cuatro causas principales son: una válvula de 4 vías (shut-off) obstruida, una válvula antirretorno (check valve) que deja escapar presión, un tanque vacío por falta de aire o una presión de red demasiado baja (<35 PSI) que nunca alcanza el punto de cierre.",
+  "comparisonTable": {
+    "caption": "Guía de diagnóstico rápido cuando la ósmosis no corta el agua de rechazo",
+    "headers": [
+      "Prueba de comprobación",
+      "Qué ocurre al hacerlo",
+      "Pieza defectuosa",
+      "Solución y coste aprox."
+    ],
+    "rows": [
+      [
+        "Cerrar la llave superior del tanque",
+        "El desagüe se detiene al instante",
+        "Tanque sin aire o membrana RO lenta",
+        "Recargar aire del tanque a 7 PSI (0 €)"
+      ],
+      [
+        "Cerrar llave tanque + esperar 2 min",
+        "El desagüe sigue corriendo sin parar",
+        "Válvula de 4 vías (ASOV) rota o sucia",
+        "Sustituir válvula de 4 vías (10–15 €)"
+      ],
+      [
+        "Desconectar tubo salida limpia del portamembrana",
+        "Sale agua hacia atrás desde el depósito",
+        "Válvula antirretorno (Check Valve)",
+        "Cambiar codo antirretorno 1/4\" (6–10 €)"
+      ],
+      [
+        "Medir presión de red y TDS de salida",
+        "Presión < 35 PSI o rechazo excesivo",
+        "Prefiltros saturados o baja presión",
+        "Cambiar prefiltros / añadir bomba booster"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Válvula de Cierre Automático de 4 Vías (Auto Shut-Off) 1/4\" Universal",
+      "badge": "Repuesto Más Frecuente",
+      "bestFor": "Equipos de ósmosis inversa de 5 o 6 etapas con depósito que siguen tirando agua al desagüe cuando el tanque está lleno.",
+      "technology": "Diafragma mecánico de corte al 60 % de la presión de entrada",
+      "certifications": "Material POM grado alimentario",
+      "capacityOrLife": "Vida útil media 3–5 años",
+      "priceRange": "10–16 €/$",
+      "keySpecs": [
+        "Conexión rápida Push-Fit de 1/4\" (6,35 mm) en los 4 puertos",
+        "Puertos marcados claramente como IN / OUT para evitar errores",
+        "Cierra la entrada a la membrana cuando el tanque alcanza ~60 % de presión de red",
+        "Compatible con iSpring, APEC, Bbagua, Waterdrop y genéricos"
+      ],
+      "pros": [
+        "Repuesto muy barato que soluciona el 70 % de los casos de desagüe continuo",
+        "Se instala en 5 minutos sin herramientas especiales",
+        "Evita desperdiciar cientos de litros de agua al mes"
+      ],
+      "cons": [
+        "Si la conectas al revés (cruzando lado alta/baja) no cortará nunca",
+        "Siempre conviene cambiar o revisar a la vez la válvula antirretorno"
+      ],
+      "analysis": "La válvula de 4 vías (ASOV) es el cerebro hidráulico silencioso de cualquier ósmosis inversa sin electrónica. Funciona comparando la presión del agua de entrada con la presión que acumula el tanque de agua purificada: cuando el depósito alcanza aproximadamente el 60–65 % de la presión de la tubería de tu casa, un diafragma interno de goma empuja el émbolo y corta el paso hacia la membrana y el desagüe. Con los años, la cal o el desgaste del caucho impiden que el émbolo cierre herméticamente. Sustituirla por un repuesto universal de 1/4\" cuesta menos de 15 euros y detiene al instante el goteo constante en el sifón.",
+      "queryES": "valvula 4 vias osmosis inversa 1/4",
+      "queryUS": "reverse osmosis auto shut off valve 1/4"
+    },
+    {
+      "name": "Membrana Ósmosis Inversa 75 GPD + Restrictor de Flujo 450 cc",
+      "badge": "Pack Renovación Caudal",
+      "bestFor": "Sistemas de más de 3 años que tardan horas en llenar el tanque y no logran generar presión de corte.",
+      "technology": "Membrana TFC poliamida 0,0001 µm",
+      "certifications": "NSF/ANSI 58",
+      "capacityOrLife": "2–3 años según dureza de entrada",
+      "priceRange": "20–30 €/$",
+      "keySpecs": [
+        "Formato estándar doméstico 1812 (1,8\" x 12\")",
+        "Rechazo de sales superior al 96 %",
+        "Emparejar siempre con restrictor de flujo acorde (400–450 cc para 75 GPD)",
+        "Incluye juntas tóricas nuevas de sellado"
+      ],
+      "pros": [
+        "Recupera la velocidad de producción para que el tanque llene en 90 minutos",
+        "Reduce el desperdicio de agua hacia el desagüe",
+        "Mejora inmediatamente el TDS del agua purificada"
+      ],
+      "cons": [
+        "Si cambias de 50 GPD a 75 GPD debes cambiar también el restrictor de desagüe",
+        "Requiere purgar 1 hora antes de beber"
+      ],
+      "analysis": "A veces el culpable de que el desagüe no pare no es una válvula rota, sino una membrana RO colmatada de cal o un restrictor de flujo defectuoso. Cuando la membrana está obstruida, produce apenas unas gotas por minuto y el depósito tarda diez horas en alcanzar la presión necesaria para activar la válvula de 4 vías. Del mismo modo, si alguien sustituyó el restrictor de flujo por uno demasiado abierto o sin reductor, la presión dentro del portamembrana cae y el equipo tira agua sin descanso.",
+      "queryES": "membrana osmosis inversa 75 gpd restrictor",
+      "queryUS": "75 GPD reverse osmosis membrane flow restrictor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-llave-tanque-en-10-segundos",
+      "heading": "La prueba de los 10 segundos para saber qué pieza falla",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar repuestos al azar, abre el armario bajo el fregadero y escucha el tubo negro (o rojo) que va conectado al desagüe del sifón. Con el grifo auxiliar de ósmosis cerrado, el sonido de agua corriendo debe detenerse por completo una vez que el depósito esté lleno.",
+        "Para aislar el fallo, gira la pequeña llave de paso azul situada encima del depósito hidroneumático poniéndola perpendicular al tubo (posición cerrada). Espera exactamente dos minutos con esa llave cerrada y vuelve a escuchar el desagüe."
+      ],
+      "bullets": [
+        "Si el desagüe SE DETIENE a los pocos segundos de cerrar el tanque: la válvula de 4 vías funciona bien; el problema está en el tanque (pinchado o sin aire) o en la válvula antirretorno.",
+        "Si el desagüe SIGUE TIRANDO AGUA con la llave del tanque cerrada: la válvula de 4 vías (shut-off) está averiada o la presión de tu red es insuficiente para cerrarla."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Es totalmente normal que una ósmosis inversa tire agua al desagüe durante 1,5 a 3 horas después de vaciar el depósito. Solo es una avería cuando continúa haciéndolo pasadas 4 o 5 horas sin haber abierto el grifo."
+      }
+    },
+    {
+      "id": "las-4-causas-y-como-repararlas",
+      "heading": "Las 4 causas reales de que el desagüe no corte nunca",
+      "level": 2,
+      "paragraphs": [
+        "Una vez hecha la prueba de la llave del tanque, identificar la causa exacta es inmediato. Casi todos los equipos domésticos de 5 y 6 etapas comparten exactamente la misma lógica hidráulica."
+      ],
+      "bullets": [
+        "1. Válvula de 4 vías (ASOV) desgastada: su membrana interna se endurece con el cloro o la cal y no cierra la entrada de agua aunque el tanque esté a tope.",
+        "2. Válvula antirretorno (Check Valve) atascada: es un pequeño codo en la salida de agua pura del portamembrana. Si se queda abierta por una mota de cal, la presión del tanque se escapa hacia atrás por el desagüe y la válvula de 4 vías nunca detecta que el tanque está lleno.",
+        "3. Presión de red por debajo de 35–40 PSI (2,5 bar) o prefiltros atascados: la válvula de 4 vías necesita presión suficiente para vencer el muelle interno; si los prefiltros están colmatados, la presión cae y el equipo entra en un bucle infinito de rechazo.",
+        "4. Restrictor de flujo roto o abierto: si el restrictor de desagüe (el tubito cilíndrico en la línea de rechazo) está dañado o en posición de lavado (flush), no genera contrapresión en la membrana y toda el agua se marcha directa al sifón."
+      ]
+    },
+    {
+      "id": "como-cambiar-valvula-4-vias-sin-errores",
+      "heading": "Cómo sustituir la válvula de 4 vías y la antirretorno sin cruzar tubos",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al cambiar una válvula de 4 vías es desconectar los cuatro tubos de golpe y olvidarse de qué lado es la entrada (IN) y cuál es la salida hacia el tanque (OUT). Antes de soltar un solo racor, haz una foto clara con el móvil y marca los tubos con cinta adhesiva.",
+        "Aprovecha también para revisar la válvula antirretorno (el codo blanco conectado al puerto de agua pura del portamembrana): si soplas por su salida roscada hacia la membrana debe bloquear el paso por completo. Si deja pasar aire, cámbiala junto con la válvula de 4 vías."
+      ],
+      "bullets": [
+        "Cierra la llave de entrada de agua fría y la llave superior del tanque antes de tocar ningún tubo.",
+        "Pulsa el collarín del racor rápido hacia dentro mientras tiras suavemente del tubo.",
+        "Corta 1 cm recto de la punta del tubo si está muy marcado por los dientes del racor antiguo para evitar fugas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué repuesto comprar para dejar el equipo como nuevo",
+    "paragraphs": [
+      "Si tu equipo de ósmosis tiene más de 3 años y ha empezado a tirar agua al desagüe de forma continua, lo más práctico es comprar un kit que incluya tanto la válvula de 4 vías de 1/4\" como el codo antirretorno (check valve); juntos cuestan menos de 20 euros y eliminan de raíz los dos fallos hidráulicos más habituales.",
+      "Antes de instalarlos, comprueba también la fecha del último cambio de prefiltros: unos cartuchos de sedimentos y carbón saturados reducen la presión de entrada por debajo de los 35 PSI y pueden hacer que incluso una válvula de 4 vías nueva sea incapaz de cortar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánta agua es normal que tire una ósmosis inversa al desagüe?",
+      "answer": "En equipos domésticos tradicionales con depósito, la proporción normal es de 2 a 4 litros de rechazo por cada 1 litro de agua pura producida, pero SOLO mientras está rellenando el depósito. Una vez lleno el tanque, el flujo hacia el desagüe debe ser exactamente cero."
+    },
+    {
+      "question": "¿Puedo poner un grifo en el tubo de desagüe para cerrarlo a mano?",
+      "answer": "No. Si cierras manualmente la línea de rechazo mientras la membrana sigue recibiendo presión, las sales y la cal se acumularán sobre la membrana RO y la inutilizarán en pocos días. Debes reparar la válvula de 4 vías o la antirretorno."
+    },
+    {
+      "question": "¿Qué pasa si la válvula de 4 vías hace un ruido vibrante o martilleo?",
+      "answer": "Ese sonido de vibración (water hammer) suele ocurrir cuando la presión de red está muy justa respecto a la presión del tanque o cuando el diafragma de la válvula está parcialmente dañado. Revisar los 7 PSI del tanque vacío y cambiar la válvula de 4 vías y la antirretorno elimina el ruido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-osmosis-inversa-casa",
+    "mejores-osmosis-inversa-sobremesa-sin-instalacion",
+    "mejores-osmosis-inversa-sin-tanque-tankless",
+    "waterdrop-g3p600-osmosis-inversa-analisis"
+  ]
+}

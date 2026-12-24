@@ -1,0 +1,217 @@
+{
+  "id": 51,
+  "slug": "como-resetear-filtro-agua-whirlpool-maytag-everydrop",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-refrigerador",
+  "title": "Cómo Resetear el Aviso de Filtro en Whirlpool y Maytag",
+  "metaDescription": "Instrucciones para reiniciar la alerta 'Replace Filter' en frigoríficos Whirlpool, Maytag y KitchenAid con cartuchos EveryDrop 1 al 4.",
+  "primaryKeyword": "como resetear filtro agua refrigerador whirlpool maytag",
+  "secondaryKeywords": [
+    "como resetear filtro agua refrigerador whirlpool maytag guia",
+    "filtros refrigerador mantenimiento",
+    "EveryDrop EDR1RXD1 solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: como resetear filtro agua refrigerador whirlpool maytag.",
+  "amazonBrandsModels": [
+    "EveryDrop EDR1RXD1",
+    "EveryDrop EDR4RXD1"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "EveryDrop 1 (EDR1RXD1) / 2 / 3 / 4 (EDR4RXD1)",
+    "compatibleSystems": "Refrigeradores Whirlpool, Maytag, KitchenAid, Amana y JennAir",
+    "micronRating": "0.5 µm (bloque de carbón certificado)",
+    "certifications": "NSF/ANSI 42, 53 y 401",
+    "serviceLife": "6 meses o 757 litros (200 galones)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1529,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para resetear la luz de aviso 'Replace Filter' o 'Order Filter' en un refrigerador Whirlpool, Maytag o KitchenAid tras cambiar tu filtro EveryDrop, mantén pulsado el botón 'Filter' o 'Reset Filter' durante 3 a 5 segundos hasta que el icono cambie de rojo a azul/verde o desaparezca. En modelos con panel interior o sin botón dedicado, pulsa el interruptor de la luz de la puerta 5 veces en 10 segundos o mantén pulsados 'Options' + 'Water/Filter' a la vez.",
+  "comparisonTable": {
+    "caption": "Métodos de reseteo del indicador de filtro según tipo de panel Whirlpool / Maytag",
+    "headers": [
+      "Tipo de panel / Modelo",
+      "Botón o combinación",
+      "Tiempo de pulsación",
+      "Confirmación en pantalla"
+    ],
+    "rows": [
+      [
+        "Display táctil exterior (con botón Filter)",
+        "Botón 'Filter' o 'Filter Reset'",
+        "Mantener 3 a 5 segundos",
+        "Pitido y cambio a verde/azul o 100%"
+      ],
+      [
+        "Panel con botón 'Options' o 'Temp'",
+        "Pulsar 'Options' > 'Filter' > 'Confirm'",
+        "3 segundos en 'Confirm'",
+        "Desaparece 'Replace Filter'"
+      ],
+      [
+        "Modelos sin botón de filtro (botón luz)",
+        "Interruptor de luz interior de puerta",
+        "Pulsar 5 veces en 10 seg",
+        "La luz indicadora parpadea y se apaga"
+      ],
+      [
+        "KitchenAid / Maytag botones 'Measured Fill'",
+        "Pulsar 'Measured Fill' + 'Lock' o 'Filter'",
+        "Mantener 3 segundos",
+        "Texto 'Filter Status: Good'"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "EveryDrop by Whirlpool Filtro 1 (EDR1RXD1)",
+      "badge": "Original Whirlpool / Maytag",
+      "bestFor": "Refrigeradores Whirlpool, Maytag y KitchenAid Side-by-Side y French Door con filtro en zócalo o techo.",
+      "technology": "Bloque de carbón activo de coco de triple etapa",
+      "certifications": "NSF/ANSI 42, 53 y 401",
+      "capacityOrLife": "6 meses o 757 litros (200 galones)",
+      "priceRange": "42–55 €/$",
+      "keySpecs": [
+        "Sustituye al antiguo código W10295370A (Filtro 1)",
+        "Certificado para reducir 24 contaminantes, incluyendo fármacos y plomo",
+        "Cuerpo compacto con punta de doble junta tórica",
+        "Instalación por giro de un cuarto de vuelta"
+      ],
+      "pros": [
+        "Encaje oficial garantizado sin riesgo de fugas en el cabezal Whirlpool",
+        "Una de las certificaciones NSF 401 más amplias del mercado doméstico",
+        "Disponible en packs de 2 unidades con ahorro por unidad"
+      ],
+      "cons": [
+        "Precio elevado frente a compatibles NSF como Waterdrop WD-EDR1RXD1",
+        "Capacidad oficial de 757 litros (200 galones)"
+      ],
+      "analysis": "El EveryDrop Filtro 1 (EDR1RXD1) es el cartucho más extendido del grupo Whirlpool (que engloba también Maytag, KitchenAid, Amana y JennAir). A diferencia de otros fabricantes, los frigoríficos Whirlpool no incorporan chip RFID en el EveryDrop 1 al 4, lo que significa que el aparato nunca bloquea el paso de agua aunque uses un filtro compatible certificado, pero tampoco detecta automáticamente cuándo has colocado un cartucho nuevo: siempre exige el reseteo manual en el panel.",
+      "queryES": "EveryDrop EDR1RXD1 filtro 1 whirlpool",
+      "queryUS": "EveryDrop EDR1RXD1 Filter 1 refrigerator water filter"
+    },
+    {
+      "name": "EveryDrop by Whirlpool Filtro 4 (EDR4RXD1)",
+      "badge": "Modelos French Door Techo",
+      "bestFor": "Refrigeradores Whirlpool, Maytag y KitchenAid de doble puerta superior con filtro horizontal.",
+      "technology": "Bloque de carbón activo de alta densidad",
+      "certifications": "NSF/ANSI 42, 53 y 401",
+      "capacityOrLife": "6 meses o 757 litros (200 galones)",
+      "priceRange": "44–58 €/$",
+      "keySpecs": [
+        "Equivalente a UKF8001, 4396395 y PuriClean II",
+        "Instalación horizontal en la esquina superior derecha del techo",
+        "Reduce plomo, mercurio, quistes, pesticidas y cloro",
+        "Fácil extracción por empuje o giro según modelo"
+      ],
+      "pros": [
+        "Mantiene la calidad de filtración original en gamas altas KitchenAid y Maytag",
+        "Protege el fabricador de hielo frente a sedimentos y sabores extraños",
+        "Fácil acceso sin agacharse al zócalo inferior"
+      ],
+      "cons": [
+        "Coste anual cercano a los 90–100 €/$ si se usa exclusivamente original",
+        "Requiere purgar bien 10–15 litros tras el cambio para evitar goteos residuales"
+      ],
+      "analysis": "El EveryDrop Filtro 4 (EDR4RXD1) sustituyó al histórico UKF8001 de Maytag y Amana. Si tu frigorífico tiene el cartucho en el techo superior derecho dentro de una carcasa abatible, es casi seguro que utiliza esta referencia. Al cambiarlo, asegúrate de empujarlo hasta escuchar el clic o notar el tope firme antes de cerrar la tapa y procede al reseteo del panel.",
+      "queryES": "EveryDrop EDR4RXD1 filtro 4 maytag whirlpool",
+      "queryUS": "EveryDrop EDR4RXD1 Filter 4 refrigerator water filter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-sigue-luz-roja-despues-de-cambiar-filtro",
+      "heading": "Por qué la luz roja de filtro no se apaga sola al poner un cartucho nuevo",
+      "level": 2,
+      "paragraphs": [
+        "Es una de las consultas más repetidas tras cambiar el filtro de agua: acabas de instalar un EveryDrop nuevo, el agua sale fresca y con buen caudal, pero el testigo rojo 'Replace Filter' o 'Order Filter' sigue encendido en la puerta. Esto ocurre porque los frigoríficos Whirlpool, Maytag y KitchenAid de las series EveryDrop 1, 2, 3 y 4 no llevan ningún sensor físico ni chip electrónico en el cartucho.",
+        "El aviso funciona mediante un contador interno programado en la placa electrónica del frigorífico. Cada vez que se cumplen 6 meses o un volumen estimado de agua dispensada, el sistema enciende la alerta naranja ('Order Filter') al 90% de uso y la alerta roja ('Replace Filter') al 100%, y permanecerá encendida indefinidamente hasta que ejecutes la secuencia de reinicio."
+      ],
+      "bullets": [
+        "Luz amarilla/naranja ('Order'): indica que queda aproximadamente un 10% de vida útil (unos 15–20 días).",
+        "Luz roja ('Replace'): el contador ha llegado a cero y solicita el cambio inmediato del cartucho.",
+        "Sin bloqueo de agua: aunque la luz esté roja, el frigorífico seguirá dispensando agua normalmente."
+      ],
+      "callout": {
+        "label": "Dato Práctico",
+        "text": "Si tu panel está bloqueado (icono de candado 'Control Lock' encendido), ningún botón de reseteo responderá. Mantén pulsado el botón 'Lock' durante 3 segundos primero para desbloquear el display."
+      }
+    },
+    {
+      "id": "metodos-paso-a-paso-segun-tu-modelo",
+      "heading": "Paso a paso para resetear el filtro en cada generación de Whirlpool y Maytag",
+      "level": 2,
+      "paragraphs": [
+        "Dependiendo del año de fabricación de tu electrodoméstico, el botón de reseteo cambia de ubicación o nombre. El método más habitual en paneles táctiles modernos consiste en mantener pulsado el botón etiquetado como 'Filter' o 'Filter Reset' durante 3 segundos exactos. Algunos modelos muestran una cuenta atrás '3... 2... 1...' y emiten un tono de confirmación.",
+        "En frigoríficos Whirlpool o Maytag con dispensador sencillo (sin pantalla de texto), busca la serigrafía pequeña debajo de los botones 'Light' o 'Ice Type'. En muchos modelos de gama media, la instrucción viene impresa como 'Hold 3 sec to Reset Filter'. Si tu refrigerador no tiene dispensador exterior y lleva un piloto LED en el interior superior, la secuencia clásica consiste en pulsar el interruptor de la luz de la puerta (el que detecta cuando abres la puerta) 5 veces seguidas en menos de 10 segundos."
+      ],
+      "bullets": [
+        "Paneles táctiles KitchenAid: pulsa 'Max Cool' y 'Filter Reset' simultáneamente si el botón individual no responde.",
+        "Modelos con menú 'Options': toca 'Options', navega hasta 'Filter Status' y mantén pulsado 'Measured Fill' o 'Confirm' 3 segundos.",
+        "Si falla todo lo anterior: desconecta el frigorífico de la corriente eléctrica durante 5 minutos y repite el reseteo."
+      ],
+      "callout": {
+        "label": "Purga Obligatoria",
+        "text": "Antes o inmediatamente después de resetear la luz, dispensa al menos 15 litros (unos 4 galones) de agua en intervalos de 1 minuto para eliminar todo el aire atrapado en el circuito y evitar goteos en el dispensador."
+      }
+    },
+    {
+      "id": "que-hacer-si-el-agua-sale-lenta-o-gotea",
+      "heading": "Qué hacer si tras el cambio el agua sale lenta o el dispensador gotea",
+      "level": 2,
+      "paragraphs": [
+        "Si después de instalar el filtro EveryDrop y resetear el panel notas que el chorro de agua ha perdido fuerza o que la boquilla del dispensador gotea horas después, casi siempre se debe a bolsas de aire atrapadas dentro de la cámara del cartucho o a una inserción incompleta.",
+        "El aire comprimido dentro de las tuberías actúa como un muelle: cuando sueltas la palanca, el aire se expande y empuja unas gotas de agua fuera de la boquilla. Para solucionarlo, purga el sistema dispensando agua de forma continua en un recipiente grande durante 2 minutos, detente 1 minuto y repite el ciclo tres veces hasta que el chorro salga firme y sin chasquidos."
+      ],
+      "bullets": [
+        "Comprueba que la presión de agua de tu vivienda sea superior a 30 psi (2 bar).",
+        "Verifica que el filtro esté girado o empujado hasta el tope mecánico del cabezal.",
+        "Si usas un filtro compatible de mala calidad con carbón demasiado compacto, la caída de presión puede activar vibraciones en la válvula."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Nunca uses agua caliente en la línea de entrada del frigorífico: la temperatura máxima admitida por los cartuchos EveryDrop es de 38 °C y el calor daña tanto las juntas como el bloque de carbón."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el código EveryDrop correcto al reponer",
+    "paragraphs": [
+      "Whirlpool agrupa sus filtros en números grandes del 1 al 5 (EveryDrop Filter 1, 2, 3, 4 y 5), aunque en las etiquetas antiguas figuran códigos alfanuméricos como EDR1RXD1, EDR2RXD1, EDR3RXD1 o EDR4RXD1. Comprueba siempre el número impreso en tu cartucho actual antes de comprar.",
+      "Si buscas el máximo respaldo oficial, adquiere el EveryDrop original en pack de 2; si deseas reducir el gasto anual a la mitad manteniendo certificación NSF 42 y 53, existen compatibles fiables de Waterdrop o AquaCrest específicamente diseñados para encajar en el cabezal Whirlpool sin fugas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo debo mantener pulsado el botón para resetear el filtro Whirlpool?",
+      "answer": "Entre 3 y 5 segundos continuos hasta que escuches un pitido o veas que el indicador rojo cambia a verde/azul o muestra '100%'. Si lo sueltas antes de tiempo, el temporizador no se reiniciará."
+    },
+    {
+      "question": "¿Dónde está el botón de reset si mi refrigerador Whirlpool no tiene pantalla exterior?",
+      "answer": "En modelos con dispensador interno o sin display, el botón suele estar en la regleta de control de temperatura en el techo del refrigerador. En otros modelos clásicos, debes pulsar el interruptor de la luz de la puerta 5 veces en 10 segundos."
+    },
+    {
+      "question": "¿Puedo usar el frigorífico Whirlpool sin filtro instalado?",
+      "answer": "Muchos modelos Whirlpool de diseño reciente incorporan una válvula de bypass automática en el cabezal que permite usar el dispensador sin cartucho instalado, aunque en otros casos el flujo se corta o requiere un tapón de bypass específico."
+    },
+    {
+      "question": "¿Sirve un filtro compatible para resetear la luz de aviso igual que el original?",
+      "answer": "Sí. Los sistemas EveryDrop 1 al 4 no utilizan chip electrónico RFID, por lo que el procedimiento de reseteo en el panel del frigorífico funciona exactamente igual tanto con cartuchos originales como con compatibles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-frigorificos-refrigeradores",
+    "samsung-da29-00020b-haf-cin-analisis-compatibles",
+    "lg-lt1000p-adq74793501-analisis-compatibles",
+    "bosch-ultraclarity-pro-borplftr50-11032531-analisis"
+  ]
+}

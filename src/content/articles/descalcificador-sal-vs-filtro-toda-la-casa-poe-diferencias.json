@@ -1,0 +1,204 @@
+{
+  "id": 146,
+  "slug": "descalcificador-sal-vs-filtro-toda-la-casa-poe-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "filtros-ducha-hogar",
+  "title": "Descalcificador de Sal vs Filtro Toda la Casa (Big Blue POE): Diferencias",
+  "metaDescription": "Cuándo necesitas ablandar cal con resina y sal y cuándo necesitas filtración de sedimentos y carbón para toda la vivienda (o combinar ambos).",
+  "primaryKeyword": "descalcificador de sal vs filtro toda la casa big blue diferencias",
+  "secondaryKeywords": [
+    "descalcificador de sal vs filtro toda la casa big blue diferencias guia",
+    "filtros ducha hogar mantenimiento",
+    "iSpring WGB32B solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: descalcificador de sal vs filtro toda la casa big blue diferencias.",
+  "amazonBrandsModels": [
+    "iSpring WGB32B",
+    "iSpring WSP-50SL"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "POE Big Blue 20x4.5\" vs Resina Intercambio Iónico",
+    "compatibleSystems": "Acometida general de viviendas unifamiliares, chalets y pisos",
+    "micronRating": "5–50 µm (sedimentos/carbón POE) vs intercambio iónico (0.0001 nm molecular)",
+    "certifications": "NSF/ANSI 42 y 44",
+    "serviceLife": "6–12 meses (cartuchos Big Blue) / 8–12 años (resina con regeneración de sal)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1453,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un filtro toda la casa tipo Big Blue (POE) retiene arena, óxido, sedimentos y cloro en toda la vivienda, pero no elimina la cal ni ablanda el agua. Por el contrario, un descalcificador de sal intercambia los iones de calcio y magnesio por sodio para evitar incrustaciones en calderas, mamparas y grifería, pero no filtra cloro ni químicos. En zonas con agua dura y clorada, la solución óptima es instalar el filtro POE antes del descalcificador.",
+  "comparisonTable": {
+    "caption": "Descalcificador de sal vs Filtro toda la casa (POE Big Blue): qué hace cada equipo",
+    "headers": [
+      "Criterio técnico",
+      "Filtro Toda la Casa (Big Blue POE)",
+      "Descalcificador de Sal (Resina)",
+      "Combinación (POE + Descalcificador)"
+    ],
+    "rows": [
+      [
+        "¿Elimina la cal (dureza)?",
+        "No (deja pasar calcio y magnesio)",
+        "Sí (intercambia Ca²⁺/Mg²⁺ por Na⁺)",
+        "Sí, protección total antical"
+      ],
+      [
+        "¿Elimina cloro y cloraminas?",
+        "Sí (etapa de carbón activado)",
+        "No (de hecho el cloro daña la resina)",
+        "Sí, y alarga la vida de la resina"
+      ],
+      [
+        "¿Retiene arena y óxido?",
+        "Sí (etapa polipropileno 5–50 µm)",
+        "No (puede atascar su válvula)",
+        "Sí, protege las válvulas del hogar"
+      ],
+      [
+        "¿Necesita desagüe y electricidad?",
+        "No (solo presión de red)",
+        "Sí (desagüe y enchufe para regenerar)",
+        "Sí (para el descalcificador)"
+      ],
+      [
+        "Mantenimiento recurrente",
+        "Cambio de cartuchos cada 6–12 meses",
+        "Rellenar sacos de sal cada 1–3 meses",
+        "Cartuchos + sacos de sal"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "iSpring WGB32B (Sistema POE 3 Etapas Big Blue)",
+      "badge": "Filtración Total 20\"",
+      "bestFor": "Viviendas que sufren agua con cloro intenso, sedimentos, hierro u olores y buscan proteger toda la casa sin usar sal.",
+      "technology": "Polipropileno 5 µm + 2 etapas de bloque de carbón activado de coco (20 × 4.5 pulgadas)",
+      "certifications": "Componentes certificados NSF/ANSI 42",
+      "capacityOrLife": "Hasta 378,000 litros (100,000 galones) o 6–12 meses",
+      "priceRange": "320–420 €/$",
+      "keySpecs": [
+        "Portafiltros gigantes Big Blue de 20 pulgadas con conexiones de 1 pulgada NPT/BSP",
+        "Soporta alto caudal doméstico sin caída de presión en duchas simultáneas",
+        "Elimina hasta el 99 % del cloro, sedimentos, pesticidas y compuestos orgánicos"
+      ],
+      "pros": [
+        "No requiere enchufe eléctrico ni desagüe ni desperdicia agua en regeneraciones",
+        "Protege la piel, el cabello y la resina de un futuro descalcificador frente al cloro",
+        "Caudal excelente para chalets y viviendas con varios baños"
+      ],
+      "cons": [
+        "No ablanda el agua ni evita las manchas blancas de cal en mamparas",
+        "Los cartuchos de 20 × 4.5 pulgadas requieren espacio amplio en el cuarto de máquinas"
+      ],
+      "analysis": "El iSpring WGB32B es uno de los sistemas de entrada general (POE) más populares para viviendas unifamiliares porque combina un filtro de sedimentos de 5 micras con dos enormes bloques de carbón activado de 20 pulgadas. Su gran superficie filtrante garantiza que puedas abrir dos duchas y la lavadora a la vez sin notar pérdida de presión. Aunque no elimina la dureza cálcica, elimina por completo el cloro agresivo de la ducha y retiene partículas de óxido y arena antes de que dañen grifos termostáticos o electrodomésticos.",
+      "queryES": "iSpring WGB32B filtro toda la casa",
+      "queryUS": "iSpring WGB32B 3-stage whole house water filter"
+    },
+    {
+      "name": "iSpring WSP-50SL (Prefiltro Lavable Spin-Down)",
+      "badge": "Prefiltro Sin Consumibles",
+      "bestFor": "Proteger la acometida general de viviendas de campo, pozos o zonas con obras frecuentes frente a arena y grava gruesa.",
+      "technology": "Malla de acero inoxidable reutilizable de 50 micras con válvula de purga",
+      "certifications": "Latón libre de plomo y acero inoxidable 316L",
+      "capacityOrLife": "Malla reutilizable durante años (lavado por purga)",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Vaso transparente de alta resistencia para inspección visual de suciedad",
+        "Válvula inferior para expulsar arena acumulada en segundos sin desmontar",
+        "Conexión de 1 pulgada ideal antes de filtros Big Blue o descalcificadores"
+      ],
+      "pros": [
+        "Evita gastar dinero cambiando cartuchos de polipropileno cada pocas semanas",
+        "Protege el cabezal electrónico del descalcificador contra arenilla",
+        "Cero caída de presión apreciable"
+      ],
+      "cons": [
+        "Solo retiene partículas sólidas mayores de 50 micras; no filtra cloro ni cal",
+        "Requiere un pequeño cubo o tubería debajo para abrir la purga periódicamente"
+      ],
+      "analysis": "El prefiltro lavable iSpring WSP-50SL es el primer escudo mecánico que debería instalarse justo después del contador general del agua. Su malla de acero inoxidable de 50 micras frena granos de arena, virutas de tubería y lodos antes de que lleguen a los filtros de carbón o al descalcificador de sal. Cuando ves suciedad en el vaso transparente, basta con abrir la llave inferior durante cinco segundos para vaciarla.",
+      "queryES": "iSpring WSP-50SL prefiltro sedimentos lavable",
+      "queryUS": "iSpring WSP-50SL spin down sediment water filter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-un-filtro-poe-y-que-hace-exactamente",
+      "heading": "Qué es un filtro toda la casa (POE Big Blue) y qué NO hace",
+      "level": 2,
+      "paragraphs": [
+        "Un sistema POE (Point of Entry o Punto de Entrada) se instala en la tubería principal que abastece toda la vivienda, normalmente en el garaje, lavadero o cuarto de calderas. Los formatos más extendidos en el ámbito doméstico son las carcasas «Big Blue» de 10 o 20 pulgadas de alto por 4.5 pulgadas de diámetro, diseñadas para soportar caudales elevados de 20 a 40 litros por minuto.",
+        "Su función es la filtración física y química: una primera etapa de polipropileno retiene barro, óxido y partículas en suspensión, mientras que una o dos etapas de carbón activado adsorben cloro, cloraminas, pesticidas y malos olores. Sin embargo, es fundamental entender su límite físico: el carbón activado no retiene iones disueltos de calcio ni magnesio. Si compras un Big Blue pensando que desaparecerán las incrustaciones de cal en la mampara de la ducha o en la resistencia del termo, te llevarás una decepción."
+      ],
+      "bullets": [
+        "Ideal para: eliminar olor a piscina en la ducha, proteger grifos de arena y mejorar la salud de piel y cabello.",
+        "No requiere: electricidad, desagüe ni sacos de sal.",
+        "Limitación clave: no reduce el TDS ni ablanda el agua dura."
+      ]
+    },
+    {
+      "id": "como-funciona-un-descalcificador-de-sal",
+      "heading": "Cómo funciona un descalcificador de sal y por qué ablanda el agua",
+      "level": 2,
+      "paragraphs": [
+        "El descalcificador tradicional trabaja mediante intercambio iónico. En su botella presurizada aloja miles de microesferas de resina cargadas con iones de sodio (Na⁺). Cuando el agua dura entra en el equipo, la resina atrapa los iones de calcio (Ca²⁺) y magnesio (Mg²⁺) —los responsables de la cal— y libera a cambio una cantidad equivalente de sodio.",
+        "Cuando la resina se satura de calcio, el cabezal programador inicia automáticamente una regeneración nocturna utilizando la salmuera del depósito de sal y enviando el agua cargada de cal al desagüe. El resultado es un agua completamente blanda (cerca de 0 °fH o grados franceses) que deja la piel suave, reduce a la mitad el gasto de detergente y alarga la vida de calderas, lavavajillas y tuberías. A cambio, exige espacio, toma de corriente y desagüe cercano."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Un descalcificador de sal NO reduce el cloro del agua; de hecho, concentraciones altas de cloro libre en la red municipal oxidan y degradan las resinas catiónicas con los años. Poner un filtro de carbón antes del descalcificador duplica la vida útil de la resina."
+      }
+    },
+    {
+      "id": "cuando-necesitas-uno-otro-o-ambos-combinados",
+      "heading": "Cómo decidir según la dureza y el cloro de tu ciudad",
+      "level": 2,
+      "paragraphs": [
+        "La elección correcta depende de dos parámetros medibles del agua de tu municipio: la dureza total (cal) y el nivel de cloro/sedimentos. Si vives en zonas de agua blanda (como Madrid, Galicia o gran parte de áreas montañosas con dureza inferior a 100–120 mg/L de CaCO₃), instalar un descalcificador de sal es innecesario; un buen sistema Big Blue POE de 2 o 3 etapas te dará agua libre de cloro y sedimentos en todos los grifos con mantenimiento mínimo.",
+        "Por el contrario, si resides en la costa mediterránea, el valle del Ebro, Yucatán o zonas calcáreas de agua muy dura (por encima de 250–350 mg/L), el descalcificador de sal es imprescindible para salvar la caldera y las mamparas. En ese escenario, la instalación profesional recomendada es colocar un prefiltro de sedimentos (o un Big Blue de carbón) justo antes del descalcificador."
+      ],
+      "bullets": [
+        "Agua blanda + cloro/sedimentos: solo Filtro Toda la Casa POE (Big Blue).",
+        "Agua muy dura + poco cloro: Descalcificador de sal + prefiltro lavable de sedimentos de 50 µm.",
+        "Agua muy dura + mucho cloro (caso más común): Prefiltro + Carbón POE seguido de Descalcificador de sal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendación práctica antes de llamar al fontanero",
+    "paragraphs": [
+      "Mide primero la dureza de tu agua con un kit de gotas o consulta el boletín de tu compañía de aguas. Si supera los 20 °fH (200 ppm), ningún filtro de carbón resolverá el problema de la cal y necesitarás un descalcificador de intercambio iónico.",
+      "Tanto si instalas descalcificador como si no, incluye siempre un prefiltro de sedimentos lavable tipo Spin-Down (como el iSpring WSP-50SL) en la entrada de la vivienda y prevé válvulas de bypass para poder hacer mantenimientos sin cortar el agua de toda la casa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El agua de un descalcificador de sal se puede beber?",
+      "answer": "En personas sanas suele ser segura si la dureza original no es extrema, pero al intercambiar calcio por sodio aumenta ligeramente el contenido en sal del agua y aporta un sabor algo distinto. Por eso muchos hogares combinan el descalcificador general con un equipo de ósmosis inversa bajo el fregadero de la cocina para beber."
+    },
+    {
+      "question": "¿Un filtro Big Blue de carbón activado baja el TDS del agua?",
+      "answer": "No. El carbón activado retiene cloro, compuestos orgánicos y sedimentos, pero no elimina sales minerales disueltas. Si mides el TDS antes y después de un filtro Big Blue, la lectura será prácticamente idéntica."
+    },
+    {
+      "question": "¿Qué orden de instalación es el correcto si pongo ambos equipos?",
+      "answer": "Siempre en este orden desde el contador general: primero el prefiltro de sedimentos, segundo el filtro de carbón activado (para proteger la resina del cloro) y tercero el descalcificador de sal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-filtros-agua-ducha-anticloro-piel-cabello",
+    "sirven-realmente-filtros-ducha-piel-atopica-caida-cabello",
+    "kdf-55-vs-sulfito-calcio-vs-carbon-filtros-ducha",
+    "agua-dura-cal-ciudades-espana-latinoamerica-efectos"
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "id": 92,
+  "slug": "osmosis-inversa-poca-presion-grifo-cargar-aire-tanque",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "osmosis-inversa",
+  "title": "Sale Poca Agua de tu Ósmosis: Cómo Recargar Aire al Tanque (7 PSI)",
+  "metaDescription": "Diagnóstico rápido de membrana de goma del depósito hidroneumático y pasos exactos para devolver la presión al grifo con una bomba de bici.",
+  "primaryKeyword": "osmosis inversa sale poca agua como inflar tanque presion psi",
+  "secondaryKeywords": [
+    "osmosis inversa sale poca agua como inflar tanque presion psi guia",
+    "osmosis inversa mantenimiento",
+    "iSpring RCC7AK solucion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia orientada a resolver: osmosis inversa sale poca agua como inflar tanque presion psi.",
+  "amazonBrandsModels": [
+    "iSpring RCC7AK",
+    "APEC ROES-50"
+  ],
+  "filterSpecBadge": {
+    "filterCode": "Tanque RO 7–8 PSI (0,5 bar)",
+    "compatibleSystems": "Ósmosis inversa doméstica con depósito (4–5 galones)",
+    "micronRating": "0.0001 µm (Membrana RO)",
+    "certifications": "NSF/ANSI 58 (Sistemas compatibles)",
+    "serviceLife": "Revisión de aire cada 12 meses"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "9 min de lectura",
+  "wordCount": 1754,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando el grifo de tu ósmosis inversa apenas saca un hilillo de agua pero el depósito sigue pesado y lleno, la cámara de aire inferior ha perdido presión. Debes cerrar la llave de entrada, vaciar por completo el tanque abriendo el grifo auxiliar y recargar aire por la válvula Schrader inferior hasta marcar exactamente 7 PSI (0,48–0,55 bar) con el depósito totalmente vacío.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según síntomas del tanque hidroneumático de ósmosis inversa",
+    "headers": [
+      "Síntoma observado",
+      "Peso del tanque",
+      "Lectura manómetro (vacío)",
+      "Causa más probable",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "Sale un hilo fino y se corta rápido",
+        "Muy pesado (lleno)",
+        "0 – 3 PSI",
+        "Pérdida natural de aire por válvula o microfuga",
+        "Vaciar tanque y recargar a 7 PSI con bomba"
+      ],
+      [
+        "Caudal normal 2 segundos y cae a cero",
+        "Ligero (casi vacío)",
+        "7 – 8 PSI",
+        "Prefiltros saturados o baja presión de red",
+        "Cambiar sedimentos/carbón y medir presión de entrada"
+      ],
+      [
+        "Sale agua por la válvula de aire inferior",
+        "Muy pesado (anegado)",
+        "No retiene aire",
+        "Vejiga interna de caucho butílico perforada",
+        "Sustituir el depósito completo (no es reparable)"
+      ],
+      [
+        "Presión excesiva pero poca capacidad útil",
+        "Medio",
+        "12 – 18 PSI",
+        "Sobrecarga de aire que impide entrar al agua",
+        "Purgar aire hasta dejarlo en 7–8 PSI en vacío"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "iSpring RCC7AK Sistema Ósmosis Inversa 6 Etapas con Remineralización",
+      "badge": "Referencia Doméstica 75 GPD",
+      "bestFor": "Hogares que buscan un equipo de ósmosis clásico con tanque metálico presurizado fiable y etapa alcalina.",
+      "technology": "Membrana RO 0.0001 µm + postfiltro alcalino remineralizador",
+      "certifications": "NSF/ANSI 58",
+      "capacityOrLife": "75 GPD (284 L/día) / Tanque 3,2 galones útiles",
+      "priceRange": "210–260 €/$",
+      "keySpecs": [
+        "Tanque de acero esmaltado precalibrado a 7 PSI",
+        "Válvula Schrader lateral estándar de fácil acceso",
+        "Etapa AK que equilibra pH y aporta calcio/magnesio",
+        "Racores rápidos de 1/4 pulgada codificados por color"
+      ],
+      "pros": [
+        "Depósito robusto con vejiga de grado alimentario duradera",
+        "Repuestos universales de 10 pulgadas económicos",
+        "Buen caudal en grifo cuando el tanque está a 7 PSI"
+      ],
+      "cons": [
+        "Requiere espacio bajo fregadero para el depósito",
+        "Necesita revisión anual de la presión de aire del tanque"
+      ],
+      "analysis": "El iSpring RCC7AK es uno de los sistemas de ósmosis inversa con depósito más extendidos en Amazon gracias a su equilibrio entre filtración de 6 etapas y facilidad de mantenimiento. Su tanque presurizado de 3,2 galones útiles trabaja con una cámara de aire separada por una membrana interna de caucho butílico calibrada de fábrica a 7 PSI. Al incluir una etapa remineralizadora final, conviene mantener esa presión de aire exacta: si cae por debajo de 4 PSI, el agua no logra atravesar con agilidad los dos últimos cartuchos en línea (carbón GAC y mineralizador) y el grifo pierde fuerza enseguida. Su válvula de bola superior y su toma Schrader inferior estándar permiten recargarlo en cinco minutos con cualquier bomba de bicicleta con manómetro.",
+      "queryES": "iSpring RCC7AK osmosis inversa",
+      "queryUS": "iSpring RCC7AK reverse osmosis system"
+    },
+    {
+      "name": "APEC ROES-50 Sistema de Ósmosis Inversa 5 Etapas",
+      "badge": "Alta Fiabilidad sin Fugas",
+      "bestFor": "Usuarios que priorizan un tanque de larga vida útil y componentes certificados para presión de red estable.",
+      "technology": "Ósmosis inversa 5 etapas con carbón catalítico",
+      "certifications": "WQA Gold Seal / NSF/ANSI 58",
+      "capacityOrLife": "50 GPD (189 L/día) / Tanque 4 galones nominales",
+      "priceRange": "190–240 €/$",
+      "keySpecs": [
+        "Tanque metálico con recubrimiento epoxi anticorrosión",
+        "Prefiltros de 10 pulgadas de alta capacidad",
+        "Válvula de cierre automático de cuatro vías silenciosa",
+        "Grifo dispensador metálico sin plomo"
+      ],
+      "pros": [
+        "Excelente estanqueidad de la cámara de aire a largo plazo",
+        "Membrana Dow Filmtec de alto rechazo de sales",
+        "Manual técnico muy claro para purga y presurización"
+      ],
+      "cons": [
+        "Sin bomba booster integrada (requiere mínimo 40 PSI en red)",
+        "Sin etapa remineralizadora de serie"
+      ],
+      "analysis": "El APEC ROES-50 destaca por la calidad constructiva de su depósito hidroneumático y sus racores JG, lo que reduce las pérdidas prematuras de presión en la cámara de aire. Aun así, como cualquier tanque con diafragma flexible, con el paso de 12 a 18 meses puede ceder entre 1 y 2 PSI por difusión microscópica. Cuando esto ocurre, el sistema sigue produciendo agua purificada, pero no tiene empuje para subir hasta el grifo del fregadero o tarja. Verificar los 7 PSI en vacío durante cada cambio anual de prefiltros devuelve al instante los 1,5–2 litros por minuto de caudal característicos de este equipo.",
+      "queryES": "APEC ROES-50 osmosis inversa",
+      "queryUS": "APEC ROES-50 reverse osmosis system"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-camara-aire-tanque",
+      "heading": "Por qué el tanque de ósmosis necesita aire para dar presión al grifo",
+      "level": 2,
+      "paragraphs": [
+        "La membrana de ósmosis inversa produce agua purificada gota a gota, a un ritmo demasiado lento para llenar un vaso directamente en los equipos convencionales con depósito. Para solucionar ese cuello de botella, el agua filtrada se almacena en un tanque metálico dividido internamente por una vejiga o diafragma de goma flexible: en la parte superior entra el agua y en la inferior queda atrapado un colchón de aire comprimido.",
+        "Cuando abres el grifo auxiliar de la encimera, es ese colchón de aire —y no la presión de la tubería de tu casa— el que empuja la membrana hacia arriba para expulsar el agua con fuerza. Con el tiempo, el aire se escapa poco a poco por el obús de la válvula o a través de los poros microscópicos del caucho. El resultado es un tanque lleno hasta los topes que pesa varios kilos, pero incapaz de empujar más de medio vaso seguido."
+      ],
+      "bullets": [
+        "Presión ideal en vacío: entre 7 y 8 PSI (0,48 a 0,55 bar) con el tanque totalmente libre de agua.",
+        "Presión máxima admisible: nunca superes los 10 PSI en vacío o reducirás drásticamente el volumen de agua útil.",
+        "Síntoma inequívoco: el tanque pesa mucho al levantarlo, pero el chorro decae tras 3 o 4 segundos."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Nunca midas ni infles el tanque mientras esté lleno de agua: la lectura del manómetro reflejaría la presión hidráulica de la red (35–55 PSI) y no la precarga real de la cámara de aire."
+      }
+    },
+    {
+      "id": "pasos-recargar-aire-tanque-7-psi",
+      "heading": "Cómo inflar el tanque de ósmosis a 7 PSI paso a paso sin dañarlo",
+      "level": 2,
+      "paragraphs": [
+        "Para realizar la recarga solo necesitas una bomba manual de bicicleta (o un inflador eléctrico portátil de baja presión) y un manómetro fiable capaz de leer con precisión por debajo de 15 PSI. Evita usar compresores de taller sin regulador, ya que un golpe de aire de 40 PSI puede despegar o rasgar el diafragma interno en cuestión de décimas de segundo.",
+        "El procedimiento completo dura unos diez minutos. Lo fundamental es mantener el grifo del fregadero abierto durante todo el inflado: conforme entra aire por la válvula inferior, la vejiga sube y expulsa el agua residual que había quedado atrapada sin fuerza para salir."
+      ],
+      "bullets": [
+        "1. Cierra la llave de paso de agua fría que alimenta el equipo de ósmosis inversa.",
+        "2. Abre el grifo dispensador de ósmosis y deja que salga toda el agua hasta que deje de gotear.",
+        "3. Retira el tapón azul o negro de la válvula Schrader (idéntica a la de una rueda de coche) en el lateral inferior del tanque.",
+        "4. Conecta la bomba con el grifo superior aún abierto y bombea despacio; verás que vuelve a salir agua por el grifo.",
+        "5. Cuando deje de salir agua por completo y el manómetro marque 7 PSI (0,5 bar) estables, desconecta la bomba y pon el tapón.",
+        "6. Cierra el grifo dispensador, abre la llave de paso de entrada y espera 2 horas a que el depósito vuelva a llenarse."
+      ],
+      "callout": {
+        "label": "Precaución",
+        "text": "Si al pulsar el obús central de la válvula Schrader sale agua en lugar de aire, la vejiga interna está rota. En ese caso no sirve de nada inflar el tanque y debes reemplazar el depósito."
+      }
+    },
+    {
+      "id": "cuando-el-problema-no-es-el-aire",
+      "heading": "Cuándo el fallo de presión viene de los prefiltros o la membrana",
+      "level": 2,
+      "paragraphs": [
+        "Si al conectar el manómetro con el tanque vacío compruebas que marca entre 7 y 8 PSI correctos, pero el depósito tarda medio día en llenarse o apenas entrega medio litro, el problema está aguas arriba. Un cartucho de sedimentos de 5 micras colmatado por barro o cal frena el paso antes incluso de llegar a la membrana RO.",
+        "También conviene revisar la válvula de retención (check valve) del portamembrana y el postfiltro de carbón GAC final. Cuando este último cartucho se satura de partículas finas o biofilm tras más de 12 meses de uso, actúa como un tapón justo antes del grifo, reduciendo el caudal aunque el tanque esté perfectamente presurizado."
+      ],
+      "bullets": [
+        "Cambia los 3 prefiltros (sedimentos, carbón GAC y carbón bloque) cada 6 a 12 meses según la dureza del agua.",
+        "Comprueba que la llave azul superior del propio tanque esté alineada en paralelo con el tubo (posición abierta).",
+        "Verifica que la presión de red en tu vivienda alcance al menos 40 PSI (2,8 bar); por debajo conviene instalar bomba booster."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar un tanque de repuesto o un manómetro",
+    "paragraphs": [
+      "Si confirmas que la membrana de goma interna está perforada, la sustitución del depósito es sencilla porque casi todos los equipos domésticos usan rosca superior macho de 1/4 pulgada NPT. Solo debes medir el diámetro y la altura disponible bajo tu fregadero o tarja para elegir entre un tanque de 3,2 galones (unos 23 cm de diámetro) o uno compacto de 2,2 galones.",
+      "Para el mantenimiento preventivo anual, merece la pena tener a mano un manómetro digital de baja presión (rango 0–30 PSI) en lugar de depender de los relojes analógicos de las bombas de pie, que suelen tener mucho error por debajo de 10 PSI. Mantener la cámara exactamente a 7 PSI alarga la vida de la válvula de cuatro vías y garantiza un chorro constante."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo inflar el tanque de la ósmosis en una gasolinera o con compresor?",
+      "answer": "No es recomendable usar compresores de alta presión sin limitador. Los tanques de ósmosis tienen un volumen de aire muy pequeño y una vejiga delgada; un compresor de taller puede superar los 15 PSI en menos de dos segundos y dañar el diafragma. Una bomba manual de bicicleta con manómetro te da control total."
+    },
+    {
+      "question": "¿A cuántos PSI o bares exactos debe quedar el depósito vacío?",
+      "answer": "El estándar técnico para prácticamente todos los equipos domésticos de ósmosis inversa es de 7 PSI en vacío, lo que equivale aproximadamente a 0,48–0,50 bares. Si lo dejas en 5 PSI tendrás menos fuerza en el grifo; si lo subes a 12 PSI entrará menos agua purificada en el tanque."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que comprobar la presión de aire del tanque?",
+      "answer": "Lo ideal es revisarla una vez al año aprovechando el cambio de prefiltros y del postfiltro de carbón. Como ya debes cerrar la llave de paso y vaciar el circuito para sustituir los cartuchos, comprobar los 7 PSI con el depósito vacío apenas añade cinco minutos a la tarea."
+    },
+    {
+      "question": "¿Por qué vuelve a perder aire el tanque a los pocos días de inflarlo?",
+      "answer": "Si la presión cae de 7 PSI a 0 PSI en pocos días sin que salga agua por la válvula, el culpable suele ser el obús interno de la válvula Schrader (igual que en una bicicleta). Puedes desenroscarlo con un extractor de obuses económico y sustituirlo por uno nuevo en segundos sin cambiar el tanque."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-osmosis-inversa-casa",
+    "mejores-osmosis-inversa-sobremesa-sin-instalacion",
+    "mejores-osmosis-inversa-sin-tanque-tankless",
+    "waterdrop-g3p600-osmosis-inversa-analisis"
+  ]
+}
