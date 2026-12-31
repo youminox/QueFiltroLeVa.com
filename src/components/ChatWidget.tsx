@@ -2,10 +2,32 @@
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { CHAT_ENDPOINT, OPEN_CHAT_EVENT } from "@/lib/chat-constants";
+import { detectUserAmazonRegion, type AmazonStoreRegion } from "@/lib/amazon";
+import { formatAmazonTimestamp } from "@/lib/amazon-creators-client";
+
+interface ChatRecommendedProduct {
+  id?: string;
+  asin?: string | null;
+  title: string;
+  badge?: string | null;
+  reason?: string | null;
+  category?: string | null;
+  url: string;
+  image_url?: string | null;
+  price_display?: string | null;
+  list_price_display?: string | null;
+  savings_percentage?: number | null;
+  in_stock?: boolean;
+  is_out_of_stock?: boolean;
+  live?: boolean;
+  country?: string;
+  fetched_at?: string | null;
+}
 
 interface ChatMessage {
   role: "user" | "assistant";
   content: string;
+  recommended_products?: ChatRecommendedProduct[];
 }
 
 const DEFAULT_WELCOME =
@@ -19,6 +41,7 @@ const INITIAL_SUGGESTIONS = [
 
 export default function ChatWidget() {
   const [open, setOpen] = useState(false);
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
   const [messages, setMessages] = useState<ChatMessage[]>([
     { role: "assistant", content: DEFAULT_WELCOME },
   ]);
@@ -27,9 +50,17 @@ export default function ChatWidget() {
   const [loading, setLoading] = useState(false);
   const [sessionId, setSessionId] = useState<string | null>(null);
   const [visitorId, setVisitorId] = useState<string>("qflv-visitor");
+  const [brokenImages, setBrokenImages] = useState<Record<string, boolean>>({});
   const bottomRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
+    setRegion(detectUserAmazonRegion());
+    const onRegionChange = (e: Event) => {
+      const detail = (e as CustomEvent<AmazonStoreRegion>).detail;
+      if (detail === "ES" || detail === "US") setRegion(detail);
+    };
+    window.addEventListener("qflv-region-change", onRegionChange);
+
     try {
       let vid = localStorage.getItem("qflv_visitor_id");
       if (!vid) {
@@ -56,17 +87,44 @@ export default function ChatWidget() {
       if (custom?.detail?.prompt) setInput(custom.detail.prompt);
     };
     window.addEventListener(OPEN_CHAT_EVENT, onOpenEvent);
-    return () => window.removeEventListener(OPEN_CHAT_EVENT, onOpenEvent);
+    return () => {
+      window.removeEventListener("qflv-region-change", onRegionChange);
+      window.removeEventListener(OPEN_CHAT_EVENT, onOpenEvent);
+    };
   }, []);
 
   useEffect(() => {
     bottomRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages, open]);
 
+  function trackProductClick(prod: ChatRecommendedProduct) {
+    try {
+      fetch(CHAT_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          action: "track_click",
+          session_id: sessionId,
+          visitor_id: visitorId,
+          article_slug: prod.asin || prod.id || "chat-product",
+          article_title: prod.title,
+          category: prod.category || "chat-amazon-product",
+          target_url: prod.url,
+          page_url: window.location.href,
+        }),
+        keepalive: true,
+      }).catch(() => {});
+    } catch {
+      // never interrupt click
+    }
+  }
+
   async function sendMessage(text: string) {
     const clean = text.trim();
     if (!clean || loading) return;
 
+    const activeRegion = detectUserAmazonRegion();
+    setRegion(activeRegion);
     setMessages((prev) => [...prev, { role: "user", content: clean }]);
     setInput("");
     setLoading(true);
@@ -80,13 +138,24 @@ export default function ChatWidget() {
           visitor_id: visitorId,
           session_id: sessionId,
           page_url: window.location.href,
+          region: activeRegion,
           message: clean,
         }),
       });
       const data = await res.json();
       if (data?.ok) {
         if (data.session_id) setSessionId(data.session_id);
-        setMessages((prev) => [...prev, { role: "assistant", content: data.reply }]);
+        const recProducts = Array.isArray(data.recommended_products)
+          ? (data.recommended_products as ChatRecommendedProduct[])
+          : [];
+        setMessages((prev) => [
+          ...prev,
+          {
+            role: "assistant",
+            content: data.reply,
+            recommended_products: recProducts,
+          },
+        ]);
         if (Array.isArray(data.suggested_options) && data.suggested_options.length > 0) {
           setSuggestions(data.suggested_options);
         }
@@ -122,7 +191,7 @@ export default function ChatWidget() {
   return (
     <div className="fixed bottom-4 right-4 z-50">
       {open ? (
-        <div className="flex h-[510px] w-[355px] max-w-[calc(100vw-2rem)] flex-col overflow-hidden rounded-3xl border border-[#0d2b36]/15 bg-white shadow-2xl">
+        <div className="flex h-[540px] w-[375px] max-w-[calc(100vw-1.5rem)] flex-col overflow-hidden rounded-3xl border border-[#0d2b36]/15 bg-white shadow-2xl">
           <div className="flex items-center justify-between bg-[#0d2b36] px-4 py-3 text-[#f3f9fa]">
             <div className="flex items-center gap-2.5">
               <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#9ad7e0] font-mono text-xs font-black text-[#0d2b36]">
@@ -133,7 +202,7 @@ export default function ChatWidget() {
                   Asesor QueFiltroLeVa
                 </p>
                 <p className="font-mono text-[10px] text-[#9ad7e0]">
-                  En línea · Códigos OEM &amp; Ósmosis
+                  En línea · Códigos OEM &amp; Amazon {region === "ES" ? "ES" : "US"}
                 </p>
               </div>
             </div>
@@ -148,22 +217,146 @@ export default function ChatWidget() {
           </div>
 
           <div className="flex-1 space-y-3 overflow-y-auto bg-[#f3f9fa] p-3.5 text-xs">
-            {messages.map((m, idx) => (
-              <div
-                key={idx}
-                className={`flex ${m.role === "user" ? "justify-end" : "justify-start"}`}
-              >
-                <div
-                  className={`max-w-[85%] rounded-2xl px-3.5 py-2.5 leading-relaxed whitespace-pre-wrap ${
-                    m.role === "user"
-                      ? "bg-[#0d2b36] text-[#f3f9fa]"
-                      : "border border-[#cbe3e8] bg-white text-[#0d2b36] shadow-xs"
-                  }`}
-                >
-                  {m.content}
+            {messages.map((m, idx) => {
+              const products = m.recommended_products || [];
+              const liveFetchedIso =
+                region === "ES"
+                  ? products.find((p) => p.live && p.price_display && p.fetched_at)?.fetched_at
+                  : null;
+              const liveStamp = liveFetchedIso ? formatAmazonTimestamp(liveFetchedIso) : "";
+
+              return (
+                <div key={idx} className="space-y-2">
+                  <div
+                    className={`flex ${m.role === "user" ? "justify-end" : "justify-start"}`}
+                  >
+                    <div
+                      className={`max-w-[88%] rounded-2xl px-3.5 py-2.5 leading-relaxed whitespace-pre-wrap ${
+                        m.role === "user"
+                          ? "bg-[#0d2b36] text-[#f3f9fa]"
+                          : "border border-[#cbe3e8] bg-white text-[#0d2b36] shadow-xs"
+                      }`}
+                    >
+                      {m.content}
+                    </div>
+                  </div>
+
+                  {m.role === "assistant" && products.length > 0 && (
+                    <div className="space-y-2 pl-1">
+                      {products.map((prod, pIdx) => {
+                        const imgKey = `${idx}-${pIdx}-${prod.asin || prod.title}`;
+                        const showEsLivePrice = Boolean(
+                          region === "ES" &&
+                            prod.country !== "US" &&
+                            prod.live === true &&
+                            prod.price_display
+                        );
+                        const showImg = Boolean(prod.image_url && !brokenImages[imgKey]);
+
+                        return (
+                          <div
+                            key={imgKey}
+                            className="flex items-center gap-2.5 rounded-2xl border border-[#cbe3e8] bg-white p-2.5 shadow-xs"
+                          >
+                            {showImg && (
+                              <a
+                                href={prod.url}
+                                target="_blank"
+                                rel="nofollow sponsored noopener noreferrer"
+                                onClick={() => trackProductClick(prod)}
+                                className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-[#e1eff2] bg-white p-1"
+                              >
+                                <img
+                                  src={prod.image_url || ""}
+                                  alt={prod.title}
+                                  loading="lazy"
+                                  onError={() =>
+                                    setBrokenImages((prev) => ({ ...prev, [imgKey]: true }))
+                                  }
+                                  className="max-h-full max-w-full object-contain"
+                                />
+                              </a>
+                            )}
+
+                            <div className="min-w-0 flex-1">
+                              <div className="flex flex-wrap items-center gap-1">
+                                {prod.badge && (
+                                  <span className="rounded-full bg-[#9ad7e0]/55 px-2 py-0.5 text-[9px] font-extrabold uppercase text-[#0d2b36]">
+                                    {prod.badge}
+                                  </span>
+                                )}
+                                {showEsLivePrice && prod.in_stock && !prod.is_out_of_stock && (
+                                  <span className="rounded-full bg-emerald-100 px-1.5 py-0.5 text-[9px] font-extrabold text-emerald-900">
+                                    ✓ En stock
+                                  </span>
+                                )}
+                                {region === "ES" && prod.live && prod.is_out_of_stock && (
+                                  <span className="rounded-full bg-amber-100 px-1.5 py-0.5 text-[9px] font-extrabold text-amber-900">
+                                    Sin stock
+                                  </span>
+                                )}
+                              </div>
+
+                              <p className="mt-1 line-clamp-2 text-[11px] font-extrabold leading-snug text-[#0d2b36]">
+                                {prod.title}
+                              </p>
+
+                              {prod.reason && (
+                                <p className="mt-0.5 line-clamp-1 text-[10px] text-[#51717d]">
+                                  {prod.reason}
+                                </p>
+                              )}
+
+                              <div className="mt-1.5 flex flex-wrap items-center justify-between gap-2">
+                                {showEsLivePrice ? (
+                                  <div className="flex items-baseline gap-1.5">
+                                    <span className="font-display text-sm font-black text-[#0d2b36]">
+                                      {prod.price_display}
+                                    </span>
+                                    {prod.list_price_display &&
+                                      prod.list_price_display !== prod.price_display && (
+                                        <span className="font-mono text-[10px] text-[#51717d] line-through">
+                                          {prod.list_price_display}
+                                        </span>
+                                      )}
+                                    {typeof prod.savings_percentage === "number" &&
+                                      prod.savings_percentage > 0 && (
+                                        <span className="rounded-full bg-emerald-600 px-1.5 py-0.5 font-mono text-[9px] font-extrabold text-white">
+                                          -{prod.savings_percentage}%
+                                        </span>
+                                      )}
+                                  </div>
+                                ) : (
+                                  <span className="text-[10px] font-semibold text-[#51717d]">
+                                    {region === "ES" ? "Amazon España" : "Amazon USA/Latam"}
+                                  </span>
+                                )}
+
+                                <a
+                                  href={prod.url}
+                                  target="_blank"
+                                  rel="nofollow sponsored noopener noreferrer"
+                                  onClick={() => trackProductClick(prod)}
+                                  className="inline-flex items-center gap-1 rounded-full bg-[#0d2b36] px-2.5 py-1 text-[10px] font-extrabold text-[#f3f9fa] hover:bg-[#174657]"
+                                >
+                                  <span>Ver en Amazon</span>
+                                  <span>→</span>
+                                </a>
+                              </div>
+                            </div>
+                          </div>
+                        );
+                      })}
+                      {liveStamp && (
+                        <p className="px-1 text-[9px] text-[#51717d]">
+                          Precios Amazon.es consultados el {liveStamp}.
+                        </p>
+                      )}
+                    </div>
+                  )}
                 </div>
-              </div>
-            ))}
+              );
+            })}
             {loading && (
               <div className="flex justify-start">
                 <div className="rounded-2xl border border-[#cbe3e8] bg-white px-3.5 py-2 text-[#51717d]">

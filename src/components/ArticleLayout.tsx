@@ -1,6 +1,6 @@
 import Link from "next/link";
 import ReadingProgress from "@/components/ReadingProgress";
-import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import { getClusterById, LEGAL_OWNER, SITE_NAME, SITE_URL } from "@/lib/site";
 import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData } from "@/lib/types";
 
@@ -318,11 +318,7 @@ export default function ArticleLayout({
                       : "Modelos Analizados y Recomendados en Amazon"
                     : "Filtros y Repuestos Verificados Recomendados"}
                 </h2>
-                <div className="space-y-5">
-                  {article.products.map((prod, idx) => (
-                    <AmazonProductCard key={prod.name} product={prod} index={idx} />
-                  ))}
-                </div>
+                <AmazonLiveComparisonBlock products={article.products} />
               </section>
             )}
 

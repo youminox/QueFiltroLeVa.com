@@ -11,6 +11,7 @@ import HeroJunoStage from "@/components/home/HeroJunoStage";
 import CurvedMarqueeDivider from "@/components/home/CurvedMarqueeDivider";
 import StickyFilterScrollSection from "@/components/home/StickyFilterScrollSection";
 import FiltrationLineupShowcase from "@/components/home/FiltrationLineupShowcase";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import FilterToolsSuite from "@/components/FilterToolsSuite";
 
 export const revalidate = 86400;
@@ -110,6 +111,9 @@ export default function HomePage() {
 
       {/* 5. Juno 3-Format Filtration Showcase Lineup */}
       <FiltrationLineupShowcase />
+
+      {/* 5b. Live Amazon Creators ES Showcase (Strict Hybrid Mode) */}
+      <AmazonHomeShowcase />
 
       {/* 6. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (
